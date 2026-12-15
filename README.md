@@ -41,6 +41,15 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 
 ## Design system
 
+**Two designs are in use during the 2026-12 redesign.** The home, contact,
+pricing, services, restaurant, hotel and warehouse pages use the new one:
+`assets/css/design.css` (built to `design.min.css` by the same `python tools/build_css.py`),
+Mukta type, dark green ink, sentence-case headings, lime on buttons only, the blank
+service record as the main image on the home page, simple SVG floor plans on the three
+industry pages and no generated photos. Every other page still uses
+`main.css` as described below. Colours and type for the new design are the tokens at
+the top of `design.css`.
+
 White canvas, lime accent, poster grotesque with one word per headline set in true
 italic. Everything is a pill or a soft-cornered card; there are no hard rectangles.
 
@@ -246,8 +255,9 @@ This exact tag is recognized as profile traffic. No profile link was changed.
 Maintain a private lead log by sector, city, qualification, quote and contract
 outcome; deduplicate repeat contact actions and record attribution uncertainty.
 
-The quote form now collects explicit city and request type and supports optional
-pest prefill. Both language forms use the same internal values. No-JavaScript
+The English quote form requires only the place type and location (area and city in one
+field); size, pest, request type, inspection method and notes are optional. The Nepali
+form still has a separate city field. Both support facility, pest and request prefill. Both language forms use the same internal values. No-JavaScript
 visitors receive a direct WhatsApp path; no form field aggregation is claimed
 without JS. Do not interpret `/thank-you` as a backend confirmation.
 

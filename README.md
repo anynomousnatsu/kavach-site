@@ -11,10 +11,10 @@ templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 |---|---|---|
 | `index.html` | `/` | Hero, quote bar, work grid, how a visit works, programmes, visible FAQ, CTA |
 | `services.html` | `/services` | Four Shield programmes · ten one-off treatments (all quoted) |
-| `restaurant-pest-control.html` | `/restaurant-pest-control` | Kitchen Shield sector page — the only published price |
+| `restaurant-pest-control.html` | `/restaurant-pest-control` | Kitchen Shield sector page |
 | `hotel-pest-control.html` | `/hotel-pest-control` | Room Shield sector page — quarterly room inspections, bed-bug treatment |
 | `warehouse-pest-control.html` | `/warehouse-pest-control` | Store Shield sector page — dry warehouses and godowns only |
-| `pricing.html` | `/pricing` | Kitchen price table, everything else quoted, `#guarantee` callback clause |
+| `pricing.html` | `/pricing` | How quoting works: `#inspection` routes, programme terms, `#guarantee` callback clause |
 | `about.html` | `/about` | Why records, four operating rules, what we don't do |
 | `contact.html` | `/contact` | Quote form that opens WhatsApp + direct contact |
 | `cockroach-control.html` | `/cockroach-control` | Quoted cockroach treatment, distinct from the recurring kitchen programme |
@@ -84,7 +84,7 @@ there is no build step on the hosting platform.
 ```
 
 **Components:** `.hero-stage` (three-column hero: watch circle · cutout · pull-quote) ·
-`.quotebar` (the fixed-price strip, a real GET form that prefills the contact page) ·
+`.quotebar` (the quote strip, a real GET form that prefills the contact page) ·
 `.work-grid` (staggered photo tiles with `01/` captions) · `.explore-card` ·
 `.statrows` · `.plans` / `.plan` · `.feature` (banner + centred circular button) ·
 `.quotes-track` (scroll-snap testimonial carousel) · `.rates` · `.prog` · `.steps` ·
@@ -171,8 +171,7 @@ or `lang="ne-NP"` for the two Nepali pages. No
 | Type | Where | Notes |
 |---|---|---|
 | `LocalBusiness` (`/#business`) | every page | Service-area business: no address, no opening hours until days are confirmed |
-| `Service` | services, each sector page and the two one-off treatment pages | `@id` = page URL + `#service`; only Kitchen Shield carries an `Offer` |
-| `Offer` + `UnitPriceSpecification` | home, services, restaurant | `minPrice` 4000 NPR, `unitCode` `MON`, 12-month `eligibleDuration` |
+| `Service` | services, each sector page and the two one-off treatment pages | `@id` = page URL + `#service`; no `Offer` or price markup |
 | `WebPage` / `ContactPage` | existing public pages | Page entity separate from the business ID |
 | `Article` | three buyer guides | Organization author, actual content date and relevant programme links |
 | `CollectionPage` | resources | Guide hub |
@@ -185,15 +184,15 @@ Never use `PestControlService` (not a schema.org type), and never add `Review` o
 Visible FAQs remain useful, but FAQPage markup was removed: Google discontinued
 FAQ rich results from 7 May 2026. No special AEO/GEO markup or llms.txt is required
 for Google AI features. Content is available in raw HTML, with clear service
-scope, prices, exclusions and buyer answers. See Google's official
+scope, quoting steps, exclusions and buyer answers. See Google's official
 [AI optimization guide](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide)
 and [documentation updates](https://developers.google.com/search/updates).
 
 Content follows the SEO Bullet format: descriptive headings, direct answers,
-focused fact lists and labelled comparison tables. Keep price units, contract
+focused fact lists and labelled comparison tables. Keep contract
 terms and exclusions beside the claims they qualify. Tables compare programme
-schedules and hotel inspection/treatment charges; they do not introduce prices
-for quoted work. Existing business/service entity IDs and offer facts remain
+schedules and how each is quoted; never publish a price. Existing
+business/service entity IDs remain
 the source of truth for JSON-LD. Revise a guide's visible update date and its
 Article `dateModified` together when its content changes.
 
@@ -285,11 +284,12 @@ preferences are separate; do not broadly disable protection to chase AI citation
 **Rollback:** Cloudflare dashboard → Workers & Pages → `kavach-site` → Deployments →
 pick the previous version → *Rollback*. In git, `git revert <merge commit>` and push.
 
-## Business facts the copy depends on (confirmed 2026-10-06)
+## Business facts the copy depends on (confirmed 2026-10-06; quoting 2026-12-15)
 
 Visits 5 AM – 9 PM by appointment · WhatsApp replies (quotes and complaints) within
-2–3 hours · restaurants from NPR 4,000/month on a 12-month contract, 1–2 visits a month ·
-everything else quoted · records: logbook, WhatsApp photo report, certificate, per-room
+2–3 hours · no published prices: every price is quoted after a site
+inspection, which is a free visit in person or photos, videos or a guided video call,
+depending on the site · restaurants: 12-month contract, 1–2 visits a month · records: logbook, WhatsApp photo report, certificate, per-room
 card (no monthly trend report) · steam for bed bugs · dry warehouses only · no
 fumigation · no office · no Viber · not yet a registered company (never write "Pvt.
 Ltd.") · photos are generated and labelled "Illustrative image".
@@ -299,15 +299,14 @@ callback clause must read the same everywhere, including the sample PDF.
 
 ## Still open
 
-1. **Prices** for hotels, warehouses, homes and one-off treatments (currently "Quote").
-2. **Email** — no mailbox yet, so no address is published. When one exists, add MX/SPF/
+1. **Email** — no mailbox yet, so no address is published. When one exists, add MX/SPF/
    DKIM in Cloudflare DNS, then add it to the footer, contact page and JSON-LD `email`.
-3. **Company registration + PAN** — add both to the footer once they exist.
-4. **Licence/credential evidence** — owner confirmation and actual documents are
+2. **Company registration + PAN** — add both to the footer once they exist.
+3. **Licence/credential evidence** — owner confirmation and actual documents are
    required before any credential or compliance claim is added.
-5. **Days of operation** — add `openingHoursSpecification` once the days are confirmed.
-6. **Real photos** with client permission, to replace the illustrations.
-7. **Demand/performance evidence** — owner Search Console/lead data and live field
+4. **Days of operation** — add `openingHoursSpecification` once the days are confirmed.
+5. **Real photos** with client permission, to replace the illustrations.
+6. **Demand/performance evidence** — owner Search Console/lead data and live field
    CWV are still needed; local lab checks do not establish ranking or field results.
 
 ## Launch gate
@@ -316,7 +315,7 @@ callback clause must read the same everywhere, including the sample PDF.
 - [x] Every image labelled illustrative, with honest alt text
 - [x] Responsive hero (480/800/1200 WebP) — phones load 36–78 KB instead of 223 KB
 - [x] No `.html` internal links; 0 internal 3xx in a local crawl
-- [x] Structured data uses only schema.org types; prices match visible copy
+- [x] Structured data uses only schema.org types; no price markup, because no price is published
 - [x] Quote form opens WhatsApp with the request pre-filled
 - [ ] Google Search Console verified + sitemap submitted
 - [ ] Google Business Profile (service-area) created and verified

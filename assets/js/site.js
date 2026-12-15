@@ -80,7 +80,7 @@
 
   /* ---- Quote-bar → contact form prefill --------------------------------- */
   var params = new URLSearchParams(window.location.search);
-  ['facility_type', 'area_sqft', 'service_city', 'request_type', 'pest_type'].forEach(function (key) {
+  ['facility_type', 'area_sqft', 'service_city', 'request_type', 'inspection_type', 'pest_type'].forEach(function (key) {
     var val = params.get(key);
     if (!val) return;
     var el = document.querySelector('[name="' + key + '"]');
@@ -97,7 +97,7 @@
       e.preventDefault();
       var f = quote.elements;
       var lines = [ne ? 'kavachpest.com बाट लागत अनुरोध' : 'Quote request from kavachpest.com'];
-      [['facility_type', 'Facility'], ['service_city', 'City'], ['request_type', 'Request'],
+      [['facility_type', 'Facility'], ['service_city', 'City'], ['request_type', 'Request'], ['inspection_type', 'Site inspection'],
        ['pest_type', 'Pest'], ['area_sqft', 'Area / total rooms'], ['name', 'Name'],
        ['location', 'Location / area'], ['notes', 'What we have seen']].forEach(function (pair) {
         var el = f[pair[0]];

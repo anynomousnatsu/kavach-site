@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.2.0] - 2026-12-15
+
+### Added
+
+- See how Kavach inspects a site before quoting: a free visit in person, photos or videos, or a guided video call.
+- Choose a preferred inspection method in the English and Nepali quote forms.
+
+### Changed
+
+- Every price is now quoted after a site inspection, in English and Nepali.
+
+### Removed
+
+- The published restaurant starting price, from page copy, search descriptions and structured data.
+
 ## [0.1.1.0] - 2026-10-22
 
 ### Changed

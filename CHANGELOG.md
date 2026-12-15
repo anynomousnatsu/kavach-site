@@ -1,5 +1,21 @@
 # Changelog
 
+## [0.1.3.0] - 2026-12-16
+
+### Added
+
+- Ask for a quote from the home page with three questions, one of them optional.
+- See where Kavach checks a kitchen and a guest room, and an example bait-station map, on the restaurant, hotel and warehouse pages.
+
+### Changed
+
+- The home, contact, pricing, services, restaurant, hotel and warehouse pages have a new, plainer design with larger text.
+- The English quote form needs only the type of place and its location; everything else is optional.
+
+### Removed
+
+- Generated photos from the seven redesigned pages.
+
 ## [0.1.2.0] - 2026-12-15
 
 ### Added

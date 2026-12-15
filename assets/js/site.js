@@ -84,7 +84,9 @@
     var val = params.get(key);
     if (!val) return;
     var el = document.querySelector('[name="' + key + '"]');
-    if (el) el.value = val;
+    if (el && el.type === 'radio') {
+      Array.prototype.forEach.call(document.getElementsByName(key), function (r) { r.checked = r.value === val; });
+    } else if (el) el.value = val;
   });
 
   /* ---- Quote form → WhatsApp -------------------------------------------
@@ -121,6 +123,31 @@
                 '?text=' + encodeURIComponent(lines.join('\n'));
       window.location.href = url;
     });
+  }
+
+  /* ---- Redesigned pages: menu closes with Escape ------------------------ */
+  var menu = document.querySelector('details.menu');
+  if (menu) {
+    document.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || !menu.open) return;
+      menu.open = false;
+      menu.querySelector('summary').focus();
+    });
+  }
+
+  /* ---- Redesigned pages: hide the phone bar while the same actions show --- */
+  var bar = document.querySelector('.call-bar');
+  var same = document.querySelectorAll('.first .actions, .form');
+  if (bar && document.querySelector('.first') && 'IntersectionObserver' in window) {
+    var showing = [];
+    var barIo = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        showing = showing.filter(function (t) { return t !== e.target; });
+        if (e.isIntersecting) showing.push(e.target);
+      });
+      bar.toggleAttribute('data-off', showing.length > 0);
+    });
+    Array.prototype.forEach.call(same, function (el) { barIo.observe(el); });
   }
 
   /* ---- Reveal on scroll ------------------------------------------------- */

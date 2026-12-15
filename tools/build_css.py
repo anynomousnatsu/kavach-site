@@ -1,5 +1,5 @@
 """Combine/minify the maintained CSS sources; no runtime/build dependency.
-Run after editing main.css or fonts.css: python tools/build_css.py
+Run after editing main.css, fonts.css or design.css: python tools/build_css.py
 """
 from pathlib import Path
 import re
@@ -29,6 +29,9 @@ def minify(css):
 css='\n'.join((ROOT/'assets/css'/name).read_text(encoding='utf-8') for name in ['fonts.css','main.css'])
 output=minify(css)
 (ROOT/'assets/css/site.min.css').write_text(output+'\n',encoding='utf-8',newline='\n')
+# design.css is self-contained: the 2026-12 redesign, page by page.
+design=minify((ROOT/'assets/css/design.css').read_text(encoding='utf-8'))
+(ROOT/'assets/css/design.min.css').write_text(design+'\n',encoding='utf-8',newline='\n')
 for file in ROOT.glob('*.html'):
     s=file.read_text(encoding='utf-8')
     s=s.replace('<link rel="stylesheet" href="/assets/css/fonts.css">','')

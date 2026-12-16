@@ -351,3 +351,9 @@ ol.points li::marker { font-weight: 600; color: var(--ink); }
 .pests a { font-weight: var(--weight-head); }
 .pests p { margin-top: .125rem; color: var(--ink-soft); }
 @media (min-width: 48em) { .pests { grid-template-columns: 1fr 1fr; } }
+
+/* Footer list of every pest page */
+.foot-pests { grid-column: 1 / -1; padding-top: 1.5rem; border-top: 1px solid var(--line); }
+.foot-pests ul { margin-top: .5rem; }
+@media (min-width: 40rem) { .foot-pests ul { columns: 3; } }
+@media (min-width: 60rem) { .foot-pests ul { columns: 4; } }

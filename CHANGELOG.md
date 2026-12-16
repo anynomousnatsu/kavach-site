@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.1.4.0] - 2026-12-16
+
+### Added
+
+- New image for shared links, showing the blank service record, with a Nepali version for the two Nepali pages.
+- See the blank service record in the restaurant guide and an example station map in the warehouse guide.
+
+### Changed
+
+- Every page now uses the new design: About, cockroach and bed-bug treatment, the guides, privacy, the two Nepali pages, page-not-found and the WhatsApp page.
+- The Nepali quote form needs only the type of place and its location, like the English one.
+- The page-not-found page lists the pages people usually want.
+
+### Removed
+
+- The old stylesheet, its two fonts and the script code only the old design used.
+- Wording about illustrative website pictures, because the pages no longer have any.
+
 ## [0.1.3.0] - 2026-12-16
 
 ### Added

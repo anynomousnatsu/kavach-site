@@ -41,122 +41,46 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 
 ## Design system
 
-**Two designs are in use during the 2026-12 redesign.** The home, contact,
-pricing, services, restaurant, hotel and warehouse pages use the new one:
-`assets/css/design.css` (built to `design.min.css` by the same `python tools/build_css.py`),
-Mukta type, dark green ink, sentence-case headings, lime on buttons only, the blank
-service record as the main image on the home page, simple SVG floor plans on the three
-industry pages and no generated photos. Every other page still uses
-`main.css` as described below. Colours and type for the new design are the tokens at
-the top of `design.css`.
-
-White canvas, lime accent, poster grotesque with one word per headline set in true
-italic. Everything is a pill or a soft-cornered card; there are no hard rectangles.
+Plain and readable, built around the service record. One stylesheet for all 19 pages:
+edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
+`design.min.css`. Commit both; there is no build step on the hosting platform.
 
 | Token | Value | Use |
 |---|---|---|
-| `--ink` | `#0B0B0B` | headings, footer background, dark buttons |
-| `--ink-2` | `#3D423C` | body text |
-| `--muted` | `#636B5F` | readable captions, meta, placeholder text |
-| `--bg` | `#FFFFFF` | page background |
-| `--soft` | `#F3F4F0` | alternating bands, inputs, CTA band |
-| `--line` | `#E3E5DE` | card hairlines |
-| `--line-2` | `#CFD2C8` | stat-row and rate-row rules |
-| `--lime` | `#C5F24C` | primary — buttons, circles, guarantee panel |
-| `--lime-d` | `#A8DD22` | hover, check marks, small accents |
-| `--lime-soft` | `#EEFBCC` | icon chips, avatar circles |
-| `--alert` | `#D2451E` | the emergency call button only |
+| `--ink` | `#15291F` | text and headings |
+| `--ink-soft` | `#4C6155` | captions and hints |
+| `--page` / `--surface` | `#FFFFFF` / `#EEF3EA` | page and alternating bands |
+| `--line` / `--field` | `#CCD8CE` / `#73887A` | light rules / input borders |
+| `--brand` | `#173D2D` | logo, return-visit band, drawings |
+| `--action` | `#C5F24C` | the main button only (and trap markers in drawings) |
+| `--link` | `#1C5A3E` | links |
 
-**Type.** Archivo (display — uppercase, 700/800, `-0.035em`; the emphasis word inside
-every `h1`/`h2` is a real `<em>` at weight 400 italic) · Inter (body) · Noto Sans
-Devanagari (Nepali).
+**Type.** Mukta 400/600/700 for Latin text. Nepali pages use Noto Sans Devanagari; English
+pages load only a small subset of it for their fixed Nepali labels. After changing those
+labels, run `python tools/subset_nepali_labels.py` (free Fonts API), then
+`python tools/build_css.py`. Fonts are self-hosted with hashed filenames, and the SIL Open
+Font Licence files are in `assets/fonts/`.
 
-Fonts are self-hosted through `assets/css/fonts.css`. Four primary variable WOFF2 subsets
-(Archivo normal/italic Latin, Inter Latin and Noto Sans Devanagari) retain the
-existing typography without a runtime Google Fonts stylesheet request. Font
-filenames contain hashes; SIL Open Font Licence files are in `assets/fonts/`.
-Nepali pages use the Devanagari family for headings and body text.
-English pages use an additional small Devanagari subset for their fixed Nepali
-labels; Nepali pages keep the full Devanagari face. This avoids downloading the
-full face just for a short English-page label. After changing those labels, run
-`python tools/subset_nepali_labels.py` (free Fonts API), then `python tools/build_css.py`.
-The latter combines maintained `fonts.css` and `main.css` into the served
-`assets/css/site.min.css`. Commit the generated stylesheet with source edits;
-there is no build step on the hosting platform.
+**House rules.** Sentence-case headings. One filled button per section, always the same
+action ("Request a quote"). Phone number visible in the header. On phones, a bar with Call
+and Request a quote appears once the buttons at the top have scrolled away. No stock or
+generated photos.
 
-**Radii.** `999px` pills for controls, `20px` large panels, `14px` cards, `10px` thumbs.
-
-**Headline convention.** Every display heading alternates roman and italic:
-
-```html
-<h2>Our <em>Work</em><br>That We Do</h2>
-```
-
-**Components:** `.hero-stage` (three-column hero: watch circle · cutout · pull-quote) ·
-`.quotebar` (the quote strip, a real GET form that prefills the contact page) ·
-`.work-grid` (staggered photo tiles with `01/` captions) · `.explore-card` ·
-`.statrows` · `.plans` / `.plan` · `.feature` (banner + centred circular button) ·
-`.quotes-track` (scroll-snap testimonial carousel) · `.rates` · `.prog` · `.steps` ·
-`.guarantee` · `.emergency` · `.wordmark` (the giant cropped footer logotype).
+**Parts:** `.first` (opening section) · `.facts` (label beside answer) · `.sites` (linked
+list of services) · `.steps` (real sequences only) · `.checks` (plain checklist) · `.keeps`
+(records the customer keeps) · `.plan` (SVG floor plan) · `.record` (blank service record) ·
+`.promise` (return-visit clause) · `.faq` · `.table--stack` (rows become blocks on phones;
+needs `data-label`) · `.form` · `.call-bar`.
 
 ## Images
 
-All ten photographs are in `assets/img/`, each with a `.webp` sibling.
-**[IMAGE-PROMPTS.md](IMAGE-PROMPTS.md)** holds the prompt and spec behind each one — keep
-it if you ever need to regenerate or reshoot a slot.
+The pages use drawings made in HTML and SVG: the blank service record, two simplified rooms
+and an example station map labelled "not a real site". The share images are
+`assets/img/og-kavach-record.jpg` and `og-kavach-record-ne.jpg` (1200×630).
 
-Every photo is served through a `<picture>`: browsers take the WebP, anything older
-falls back to the original JPEG/PNG. The original WebP collection measured
-**931 KB instead of 1,442 KB — 35% less**, before the newer responsive gallery
-variants. Actual delivered bytes depend on viewport and density.
-The two transparent cutouts use *lossless* WebP, which came out both
-smaller than the PNG and pixel-identical to it, so the hero loses nothing.
-
-**Regenerating a WebP** after you replace a photo:
-
-```bash
-python -c "from PIL import Image; import sys; p=sys.argv[1]; i=Image.open(p); i.save(p.rsplit('.',1)[0]+'.webp', 'WEBP', quality=80, method=6)" assets/img/work-kitchen.jpg
-```
-
-Use `lossless=True` instead of `quality=80` for the transparent PNGs. Re-encoding the
-JPEGs themselves is pointless — they already arrived as progressive JPEGs at about
-quality 78, so a q78 pass saves nothing.
-
-Every photo slot is a `.shot` tile with a fixed aspect ratio. If the file is missing,
-`site.js` marks the tile `.is-empty` and it renders as a hatched placeholder naming the
-file it wants. Drop the file into `assets/img/` under that name and it appears — no
-markup change, no layout shift.
-
-| File | Ratio | Shows |
-|---|---|---|
-| `kit-cutout.png` | 5:4, transparent | Hero centrepiece — the full service kit |
-| `work-kitchen.jpg` | 4:3 | Gel baiting under a prep counter at night |
-| `work-hotel.jpg` | 4:3 | Mattress seam inspection with a torch |
-| `work-warehouse.jpg` | 4:3 | Numbered bait station at warehouse racking |
-| `work-home.jpg` | 4:3 | Skirting treatment in an apartment kitchen |
-| `proof-logbook.jpg` | 1:1 | Gloved hands writing the dated logbook entry |
-| `proof-certificate.jpg` | 1:1 | Framed certificate on a kitchen wall |
-| `feature-night.jpg` | 16:9 | Two technicians working a closed restaurant |
-| `team-portrait.jpg` | 3:4 | The night crew |
-| `footer-kit.png` | 3:1, transparent | Equipment line-up under the footer wordmark |
-| `og-card.jpg` | 1200×630 | Social share card, composed from `feature-night.jpg` |
-
-`proof-logbook` and `proof-certificate` ship at 400×400 — they render into a 150px slot,
-so the original 800×800 was carrying four times the pixels it could ever show.
-
-The three measured oversized work-gallery illustrations now have 480/800/1200px
-WebP variants and layout-matched `sizes`, used on the homepage and sector pages.
-Original JPEG fallbacks and illustration labels remain intact. Lazy images use
-async decoding. To regenerate after changing originals, run
-`python tools/responsive_images.py v3` with a **new** version suffix for fresh
-cache URLs. Pillow is required for this maintenance utility.
-
-The original hand-drawn SVG illustrations are still in `assets/img/` if you would rather
-use line art than photography — point the `<img src>` at those instead.
-
-Icons are inline SVG on a shared spec: `fill="none" stroke="currentColor"
-stroke-width="1.7"`, round caps and joins, 24×24 viewBox. They inherit `currentColor`,
-so they recolour automatically inside lime and black panels.
+The earlier generated photos are still in `assets/img/`, with their prompts in
+[IMAGE-PROMPTS.md](IMAGE-PROMPTS.md), but no page uses them. Replace drawings with real
+photos only when a client has agreed to it.
 
 ## SEO
 
@@ -171,7 +95,7 @@ Internal links point straight at the extensionless URLs — never link to `.html
 
 **In place on every page:** individual `<title>`, concise `<meta description>`,
 explicit `robots`, canonical, full Open Graph and
-Twitter card pointing at `assets/img/og-card.jpg` (1200×630), and `lang="en-NP"`
+Twitter card pointing at the share image for its language (1200×630), and `lang="en-NP"`
 or `lang="ne-NP"` for the two Nepali pages. No
 `keywords` meta and no map coordinates — there is no office to pin.
 
@@ -255,9 +179,9 @@ This exact tag is recognized as profile traffic. No profile link was changed.
 Maintain a private lead log by sector, city, qualification, quote and contract
 outcome; deduplicate repeat contact actions and record attribution uncertainty.
 
-The English quote form requires only the place type and location (area and city in one
-field); size, pest, request type, inspection method and notes are optional. The Nepali
-form still has a separate city field. Both support facility, pest and request prefill. Both language forms use the same internal values. No-JavaScript
+Both quote forms require only the place type and location (area and city in one field);
+size, pest, request type, inspection method and notes are optional. Both support
+facility, pest and request prefill and use the same internal values. No-JavaScript
 visitors receive a direct WhatsApp path; no form field aggregation is claimed
 without JS. Do not interpret `/thank-you` as a backend confirmation.
 
@@ -267,8 +191,8 @@ The homepage has no testimonial section. It previously held clearly-badged place
 those are gone, and an FAQ section answers practical programme and pricing
 questions. It does not produce Google FAQ rich results.
 
-`_snippets/testimonials.html` has the carousel ready to paste back above the CTA section
-whenever you have real quotes; the CSS and carousel JS are still in place. Use it only
+`_snippets/testimonials.html` is the old carousel markup. Its CSS and JS went with the old
+design, so restyle real quotes in the current design when you have them. Use only
 with words a client actually said and agreed to publish. Never invent clients,
 outcomes, credentials, ratings or permissioned photographs.
 
@@ -302,7 +226,7 @@ inspection, which is a free visit in person or photos, videos or a guided video 
 depending on the site · restaurants: 12-month contract, 1–2 visits a month · records: logbook, WhatsApp photo report, certificate, per-room
 card (no monthly trend report) · steam for bed bugs · dry warehouses only · no
 fumigation · no office · no Viber · not yet a registered company (never write "Pvt.
-Ltd.") · photos are generated and labelled "Illustrative image".
+Ltd.") · pages use labelled drawings, not photos.
 
 Change any of these and grep the whole site — they repeat across pages, and the
 callback clause must read the same everywhere, including the sample PDF.
@@ -315,15 +239,14 @@ callback clause must read the same everywhere, including the sample PDF.
 3. **Licence/credential evidence** — owner confirmation and actual documents are
    required before any credential or compliance claim is added.
 4. **Days of operation** — add `openingHoursSpecification` once the days are confirmed.
-5. **Real photos** with client permission, to replace the illustrations.
+5. **Real photos** with client permission, to add beside the drawings.
 6. **Demand/performance evidence** — owner Search Console/lead data and live field
    CWV are still needed; local lab checks do not establish ranking or field results.
 
 ## Launch gate
 
-- [x] No horizontal overflow at 375px on any page
-- [x] Every image labelled illustrative, with honest alt text
-- [x] Responsive hero (480/800/1200 WebP) — phones load 36–78 KB instead of 223 KB
+- [x] No horizontal overflow at 320–1280px on any page
+- [x] Drawings have honest labels and text descriptions
 - [x] No `.html` internal links; 0 internal 3xx in a local crawl
 - [x] Structured data uses only schema.org types; no price markup, because no price is published
 - [x] Quote form opens WhatsApp with the request pre-filled

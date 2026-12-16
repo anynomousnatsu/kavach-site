@@ -24,7 +24,8 @@ ua='Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Ge
 def fetch(u):return urllib.request.urlopen(urllib.request.Request(u,headers={'User-Agent':ua}),timeout=30).read()
 css=fetch(url).decode();source=re.search(r'url\((https://[^)]+)\)',css).group(1);data=fetch(source);assert data[:4]==b'wOF2'
 name='noto-sans-devanagari-labels-'+hashlib.sha256(data).hexdigest()[:8]+'.woff2';(ROOT/'assets/fonts'/name).write_bytes(data)
-target=ROOT/'assets/css/fonts.css';original=target.read_text(encoding='utf-8').split('/* Fixed Nepali labels on English pages */')[0].rstrip()
-original=original.replace("font-family: 'Noto Sans Devanagari';","font-family: 'Kavach Devanagari';")
-target.write_text(original+'\n\n/* Fixed Nepali labels on English pages */\n'+css.replace(source,'/assets/fonts/'+name)+'\n',encoding='utf-8')
+target=ROOT/'assets/css/design.css';sheet=target.read_text(encoding='utf-8')
+marker='/* Fixed Nepali labels on English pages */\n';start=sheet.index(marker)+len(marker);end=sheet.index('}',start)+1
+face=css[css.index('@font-face'):css.index('}')+1].replace(source,'/assets/fonts/'+name)
+target.write_text(sheet[:start]+face+sheet[end:],encoding='utf-8',newline='\n')
 print(f'Nepali fixed-label subset: {len(data)} bytes; full Nepali font retained')

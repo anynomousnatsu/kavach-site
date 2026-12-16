@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.1.6.0] - 2026-12-16
+
+### Added
+
+- A home pest control page: the Home Shield programme for flats and houses, when a one-off treatment is enough, every pest we treat in homes, and common questions.
+- Every page's footer links to all 16 pest pages and to the home page, so each pest page can be reached from anywhere on the site. The Nepali pages list the pests by their Nepali names.
+
+### Changed
+
+- The home page title and description now cover homes as well as businesses, and Lalitpur and Bhaktapur.
+- Search engines get more detail about the business and each page: other names in English and Nepali, the phone contact, which service each page is about, and which breadcrumb belongs to it.
+- Shared links carry the image type and a text description of the image on X/Twitter.
+
 ## [0.1.5.0] - 2026-12-16
 
 ### Added

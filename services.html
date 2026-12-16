@@ -19,6 +19,7 @@
 <meta property="og:site_name" content="Kavach Pest Management">
 <meta property="og:locale" content="en_NP">
 <meta property="og:image" content="https://kavachpest.com/assets/img/og-kavach-record.jpg">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Kavach: commercial pest control in Kathmandu, beside a blank service record">
@@ -26,6 +27,7 @@
 <meta name="twitter:title" content="Pest Control Services in Kathmandu | Kavach">
 <meta name="twitter:description" content="Pest control programmes for restaurants, hotels, dry warehouses and homes in the Kathmandu Valley, plus ten one-off treatments. Visits 5 AM to 9 PM.">
 <meta name="twitter:image" content="https://kavachpest.com/assets/img/og-kavach-record.jpg">
+<meta name="twitter:image:alt" content="Kavach: commercial pest control in Kathmandu, beside a blank service record">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -34,11 +36,25 @@
       "@type": "LocalBusiness",
       "@id": "https://kavachpest.com/#business",
       "name": "Kavach Pest Management",
+      "alternateName": [
+        "Kavach",
+        "कवच पेस्ट म्यानेजमेन्ट"
+      ],
       "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
       "url": "https://kavachpest.com/",
       "image": "https://kavachpest.com/assets/img/og-kavach-record.jpg",
       "logo": "https://kavachpest.com/favicon.svg",
       "telephone": "+977-9818499308",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+977-9818499308",
+        "contactType": "customer service",
+        "areaServed": "NP",
+        "availableLanguage": [
+          "en",
+          "ne"
+        ]
+      },
       "currenciesAccepted": "NPR",
       "areaServed": [
         {
@@ -63,6 +79,20 @@
         "ne"
       ],
       "slogan": "Every visit, on record."
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kavachpest.com/#website",
+      "url": "https://kavachpest.com/",
+      "name": "Kavach Pest Management",
+      "alternateName": "Kavach",
+      "inLanguage": [
+        "en-NP",
+        "ne-NP"
+      ],
+      "publisher": {
+        "@id": "https://kavachpest.com/#business"
+      }
     },
     {
       "@type": "Service",
@@ -115,7 +145,7 @@
       "name": "Home Shield: residential pest control",
       "serviceType": "Residential pest control",
       "description": "Four scheduled pest control visits a year for apartments and houses in the Kathmandu Valley, with a free return visit if pests come back within 48 hours.",
-      "url": "https://kavachpest.com/services",
+      "url": "https://kavachpest.com/home-pest-control",
       "provider": {
         "@id": "https://kavachpest.com/#business"
       },
@@ -126,6 +156,7 @@
     },
     {
       "@type": "BreadcrumbList",
+      "@id": "https://kavachpest.com/services#breadcrumb",
       "itemListElement": [
         {
           "@type": "ListItem",
@@ -147,6 +178,12 @@
       "url": "https://kavachpest.com/services",
       "name": "Pest Control Services in Kathmandu | Kavach",
       "inLanguage": "en-NP",
+      "isPartOf": {
+        "@id": "https://kavachpest.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://kavachpest.com/services#breadcrumb"
+      },
       "about": {
         "@id": "https://kavachpest.com/#business"
       }
@@ -225,9 +262,9 @@
   <section class="section" id="home-shield">
     <div class="wrap split">
       <div class="prose">
-        <h2>Regular visits for homes</h2>
+        <h2><a href="/home-pest-control">Regular visits for homes</a></h2>
         <p>Home Shield covers apartments, houses and duplexes with <b>four scheduled visits a year</b> for crawling and flying pests.</p>
-        <p><a href="/contact?facility_type=Residential">Request a quote for your home</a></p>
+        <p>See <a href="/home-pest-control">home pest control</a> for what a visit covers, or <a href="/contact?facility_type=Residential">request a quote for your home</a>.</p>
       </div>
       <ul class="checks">
         <li>Products and re-entry times are written on your record.</li>
@@ -327,13 +364,34 @@
       <li><a href="/restaurant-pest-control">Restaurants</a></li>
       <li><a href="/hotel-pest-control">Hotels</a></li>
       <li><a href="/warehouse-pest-control">Warehouses</a></li>
+      <li><a href="/home-pest-control">Homes</a></li>
       <li><a href="/services">All services</a></li>
-      <li><a href="/services#pests">All pests</a></li>
-      <li><a href="/cockroach-control">Cockroach control</a></li>
-      <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/resources">Guides</a></li>
       <li><a href="/contact">Contact</a></li>
       <li><a href="/privacy">Privacy</a></li>
     </ul>
+    <nav class="foot-pests" aria-label="Pests we treat">
+      <p><b>Pests we treat</b></p>
+      <ul>
+        <li><a href="/cockroach-control">Cockroach control</a></li>
+        <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
+        <li><a href="/rodent-control">Rat and mouse control</a></li>
+        <li><a href="/termite-control">Termite treatment</a></li>
+        <li><a href="/mosquito-control">Mosquito control</a></li>
+        <li><a href="/ant-control">Ant control</a></li>
+        <li><a href="/fly-control">Fly control</a></li>
+        <li><a href="/lizard-control">House lizards</a></li>
+        <li><a href="/pigeon-control">Pigeon nets</a></li>
+        <li><a href="/snake-removal">Snake removal</a></li>
+        <li><a href="/spider-control">Spider control</a></li>
+        <li><a href="/centipede-and-scorpion-control">Centipedes and scorpions</a></li>
+        <li><a href="/wasp-and-hornet-control">Wasp and hornet nests</a></li>
+        <li><a href="/tick-and-flea-control">Ticks and fleas</a></li>
+        <li><a href="/silverfish-control">Silverfish</a></li>
+        <li><a href="/grain-insect-control">Rice weevils</a></li>
+      </ul>
+    </nav>
   </div>
 </footer>
 

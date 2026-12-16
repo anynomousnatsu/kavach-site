@@ -1,6 +1,6 @@
 # Kavach Pest Management — Website
 
-Static site with 31 intended indexable pages, plus two noindex legacy/error
+Static site with 32 intended indexable pages, plus two noindex legacy/error
 templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 
 **Phone:** 981-8499308 (`+977 9818499308`) — WhatsApp and tap-to-call on every page. No Viber.
@@ -14,6 +14,7 @@ templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 | `restaurant-pest-control.html` | `/restaurant-pest-control` | Kitchen Shield sector page |
 | `hotel-pest-control.html` | `/hotel-pest-control` | Room Shield sector page — quarterly room inspections, bed-bug treatment |
 | `warehouse-pest-control.html` | `/warehouse-pest-control` | Store Shield sector page — dry warehouses and godowns only |
+| `home-pest-control.html` | `/home-pest-control` | Home Shield page — four visits a year for flats and houses, pest list, one-off vs programme |
 | `pricing.html` | `/pricing` | How quoting works: `#inspection` routes, programme terms, `#guarantee` callback clause |
 | `about.html` | `/about` | Why records, four operating rules, what we don't do |
 | `contact.html` | `/contact` | Quote form that opens WhatsApp + direct contact |
@@ -44,7 +45,7 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 
 ## Design system
 
-Plain and readable, built around the service record. One stylesheet for all 33 pages:
+Plain and readable, built around the service record. One stylesheet for all 34 pages:
 edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
 `design.min.css`. Commit both; there is no build step on the hosting platform.
 
@@ -95,6 +96,8 @@ serving both, or you split your own ranking signal in half.
 
 Cloudflare serves clean URLs and 307s `/x.html` to `/x`, so canonicals are extensionless.
 Internal links point straight at the extensionless URLs — never link to `.html`.
+The footer on every page links to all four sector pages and all 16 pest pages
+(the Nepali footers use the Nepali pest names). Add any new pest page there too.
 
 **In place on every page:** individual `<title>`, concise `<meta description>`,
 explicit `robots`, canonical, full Open Graph and
@@ -106,13 +109,13 @@ or `lang="ne-NP"` for the two Nepali pages. No
 
 | Type | Where | Notes |
 |---|---|---|
-| `LocalBusiness` (`/#business`) | every page | Service-area business: no address, no opening hours until days are confirmed |
-| `Service` | services, each sector page and the 16 pest pages | `@id` = page URL + `#service`; no `Offer` or price markup |
+| `LocalBusiness` (`/#business`) | every page | Service-area business: no address, no opening hours until days are confirmed. `alternateName` (English/Nepali) and a phone `contactPoint` |
+| `Service` | services, each sector page (including homes) and the 16 pest pages | `@id` = page URL + `#service`, with `description` and `url`; the page's `WebPage` names it as `mainEntity`; no `Offer` or price markup |
 | `WebPage` / `ContactPage` | existing public pages | Page entity separate from the business ID |
 | `Article` | three buyer guides | Organization author, actual content date and relevant programme links |
 | `CollectionPage` | resources | Guide hub |
-| `BreadcrumbList` | inner pages | Sector pages: Home → Services → sector, matching the visible breadcrumb |
-| `WebSite` | home | site name handling |
+| `BreadcrumbList` | inner pages | `@id` = page URL + `#breadcrumb`, referenced by the page entity. Sector pages: Home → Services → sector, matching the visible breadcrumb |
+| `WebSite` (`/#website`) | every page | Site name handling; every page entity points at it with `isPartOf` |
 
 Never use `PestControlService` (not a schema.org type), and never add `Review` or
 `AggregateRating` nodes without real, permitted reviews.

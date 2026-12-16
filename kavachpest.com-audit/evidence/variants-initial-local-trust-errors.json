@@ -1,0 +1,67 @@
+{
+  "measured_at_utc": "2026-10-21T14:09:48.107709+00:00",
+  "method": "Bundled url_safety.safe_requests_get; fixed domain allowlist; no form submission",
+  "probes": [
+    {
+      "requested_url": "http://kavachpest.com/",
+      "chain": [
+        {
+          "url": "http://kavachpest.com/",
+          "status": 301,
+          "location": "https://kavachpest.com/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:09:44 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "Server-Timing": "cfEdge;dur=15,cfOrigin;dur=0",
+            "Location": "https://kavachpest.com/",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Gtu3HXhCRVnaBJEEiXqWQjcL%2Fz8zpSNFsI9yYcm2d5gdiaHitAda%2FnQPTux4hj%2BCuyfSpDHfKaGH7OPUQHeQSttPmKC%2Fmcf0Ibv%2Fod3LrJXIqs8lf9d9y4ltVGs0ufrH1g%3D%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d77b991d9e82-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 534,
+          "sha256": "0dc831c28108ec281cd36a312a444c3cf079081a0fb3936406f243cb3fe24778"
+        }
+      ],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://www.kavachpest.com/",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='www.kavachpest.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://kavachpest.com/index.html",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: /index.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://kavachpest.com/services.html",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: /services.html (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://kavachpest.com/services/",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: /services/ (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://kavachpest.com/thank-you",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: /thank-you (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://kavachpest.com/audit-missing-page-20261021",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: /audit-missing-page-20261021 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    },
+    {
+      "requested_url": "https://kavachpest.com/404",
+      "chain": [],
+      "error": "HTTPSConnectionPool(host='kavachpest.com', port=443): Max retries exceeded with url: /404 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1006)')))"
+    }
+  ]
+}

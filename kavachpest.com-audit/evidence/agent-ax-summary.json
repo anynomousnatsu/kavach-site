@@ -1,0 +1,296 @@
+{
+  "date": "2026-10-21",
+  "method": "CDP exposed-role/name review on saved browser trees; no axe rules or Agent-UX scoring applied",
+  "snapshots": [
+    {
+      "file": "contact-mobile-ax.json",
+      "nodes": 351,
+      "exposed_nodes": 300,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 24,
+        "banner": 1,
+        "main": 1,
+        "contentinfo": 1,
+        "generic": 11,
+        "StaticText": 74,
+        "button": 2,
+        "heading": 8,
+        "paragraph": 11,
+        "list": 3,
+        "InlineTextBox": 98,
+        "form": 1,
+        "listitem": 17,
+        "emphasis": 3,
+        "strong": 1,
+        "LineBreak": 2,
+        "LabelText": 8,
+        "combobox": 4,
+        "textbox": 4,
+        "image": 1,
+        "MenuListPopup": 4,
+        "option": 20
+      },
+      "interactive_count": 34,
+      "unnamed_exposed_interactive": [],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "FACILITY TYPE",
+          "backendDOMNodeId": 6
+        },
+        {
+          "role": "combobox",
+          "name": "CITY",
+          "backendDOMNodeId": 7
+        },
+        {
+          "role": "textbox",
+          "name": "AREA (SQ FT OR ROOMS)",
+          "backendDOMNodeId": 8
+        },
+        {
+          "role": "combobox",
+          "name": "WHAT DO YOU NEED?",
+          "backendDOMNodeId": 9
+        },
+        {
+          "role": "textbox",
+          "name": "YOUR NAME",
+          "backendDOMNodeId": 10
+        },
+        {
+          "role": "textbox",
+          "name": "LOCATION / AREA",
+          "backendDOMNodeId": 11
+        },
+        {
+          "role": "combobox",
+          "name": "MAIN PEST ISSUE (OPTIONAL)",
+          "backendDOMNodeId": 12
+        },
+        {
+          "role": "textbox",
+          "name": "WHAT HAVE YOU SEEN, AND WHERE? INCLUDE AFFECTED ROOMS OR VISIT CONSTRAINTS.",
+          "backendDOMNodeId": 13
+        }
+      ],
+      "buttons": [
+        "MENU",
+        "SEND ON WHATSAPP"
+      ]
+    },
+    {
+      "file": "desktop-ax.json",
+      "nodes": 746,
+      "exposed_nodes": 623,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 48,
+        "banner": 1,
+        "main": 1,
+        "contentinfo": 1,
+        "StaticText": 164,
+        "navigation": 1,
+        "generic": 41,
+        "heading": 16,
+        "paragraph": 21,
+        "list": 8,
+        "InlineTextBox": 224,
+        "form": 1,
+        "figure": 4,
+        "group": 8,
+        "article": 3,
+        "listitem": 34,
+        "emphasis": 7,
+        "LineBreak": 7,
+        "button": 1,
+        "Figcaption": 3,
+        "image": 8,
+        "DisclosureTriangle": 8,
+        "strong": 1,
+        "LabelText": 2,
+        "combobox": 1,
+        "textbox": 1,
+        "MenuListPopup": 1,
+        "option": 6
+      },
+      "interactive_count": 51,
+      "unnamed_exposed_interactive": [],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "Facility type",
+          "backendDOMNodeId": 29
+        },
+        {
+          "role": "textbox",
+          "name": "Area in square feet",
+          "backendDOMNodeId": 30
+        }
+      ],
+      "buttons": [
+        "CONTINUE"
+      ]
+    },
+    {
+      "file": "laptop-ax.json",
+      "nodes": 746,
+      "exposed_nodes": 623,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 48,
+        "banner": 1,
+        "main": 1,
+        "contentinfo": 1,
+        "StaticText": 164,
+        "navigation": 1,
+        "generic": 41,
+        "heading": 16,
+        "paragraph": 21,
+        "list": 8,
+        "InlineTextBox": 224,
+        "form": 1,
+        "figure": 4,
+        "group": 8,
+        "article": 3,
+        "listitem": 34,
+        "emphasis": 7,
+        "LineBreak": 7,
+        "button": 1,
+        "Figcaption": 3,
+        "image": 8,
+        "DisclosureTriangle": 8,
+        "strong": 1,
+        "LabelText": 2,
+        "combobox": 1,
+        "textbox": 1,
+        "MenuListPopup": 1,
+        "option": 6
+      },
+      "interactive_count": 51,
+      "unnamed_exposed_interactive": [],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "Facility type",
+          "backendDOMNodeId": 22
+        },
+        {
+          "role": "textbox",
+          "name": "Area in square feet",
+          "backendDOMNodeId": 23
+        }
+      ],
+      "buttons": [
+        "CONTINUE"
+      ]
+    },
+    {
+      "file": "mobile-ax.json",
+      "nodes": 734,
+      "exposed_nodes": 613,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 42,
+        "banner": 1,
+        "main": 1,
+        "contentinfo": 1,
+        "generic": 41,
+        "StaticText": 159,
+        "button": 2,
+        "heading": 16,
+        "paragraph": 21,
+        "list": 7,
+        "InlineTextBox": 231,
+        "form": 1,
+        "figure": 4,
+        "group": 8,
+        "article": 3,
+        "listitem": 29,
+        "emphasis": 7,
+        "LineBreak": 7,
+        "Figcaption": 3,
+        "image": 8,
+        "DisclosureTriangle": 8,
+        "strong": 1,
+        "LabelText": 2,
+        "combobox": 1,
+        "textbox": 1,
+        "MenuListPopup": 1,
+        "option": 6
+      },
+      "interactive_count": 46,
+      "unnamed_exposed_interactive": [],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "Facility type",
+          "backendDOMNodeId": 7
+        },
+        {
+          "role": "textbox",
+          "name": "Area in square feet",
+          "backendDOMNodeId": 8
+        }
+      ],
+      "buttons": [
+        "MENU",
+        "CONTINUE"
+      ]
+    },
+    {
+      "file": "tablet-ax.json",
+      "nodes": 712,
+      "exposed_nodes": 591,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 42,
+        "banner": 1,
+        "main": 1,
+        "contentinfo": 1,
+        "generic": 41,
+        "StaticText": 159,
+        "button": 2,
+        "heading": 16,
+        "paragraph": 21,
+        "list": 7,
+        "InlineTextBox": 209,
+        "form": 1,
+        "figure": 4,
+        "group": 8,
+        "article": 3,
+        "listitem": 29,
+        "emphasis": 7,
+        "LineBreak": 7,
+        "Figcaption": 3,
+        "image": 8,
+        "DisclosureTriangle": 8,
+        "strong": 1,
+        "LabelText": 2,
+        "combobox": 1,
+        "textbox": 1,
+        "MenuListPopup": 1,
+        "option": 6
+      },
+      "interactive_count": 46,
+      "unnamed_exposed_interactive": [],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "Facility type",
+          "backendDOMNodeId": 9
+        },
+        {
+          "role": "textbox",
+          "name": "Area in square feet",
+          "backendDOMNodeId": 10
+        }
+      ],
+      "buttons": [
+        "MENU",
+        "CONTINUE"
+      ]
+    }
+  ]
+}

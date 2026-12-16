@@ -1,0 +1,69 @@
+{
+  "menuTrigger": "<div class=\"elementor-element elementor-element-389c394 elementor-widget__width-auto elementor-widget-tablet__width-auto nav-icon elementor-view-default elementor-widget elementor-widget-icon\" data-id=\"389c394\" data-element_type=\"widget\" data-settings=\"{&quot;ekit_we_effect_on&quot;:&quot;none&quot;}\" data-widget_type=\"icon.default\"><div class=\"elementor-icon-wrapper\"><div class=\"elementor-icon\">\n<svg aria-hidden=\"true\" class=\"e-font-icon-svg e-fas-bars\" viewBox=\"0 0 448 512\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z\"></path></svg></div></div></div>",
+  "afterClick": {
+    "dialogs": 0,
+    "visibleLinks": [
+      {
+        "text": "",
+        "href": "https://sayonarapestmanagement.com.np"
+      },
+      {
+        "text": "Home",
+        "href": "https://sayonarapestmanagement.com.np/"
+      },
+      {
+        "text": "About Us",
+        "href": "https://sayonarapestmanagement.com.np/about-us/"
+      },
+      {
+        "text": "Services",
+        "href": "https://sayonarapestmanagement.com.np/services/"
+      },
+      {
+        "text": "Contact Us",
+        "href": "https://sayonarapestmanagement.com.np/contact-us/"
+      },
+      {
+        "text": "Gallery",
+        "href": "#"
+      },
+      {
+        "text": "GET QUOTE",
+        "href": "#elementor-action%3Aaction%3Dpopup%3Aopen%26settings%3DeyJpZCI6Ijk4NCIsInRvZ2dsZSI6ZmFsc2V9"
+      },
+      {
+        "text": "OUR SERVICES",
+        "href": "https://sayonarapestmanagement.com.np/services/"
+      },
+      {
+        "text": "CONTACT US",
+        "href": "https://sayonarapestmanagement.com.np/contact-us/"
+      },
+      {
+        "text": "Facebook",
+        "href": "https://www.facebook.com/sayonara.pestmanagement/"
+      },
+      {
+        "text": "Instagram",
+        "href": "https://www.instagram.com/sayonara_pest_control/"
+      },
+      {
+        "text": "Tiktok",
+        "href": "https://www.tiktok.com/@sayonara.pest.mngmt.svc"
+      }
+    ]
+  },
+  "selects": [
+    {
+      "outerHTML": "<select class=\"wpcf7-form-control wpcf7-select wpcf7-validates-as-required\" aria-required=\"true\" aria-invalid=\"false\" name=\"ChooseLocation\"><option value=\"Select Location*\">Select Location*</option><option value=\"Kathmandu\">Kathmandu</option><option value=\"Bhaktapur\">Bhaktapur</option><option value=\"Lalitpur\">Lalitpur</option><option value=\"Kirtipur\">Kirtipur</option></select>",
+      "labels": [],
+      "name": null,
+      "id": ""
+    }
+  ],
+  "comboboxes": [
+    {
+      "name": ""
+    }
+  ]
+}

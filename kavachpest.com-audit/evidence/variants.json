@@ -1,0 +1,337 @@
+{
+  "measured_at_utc": "2026-10-21T14:10:25.872302+00:00",
+  "method": "Bundled url_safety.safe_requests_session; fixed domain allowlist; Python/Windows system TLS trust; certificate verification enabled; no form submission",
+  "probes": [
+    {
+      "requested_url": "http://kavachpest.com/",
+      "chain": [
+        {
+          "url": "http://kavachpest.com/",
+          "status": 301,
+          "location": "https://kavachpest.com/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:20 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "Location": "https://kavachpest.com/",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=y8xf3UdnUpgX%2BNyrrDAaNbgFpQbwZerhl7uXqygWV%2FRmqFz488hS3Qp%2BYU17YOMdu3gsJP5MlaOvzhA73IbpjEnWNjYuwBG7UUISjC0K7InSWj1Bgg96niAnQ1P2rYohpQ%3D%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d85ede0d7674-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 167,
+          "sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
+        },
+        {
+          "url": "https://kavachpest.com/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:20 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "HIT",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=QPb%2Bq506jP5FZ3yuGb263fO42kbuCIxmkj%2BExZBLiASGhqv2qeHQDd%2FHDbM%2Fzk0fFEurtDCfkh9aL0OKBuoMYQtcJr383qwWvARLLoEXaekC%2FBZM4I37cDFjE2f%2B2Qg15Q%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d85fef019e7a-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 35841,
+          "sha256": "576497f1f9694686853fca3c8165ecf18ee27053af3463e637cc83337a068418",
+          "body_file": "variant-0.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://www.kavachpest.com/",
+      "chain": [
+        {
+          "url": "https://www.kavachpest.com/",
+          "status": 301,
+          "location": "https://kavachpest.com/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:21 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "Location": "https://kavachpest.com/",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=G0%2BRzfX5NADmqgRcTZO1Cny92TUb39fJweaZIE15zn4575DiGkumv52GYidWSnl2z0mwtXiyd6hHOKjtIJ5e%2BnvBFZJ6VSGsJwKoQUbORvx4zvckvJwDLpki382Qp%2BjHO3ktrdg%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d863185d98d6-KTM"
+          },
+          "bytes": 167,
+          "sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
+        },
+        {
+          "url": "https://kavachpest.com/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:21 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "HIT",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ctro9%2BBcyRA8aDuubBJT0Wwk8nKoJCTsXYNvCwHL6X5G26j3ud34%2BZiTWNNpzrVm5CDm6BEq%2FsGk771GxA2RxA%2BkP1kClBxa%2Bw0IGwzKUDCNw9OtnHob6aRleS8SvTQcBw%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d8640f45d8b9-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 35841,
+          "sha256": "576497f1f9694686853fca3c8165ecf18ee27053af3463e637cc83337a068418",
+          "body_file": "variant-1.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://kavachpest.com/index.html",
+      "chain": [
+        {
+          "url": "https://kavachpest.com/index.html",
+          "status": 307,
+          "location": "/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:22 GMT",
+            "Content-Length": "0",
+            "Connection": "keep-alive",
+            "Location": "/",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Y3Z44c2u7bndDEuab%2Fu40gqGAsooYYe3YU0inQxeBJrufLSI%2B5ORYl9Yx3LqlY5lFryQavZGQ5%2Fff6DMPoKyp6sUP9QimNg9bxB1haMLrC1Nne2pW5NORmon%2F%2FFne7vPmg%3D%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d8676f989e77-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://kavachpest.com/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:22 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "HIT",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=ZrQwlBCkiQeJk3ls0e3jSPt7680ly42GDFmxQ5t2Rkg24dgGPA8UUbJnjx%2FPuTo7VDthJcBOQkbc3XObyLbLAvMgmm2ni7oRHMGpuV8ubzD9job93tdtmA2EbRNeyLXwpw%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d8686e154365-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 35841,
+          "sha256": "576497f1f9694686853fca3c8165ecf18ee27053af3463e637cc83337a068418",
+          "body_file": "variant-2.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://kavachpest.com/services.html",
+      "chain": [
+        {
+          "url": "https://kavachpest.com/services.html",
+          "status": 307,
+          "location": "/services",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:22 GMT",
+            "Content-Length": "0",
+            "Connection": "keep-alive",
+            "Location": "/services",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9HyJDK82uf%2BkqCv1ukVJ%2FHLeWfry1ChHZSoZm3QRzr0dMupzk4Rrs35t6uYYVOG8oJ0dOD2LKcitcsNEXfT5fUjontxva%2BpQqhi0XP5vqK6r3XOPD71kmV40AH1A7Vvuqw%3D%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d86bd8332969-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://kavachpest.com/services",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:22 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "HIT",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=L4SJ4f5rrm%2BCbwA1BcxMYHSbKbloiD%2Fxg%2F96LDZZRKJ%2Bs1aqicr41hM12h%2BREZk7kZMFSgYcB8gVwx%2BnFnEkPUPrVBMGCMbVsbVGgTiVbBkVg9DgL%2F9ABdMFSOoxLgg%2ByA%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d86cea1d98d6-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 34749,
+          "sha256": "b39a309fefcb41a99a3c23dce2e138f16eb1152b1dcc5da338745c76255e5e7e",
+          "body_file": "variant-3.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/services",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://kavachpest.com/services/",
+      "chain": [
+        {
+          "url": "https://kavachpest.com/services/",
+          "status": 307,
+          "location": "/services",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:23 GMT",
+            "Content-Length": "0",
+            "Connection": "keep-alive",
+            "Location": "/services",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=9%2FW0niloM3jguc3Xxo2da4cjpq%2Fm4cCF2sbl00s6CDfhPlBJRnVSK5NfCPxxTmHuQuV6lKhwoZsUi7yxEjx2Qyg6ypIHknj8zl1U9ibfi4K5tb3VeKYeTnzLxpWoUIai4Q%3D%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d8705fbc9888-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://kavachpest.com/services",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:23 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "HIT",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=J0vcJ25Hp4Q%2FYnq7fbiit5UZX9qO0elqUARLKtEJpzO%2BYtFnaZSrhjViecNLaLa70yRDWA3SfFDl69nOXvu6AAmFmLKFnRk%2FDDSE6liMqn3CbjXGLwJV8LhOSqRhMfPL%2FA%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d8715cd0c6af-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 34749,
+          "sha256": "b39a309fefcb41a99a3c23dce2e138f16eb1152b1dcc5da338745c76255e5e7e",
+          "body_file": "variant-4.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/services",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://kavachpest.com/thank-you",
+      "chain": [
+        {
+          "url": "https://kavachpest.com/thank-you",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:24 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "MISS",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=RTi2icjDX7rXiCwI781EBQB4XEfWrzn6oiN8IbBmD6tKqaSRkzjiXhPmaWfKCxHE29hziw0EyKIfKbWyYxbpPghrFtwVJsO14tBD%2BuHNiOYUO72f%2BgkqL7L0BnLBFxHlPg%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d8750d11cf60-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 10728,
+          "sha256": "e667afafc6157ab5f01312b2a96b0ae435ac6e9b85e0608eeb03a30a5c9987e2",
+          "body_file": "variant-5.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/thank-you",
+      "final_status": 200,
+      "redirects": 0
+    },
+    {
+      "requested_url": "https://kavachpest.com/audit-missing-page-20261021",
+      "chain": [
+        {
+          "url": "https://kavachpest.com/audit-missing-page-20261021",
+          "status": 404,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:25 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "MISS",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=FswtC65bdabXyDiemAiPC3teuOhiSRX%2FVMPOyFxXPNfsQJP8rhihTEeBIW29%2B123LW80EfLov8DIuheXUXwU58D%2BbYNkZx5QxT1gz1iJV0TP07u1hAxNDnXwSNqoG7omFQ%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d879e8434f3c-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 10375,
+          "sha256": "071fbb435e016b6d04d348c8761ad3a1d42c129b7706e1f8be1a898ac58ab346",
+          "body_file": "variant-6.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/audit-missing-page-20261021",
+      "final_status": 404,
+      "redirects": 0
+    },
+    {
+      "requested_url": "https://kavachpest.com/404",
+      "chain": [
+        {
+          "url": "https://kavachpest.com/404",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:10:25 GMT",
+            "Content-Type": "text/html",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "CF-Cache-Status": "HIT",
+            "Cache-Control": "public, max-age=0, must-revalidate",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=zwKVpoEVECtXJzLpYh20WXVA%2FO46vHrVhPganlzcsOoTeWdU0SbA%2FCt0ectae8iAlJzsoQNya2TDz4hhAwsx8D41MH0F%2FvM9Nf5%2BO6Z88GBaY%2BkPHALN2TN2Nx5mkhH8bw%3D%3D\"}]}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e0d87e7d47b01a-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 10375,
+          "sha256": "071fbb435e016b6d04d348c8761ad3a1d42c129b7706e1f8be1a898ac58ab346",
+          "body_file": "variant-7.html"
+        }
+      ],
+      "final_url": "https://kavachpest.com/404",
+      "final_status": 200,
+      "redirects": 0
+    }
+  ]
+}

@@ -1,0 +1,1594 @@
+{
+  "date": "2026-10-21",
+  "method": "offline saved live HTML; JSON syntax and bounded property checks, not official Google validator",
+  "page_count": 17,
+  "blocks": 17,
+  "top_level_types": {
+    "LocalBusiness": 17,
+    "WebSite": 1,
+    "WebPage": 11,
+    "BreadcrumbList": 16,
+    "Service": 9,
+    "ContactPage": 2,
+    "Article": 3,
+    "CollectionPage": 1
+  },
+  "all_types": {
+    "LocalBusiness": 17,
+    "City": 57,
+    "AdministrativeArea": 26,
+    "OfferCatalog": 1,
+    "Offer": 3,
+    "Service": 10,
+    "UnitPriceSpecification": 3,
+    "QuantitativeValue": 3,
+    "WebSite": 1,
+    "WebPage": 11,
+    "BreadcrumbList": 16,
+    "ListItem": 35,
+    "ContactPage": 2,
+    "Article": 3,
+    "CollectionPage": 1
+  },
+  "pages": [
+    {
+      "url": "https://kavachpest.com/",
+      "body_file": "pages/home.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "WebSite",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record.",
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Pest control programmes",
+            "itemListElement": [
+              {
+                "@type": "Offer",
+                "url": "https://kavachpest.com/restaurant-pest-control",
+                "itemOffered": {
+                  "@type": "Service",
+                  "@id": "https://kavachpest.com/restaurant-pest-control#service",
+                  "name": "Kitchen Shield: restaurant and commercial kitchen pest control"
+                },
+                "priceSpecification": {
+                  "@type": "UnitPriceSpecification",
+                  "minPrice": 4000,
+                  "priceCurrency": "NPR",
+                  "unitCode": "MON",
+                  "unitText": "per month, from, on a 12-month contract"
+                },
+                "eligibleDuration": {
+                  "@type": "QuantitativeValue",
+                  "value": 12,
+                  "unitCode": "MON"
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [],
+      "static_semantics": {
+        "main": 1,
+        "nav": 2,
+        "form": 1,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/about",
+      "body_file": "pages/about.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "About",
+            "item": "https://kavachpest.com/about"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 2,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/bed-bug-treatment",
+      "body_file": "pages/bed-bug-treatment.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "WebPage",
+        "BreadcrumbList",
+        "Service"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Bed Bug Treatment in Kathmandu Valley | Kavach",
+            "item": "https://kavachpest.com/bed-bug-treatment"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/cockroach-control",
+      "body_file": "pages/cockroach-control.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "WebPage",
+        "BreadcrumbList",
+        "Service"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Cockroach Control in Kathmandu Valley | Kavach",
+            "item": "https://kavachpest.com/cockroach-control"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/contact",
+      "body_file": "pages/contact.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ContactPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://kavachpest.com/contact"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 2,
+        "form": 1,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/contact-nepali",
+      "body_file": "pages/contact-nepali.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "BreadcrumbList",
+        "ContactPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Contact",
+            "item": "https://kavachpest.com/contact-nepali"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 2,
+        "form": 1,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/hotel-bed-bug-preparation",
+      "body_file": "pages/hotel-bed-bug-preparation.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Article",
+        "BreadcrumbList"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [
+        {
+          "@type": "Article",
+          "@id": "https://kavachpest.com/hotel-bed-bug-preparation#page",
+          "url": "https://kavachpest.com/hotel-bed-bug-preparation",
+          "name": "Hotel Bed-Bug Assessment: Preparation Checklist | Kavach",
+          "description": "A hotel manager checklist for a bed-bug assessment: room counts, observations, access and records, with inspection and treatment kept separate.",
+          "inLanguage": "en-NP",
+          "about": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "dateModified": "2026-10-12",
+          "headline": "Hotel Bed-Bug Assessment: Preparation Checklist | Kavach",
+          "datePublished": "2026-10-12",
+          "author": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "publisher": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "mainEntityOfPage": {
+            "@id": "https://kavachpest.com/hotel-bed-bug-preparation"
+          }
+        }
+      ],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Hotel Bed-Bug Assessment: Preparation Checklist | Kavach",
+            "item": "https://kavachpest.com/hotel-bed-bug-preparation"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/hotel-pest-control",
+      "body_file": "pages/hotel-pest-control.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Service",
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://kavachpest.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Hotels",
+            "item": "https://kavachpest.com/hotel-pest-control"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/nepali",
+      "body_file": "pages/nepali.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "गृहपृष्ठ",
+            "item": "https://kavachpest.com/nepali"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "काठमाडौं, ललितपुर र भक्तपुरमा पेस्ट कन्ट्रोल | कवच",
+            "item": "https://kavachpest.com/nepali"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/pricing",
+      "body_file": "pages/pricing.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://kavachpest.com/pricing"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 2,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/privacy",
+      "body_file": "pages/privacy.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "WebPage",
+        "BreadcrumbList"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Privacy and Enquiry Information | Kavach",
+            "item": "https://kavachpest.com/privacy"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/resources",
+      "body_file": "pages/resources.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "CollectionPage",
+        "BreadcrumbList"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Commercial Pest-Control Guides in Kathmandu | Kavach",
+            "item": "https://kavachpest.com/resources"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/restaurant-pest-control",
+      "body_file": "pages/restaurant-pest-control.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Service",
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://kavachpest.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Restaurants",
+            "item": "https://kavachpest.com/restaurant-pest-control"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/restaurant-pest-control-records",
+      "body_file": "pages/restaurant-pest-control-records.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Article",
+        "BreadcrumbList"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [
+        {
+          "@type": "Article",
+          "@id": "https://kavachpest.com/restaurant-pest-control-records#page",
+          "url": "https://kavachpest.com/restaurant-pest-control-records",
+          "name": "Restaurant Pest-Control Records: A Buyer Checklist | Kavach",
+          "description": "What to check in a restaurant pest-control record: findings, products, station checks, next steps and the limits of a service certificate.",
+          "inLanguage": "en-NP",
+          "about": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "dateModified": "2026-10-12",
+          "headline": "Restaurant Pest-Control Records: A Buyer Checklist | Kavach",
+          "datePublished": "2026-10-12",
+          "author": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "publisher": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "mainEntityOfPage": {
+            "@id": "https://kavachpest.com/restaurant-pest-control-records"
+          }
+        }
+      ],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Restaurant Pest-Control Records: A Buyer Checklist | Kavach",
+            "item": "https://kavachpest.com/restaurant-pest-control-records"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/services",
+      "body_file": "pages/services.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Service",
+        "Service",
+        "Service",
+        "Service",
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://kavachpest.com/services"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 2,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/warehouse-pest-control",
+      "body_file": "pages/warehouse-pest-control.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Service",
+        "BreadcrumbList",
+        "WebPage"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Services",
+            "item": "https://kavachpest.com/services"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "Warehouses",
+            "item": "https://kavachpest.com/warehouse-pest-control"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    },
+    {
+      "url": "https://kavachpest.com/warehouse-pest-monitoring",
+      "body_file": "pages/warehouse-pest-monitoring.html",
+      "blocks": 1,
+      "syntax_errors": [],
+      "issues": [
+        "LocalBusiness: missing Google-required address"
+      ],
+      "top_level_types": [
+        "LocalBusiness",
+        "Article",
+        "BreadcrumbList"
+      ],
+      "business": [
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kavachpest.com/#business",
+          "name": "Kavach Pest Management",
+          "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+          "url": "https://kavachpest.com/",
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "logo": "https://kavachpest.com/favicon.svg",
+          "telephone": "+977-9818499308",
+          "currenciesAccepted": "NPR",
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Kathmandu"
+            },
+            {
+              "@type": "City",
+              "name": "Lalitpur"
+            },
+            {
+              "@type": "City",
+              "name": "Bhaktapur"
+            },
+            {
+              "@type": "AdministrativeArea",
+              "name": "Kathmandu Valley"
+            }
+          ],
+          "knowsLanguage": [
+            "en",
+            "ne"
+          ],
+          "slogan": "Every visit, on record."
+        }
+      ],
+      "articles": [
+        {
+          "@type": "Article",
+          "@id": "https://kavachpest.com/warehouse-pest-monitoring#page",
+          "url": "https://kavachpest.com/warehouse-pest-monitoring",
+          "name": "Dry-Warehouse Pest Monitoring: What to Record | Kavach",
+          "description": "A dry-warehouse manager checklist for numbered stations, goods-in observations, visit records and separately quoted proofing work.",
+          "inLanguage": "en-NP",
+          "about": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "dateModified": "2026-10-12",
+          "headline": "Dry-Warehouse Pest Monitoring: What to Record | Kavach",
+          "datePublished": "2026-10-12",
+          "author": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "publisher": {
+            "@id": "https://kavachpest.com/#business"
+          },
+          "image": "https://kavachpest.com/assets/img/og-card.jpg",
+          "mainEntityOfPage": {
+            "@id": "https://kavachpest.com/warehouse-pest-monitoring"
+          }
+        }
+      ],
+      "breadcrumbs": [
+        [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://kavachpest.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Dry-Warehouse Pest Monitoring: What to Record | Kavach",
+            "item": "https://kavachpest.com/warehouse-pest-monitoring"
+          }
+        ]
+      ],
+      "static_semantics": {
+        "main": 1,
+        "nav": 3,
+        "form": 0,
+        "unlabeled_controls_candidates": [],
+        "duplicate_ids": [],
+        "microdata_count": 0,
+        "schema_rdfa_count": 0,
+        "external_scripts": [
+          "/assets/js/analytics-config.js",
+          "/assets/js/enquiries.js",
+          "/assets/js/site.js",
+          "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+        ],
+        "webmcp_static_signal": false,
+        "ai_catalog_link": false,
+        "markdown_alternate": false
+      }
+    }
+  ]
+}

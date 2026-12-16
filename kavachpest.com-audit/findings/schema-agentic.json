@@ -1,0 +1,81 @@
+{
+  "date": "2026-10-21",
+  "status": "complete_with_measurement_limits",
+  "categories": [
+    {
+      "name": "Schema / Structured Data",
+      "score": 85,
+      "score_type": "editorial_audit_judgment",
+      "score_rubric": {"syntax": 25, "page_coverage": 25, "entity_content_consistency": 25, "google_feature_eligibility": 10, "maximum_per_dimension": 25},
+      "what_works": [
+        "17 JSON-LD blocks on 17 pages parse and use HTTPS Schema.org context.",
+        "16 BreadcrumbList nodes have named, ordered items and absolute URLs.",
+        "Article, Service, ContactPage, CollectionPage, WebPage and WebSite fit page purposes.",
+        "Telephone, coverage, restaurant minimum price/term and guide modified dates agree with visible content.",
+        "Five rendered homepage/contact snapshots retain the raw HTML JSON-LD."
+      ],
+      "findings": [
+        {
+          "id": "SCHEMA-01",
+          "title": "LocalBusiness lacks Google's required address",
+          "severity": "Medium",
+          "description": "All 17 LocalBusiness nodes omit address. The contact page says no walk-in office. This limits Google's Local Business structured-data eligibility; it is one repeated issue, not an indexing failure.",
+          "recommendation": "Only add a genuine, accurate address if appropriate to disclose and explain on-site. Otherwise retain truthful service-area markup and accept the feature limitation. Never invent location details.",
+          "affected_count": 17,
+          "evidence": ["evidence/schema-validation.json", "evidence/pages/contact.html"],
+          "source": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+        },
+        {
+          "id": "SCHEMA-02",
+          "title": "Visit hours remain prose-only",
+          "severity": "Info",
+          "description": "5 AM to 9 PM appointment windows appear in prose; no openingHoursSpecification. Weekdays and exceptions unverified.",
+          "recommendation": "Consider optional structured hours only after verifying days/exceptions; do not imply walk-in opening hours."
+        }
+      ],
+      "metrics": {"pages": 17, "json_ld_blocks": 17, "json_syntax_errors": 0, "microdata_schema_count": 0, "rdfa_schema_count": 0, "localbusiness": 17, "breadcrumb_lists": 16, "article": 3, "service_top_level_occurrences": 9, "distinct_service_ids": 6},
+      "limitations": ["No Google Rich Results Test execution", "No Schema.org online validator execution", "Historical publication dates unverified"]
+    },
+    {
+      "name": "AI Search Readiness",
+      "contribution": "agent_readiness_only_merge_with_geo",
+      "score": null,
+      "score_status": "Lighthouse/Agent-UX unavailable; manual diagnostics only",
+      "what_works": [
+        "Primary text/links in raw HTML on all 17 pages.",
+        "Reachable robots.txt consistently permits crawling.",
+        "No unnamed sampled exposed links/buttons/textboxes/comboboxes across five CDP snapshots.",
+        "Native labelled controls and one main landmark across 17 pages.",
+        "Discovery endpoints return genuine 404 status.",
+        "Quote form explains WhatsApp hand-off and final send by visitor."
+      ],
+      "findings": [
+        {
+          "id": "AGENT-01",
+          "title": "Formal Lighthouse and Agent-UX measurements unavailable",
+          "severity": "Info",
+          "description": "Managed runtime not ready; shared PSI mobile/desktop returned429. No fraction, denominator or heuristic score computed.",
+          "recommendation": "Collect a current Lighthouse/axe baseline when measurement access is available. Keep manual evidence separate."
+        },
+        {
+          "id": "AGENT-02",
+          "title": "Optional llms.txt and Markdown delivery absent",
+          "severity": "Info",
+          "description": "/llms.txt and /index.md return404; homepage Accept:text/markdown returns200 HTML. HTML readable.",
+          "recommendation": "Optional backlog only for a concrete maintainable user need; no ranking/citation gain established."
+        },
+        {
+          "id": "AGENT-03",
+          "title": "Optional agent protocols not established",
+          "severity": "Info",
+          "description": "No static WebMCP/catalog signal. Both catalog paths and API/OAuth/A2A/UCP discovery paths return404. Runtime tools not enumerated.",
+          "recommendation": "Do not add empty catalogs or protocols for nonexistent services. Preserve semantic forms."
+        }
+      ],
+      "metrics": {"lighthouse_mobile_fraction": null, "lighthouse_desktop_fraction": null, "lighthouse_version": null, "agent_ux_heuristic": null, "ax_snapshot_count": 5, "unnamed_sampled_exposed_interactive": 0, "observed_p0_failures": 0, "p0_coverage": "partial: verified-agent WAF and full accessibility rules not tested"},
+      "access_policy": {"training": "wildcard allow; no purpose group/Content-Signal", "search": "wildcard allow; inclusion/citation unmeasured", "user_triggered": "wildcard allow; actual agent/edge untested"},
+      "evidence": ["evidence/discovery.json", "evidence/agent-ax-summary.json", "evidence/browser.json", "evidence/robots.txt", "evidence/psi-mobile.json", "evidence/psi-desktop.json"],
+      "limitations": ["No bot UA spoofing", "No WAF logs", "No exhaustive keyboard/focus/overlay tests", "No form submission", "No runtime WebMCP enumeration"]
+    }
+  ]
+}

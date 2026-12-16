@@ -1,0 +1,61 @@
+{
+  "target": "https://kavachpest.com/",
+  "audit_date": "2026-10-21",
+  "timezone": "Asia/Katmandu",
+  "status": "complete",
+  "score": 96,
+  "score_type": "Severity-adjusted heuristic for measured technical checks; not a Google score",
+  "score_formula": "0.30*100 + 0.30*100 + 0.20*85 + 0.10*90 + 0.10*100 = 96",
+  "category_scores": [
+    {"category": "Crawlability", "score": 100, "weight": 0.30, "status": "pass", "checks": ["robots HTTP 200 permits crawling", "Declared sitemap HTTP 200 and valid XML", "17/17 canonical HTML pages HTTP 200", "All 17 reachable in at most two anchor-link clicks"]},
+    {"category": "Indexability signals", "score": 100, "weight": 0.30, "status": "pass", "checks": ["17/17 single matching self-canonicals", "No content-page noindex or X-Robots-Tag conflicts", "Reciprocal English/Nepali home and contact alternate sets", "Noindex present on thank-you and error responses"]},
+    {"category": "URL structure", "score": 85, "weight": 0.20, "status": "warn", "checks": ["Clean canonical paths", "HTTP and www normalize through one-hop 301", "All tested path redirects one hop", "Three path variants use temporary 307 for apparently permanent normalization"], "deduction": 15},
+    {"category": "Security", "score": 90, "weight": 0.10, "status": "warn", "checks": ["HTTPS TLS verification succeeds with system trust", "HTTP homepage redirects to HTTPS", "No HTTP image/script/link resource URLs in raw tags", "Five optional security response headers absent across 17 pages"], "deduction": 10},
+    {"category": "Raw HTML rendering dependency", "score": 100, "weight": 0.10, "status": "pass", "checks": ["Primary text and anchor navigation in raw HTML", "Critical metadata and JSON-LD in raw HTML", "Largest HTML response 36208 bytes"], "scope": "Raw HTML only; rendered DOM parity not measured"},
+    {"category": "Mobile", "score": null, "status": "not_measured", "notes": "Viewport present on 17/17; mobile geometry and rendered parity delegated to root audit"},
+    {"category": "Core Web Vitals", "score": null, "status": "delegated", "notes": "Root handles performance; no field measurements here"},
+    {"category": "Structured data eligibility", "score": null, "status": "delegated", "notes": "See schema specialist findings"},
+    {"category": "IndexNow", "score": null, "status": "not_measured", "notes": "Server-side submission integration cannot be inferred from HTML"}
+  ],
+  "findings": [
+    {
+      "id": "T1", "category": "Technical SEO", "severity": "medium", "priority": "P2",
+      "title": "Three permanent path variants return temporary 307 redirects",
+      "evidence": [{"url":"https://kavachpest.com/index.html", "status":307, "destination":"https://kavachpest.com/", "destination_status":200}, {"url":"https://kavachpest.com/services.html", "status":307, "destination":"https://kavachpest.com/services", "destination_status":200}, {"url":"https://kavachpest.com/services/", "status":307, "destination":"https://kavachpest.com/services", "destination_status":200}],
+      "evidence_file": "evidence/variants.json",
+      "impact": "Temporary redirects do not supply the permanent canonicalization signal; other canonical signals already agree. No observed crawl blockage or proven indexing impact.",
+      "recommendation": "If the canonical URL policy is permanent, serve one-hop 301 or 308 for retired path variants and verify English/Nepali and service paths.",
+      "source": "https://developers.google.com/search/docs/crawling-indexing/301-redirects"
+    },
+    {
+      "id": "T2", "category": "Technical SEO", "severity": "low", "priority": "P3",
+      "title": "Optional security headers absent across 17 HTML responses",
+      "evidence": {"affected_pages":17, "missing_headers":["Strict-Transport-Security", "Content-Security-Policy", "X-Frame-Options", "X-Content-Type-Options", "Referrer-Policy"]},
+      "evidence_file": "evidence/technical-metrics.json",
+      "impact": "Security hardening opportunity; no claim of a direct ranking penalty.",
+      "recommendation": "Define and test a suitable host-level policy, including HSTS and a staged CSP, before enforcement.",
+      "sources": ["https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security", "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy"]
+    }
+  ],
+  "sitemap": {
+    "score": 100, "status": "pass", "score_scope": "Measured checks only; lastmod provenance and Google processing excluded",
+    "url": "https://kavachpest.com/sitemap.xml", "http_status": 200, "response_bytes": 1660,
+    "valid_xml": true, "url_count":17, "unique_url_count":17, "direct_http_200_urls":17,
+    "canonical_agreement_count":17, "indexable_directives_count":17, "https_urls":17,
+    "missing_observed_html_urls":[], "extra_urls":[], "lastmod_values":["2026-10-12"],
+    "lastmod_syntax_valid":true, "lastmod_provenance_verified":false,
+    "observation": "Uniform dates plausibly reflect the local Oct 12 release; not established as an error. Maintain dates based on significant page changes.",
+    "evidence_files":["evidence/crawl.json", "evidence/sitemap.xml", "evidence/robots.txt", "evidence/technical-metrics.json"],
+    "source":"https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+  },
+  "limitations": [
+    "Google indexation, selected canonical and rankings cannot be determined from public source HTML alone; no Search Console or Googlebot logs available.",
+    "No rendered desktop/mobile DOM comparison in this sub-audit; raw resource mixed-content check excludes CSS/JS-initiated requests.",
+    "URL normalization probes sample home and services paths, not every possible duplicate variation.",
+    "Crawl coverage is the 17 canonical HTML pages linked from site/sitemap; undiscovered unlinked URLs may exist.",
+    "Initial Requests certificate-bundle failure was local; verified system trust succeeded with certificate verification enabled. It is not a site TLS finding."
+  ],
+  "evidence_files": ["evidence/crawl.json", "evidence/technical-metrics.json", "evidence/variants.json"],
+  "website_source_changed": false,
+  "forms_submitted": false
+}

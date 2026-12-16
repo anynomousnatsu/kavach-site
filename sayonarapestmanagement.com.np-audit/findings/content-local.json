@@ -1,0 +1,414 @@
+{
+    "site":  "https://sayonarapestmanagement.com.np/",
+    "audit_date":  "2026-10-21",
+    "timezone":  "Asia/Katmandu",
+    "status":  "complete",
+    "methodology":  "25 live sitemap pages plus rendered root evidence and current public brand/intent searches. Scores are editorial heuristics, not Google metrics or actual business performance.",
+    "scores":  {
+                   "content":  {
+                                   "value":  50,
+                                   "label":  "Content quality",
+                                   "confidence":  "medium",
+                                   "eeat":  {
+                                                "experience":  {
+                                                                   "earned":  10,
+                                                                   "max":  20
+                                                               },
+                                                "expertise":  {
+                                                                  "earned":  10,
+                                                                  "max":  25
+                                                              },
+                                                "authoritativeness":  {
+                                                                          "earned":  12,
+                                                                          "max":  25
+                                                                      },
+                                                "trust":  {
+                                                              "earned":  13,
+                                                              "max":  30
+                                                          },
+                                                "total":  45
+                                            }
+                               },
+                   "geo":  {
+                               "value":  58,
+                               "label":  "AI search readiness",
+                               "confidence":  "medium",
+                               "platform_visibility_measured":  false,
+                               "components":  {
+                                                  "citability":  9,
+                                                  "structure":  13,
+                                                  "media":  10,
+                                                  "authority":  8,
+                                                  "accessibility":  18
+                                              },
+                               "component_maxima":  {
+                                                        "citability":  25,
+                                                        "structure":  20,
+                                                        "media":  15,
+                                                        "authority":  20,
+                                                        "accessibility":  20
+                                                    }
+                           },
+                   "sxo":  {
+                               "value":  55,
+                               "label":  "SXO Gap Score",
+                               "separate_from_seo_health":  true,
+                               "confidence":  "medium-low",
+                               "keyword":  "pest control in Nepal",
+                               "verdict":  "Homepage service type directionally aligned; linked service-depth and trust gaps",
+                               "components":  {
+                                                  "page_type":  13,
+                                                  "coverage":  5,
+                                                  "ux":  10,
+                                                  "schema":  5,
+                                                  "media":  9,
+                                                  "authority":  8,
+                                                  "freshness":  5
+                                              },
+                               "component_maxima":  {
+                                                        "page_type":  15,
+                                                        "coverage":  15,
+                                                        "ux":  15,
+                                                        "schema":  15,
+                                                        "media":  15,
+                                                        "authority":  15,
+                                                        "freshness":  10
+                                                    },
+                               "google_geolocated_serp_measured":  false
+                           },
+                   "local":  {
+                                 "value":  49,
+                                 "label":  "Observable local onsite readiness",
+                                 "confidence":  "low",
+                                 "earned_observed_points":  27,
+                                 "max_observed_points":  55,
+                                 "full_rubric_coverage_percent":  55,
+                                 "gbp_score":  null,
+                                 "review_score":  null,
+                                 "excluded_weights":  {
+                                                          "gbp":  25,
+                                                          "reviews":  20
+                                                      },
+                                 "overall_local_visibility_measured":  false,
+                                 "components":  {
+                                                    "local_onpage":  {
+                                                                         "earned":  13,
+                                                                         "max":  20
+                                                                     },
+                                                    "nap_citations":  {
+                                                                          "earned":  5,
+                                                                          "max":  15
+                                                                      },
+                                                    "schema":  {
+                                                                   "earned":  3,
+                                                                   "max":  10
+                                                               },
+                                                    "authority":  {
+                                                                      "earned":  6,
+                                                                      "max":  10
+                                                                  }
+                                                }
+                             }
+               },
+    "evidence":  [
+                     "evidence/crawl.json",
+                     "evidence/pages/",
+                     "evidence/browser.json",
+                     "evidence/focused-browser.json",
+                     "evidence/robots.txt",
+                     "evidence/discovery.json",
+                     "evidence/schema-validation.json",
+                     "current public web-search sample"
+                 ],
+    "strengths":  [
+                      {
+                          "id":  "SC-S1",
+                          "finding":  "A linked pest catalogue with18 pest pages and1 residential sector page exists; several hub labels include Nepali pest names."
+                      },
+                      {
+                          "id":  "SC-S2",
+                          "finding":  "About has3 real referenced document gallery entries (div background images, not img); no credential-absence claim is justified.",
+                          "sources":  [
+                                          "https://sayonarapestmanagement.com.np/about-us/"
+                                      ],
+                          "document_assets":  [
+                                                  "https://sayonarapestmanagement.com.np/wp-content/uploads/CERTIFICATE-768x1105.webp",
+                                                  "https://sayonarapestmanagement.com.np/wp-content/uploads/Training-certificate-768x544.webp",
+                                                  "https://sayonarapestmanagement.com.np/wp-content/uploads/Another-certificate-768x1126.webp"
+                                              ],
+                          "authenticated":  false
+                      },
+                      {
+                          "id":  "SC-S3",
+                          "finding":  "Client logo collection and5 testimonial passages exist; source/name/date context could improve. No fabrication finding."
+                      },
+                      {
+                          "id":  "SC-S4",
+                          "finding":  "Social links and a named Google Maps place reference exist; matched public business citations and external founder exposure establish a non-empty public entity footprint."
+                      },
+                      {
+                          "id":  "SC-S5",
+                          "finding":  "Main text and valid JSON-LD available in raw HTML. Robots restrictions affect REST/API URLs, not ordinary content."
+                      }
+                  ],
+    "findings":  [
+                     {
+                         "id":  "SC-01",
+                         "priority":  "High",
+                         "category":  "Content / E-E-A-T / GEO",
+                         "type":  "confirmed_internal_subject_mismatch",
+                         "title":  "Align clover service subject with actual offered service",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/services/pest-removal-service-clover-problem/"
+                                           ],
+                         "evidence":  "Primary image asset namedClover_Mite_White; body explains clover lawn plants and herbicides.",
+                         "recommendation":  "Owner/technical lead confirms mites versus weed-control offering; align title/image/body and actual method accordingly.",
+                         "validation":  "Qualified review against intended species/service, with primary entomology references. Do not assume which offering the business intended.",
+                         "primary_sources":  [
+                                                 "https://extension.psu.edu/clover-mites"
+                                             ],
+                         "effort":  "Medium"
+                     },
+                     {
+                         "id":  "SC-02",
+                         "priority":  "High",
+                         "category":  "Content / E-E-A-T / GEO",
+                         "type":  "confirmed_taxonomy_confusion",
+                         "title":  "Correct dry-fly/booklouse identity and unsupported risk narrative",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/services/pest-removal-service-dry-fly-problem/",
+                                               "https://sayonarapestmanagement.com.np/services/"
+                                           ],
+                         "evidence":  "Hub card saysDeerFlyWhite; page saysDryFlyWhite and identifiespsocids/booklice, then switches toflies and claims disease/structuraldamage.",
+                         "recommendation":  "Confirm intended pest; rewrite identification, realistic effects and management with technical review; audit similar health-risk assertions.",
+                         "validation":  "Qualified reviewer sign-off. UMN describes booklice as mostly minor nuisances, harmlesspeople/pets and moisture-managed; this conflicts with current generalized narrative.",
+                         "primary_sources":  [
+                                                 "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/booklice-barklice"
+                                             ],
+                         "effort":  "Medium"
+                     },
+                     {
+                         "id":  "SC-03",
+                         "priority":  "High",
+                         "category":  "Content / On-page / GEO",
+                         "type":  "confirmed_wrong_headings",
+                         "title":  "Repair shared-template subject errors",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/services/pest-removal-service-cricket-problem/",
+                                               "https://sayonarapestmanagement.com.np/services/pest-removal-service-flea-problem/"
+                                           ],
+                         "evidence":  "CricketH2 refers tospider; fleaH2 refers toants.",
+                         "recommendation":  "Correct these and check all18 pest pages for heading/media/body consistency.",
+                         "validation":  "Review each title,H1,primaryimage,firstheading,risklist andactualoffering.",
+                         "effort":  "Low"
+                     },
+                     {
+                         "id":  "SC-04",
+                         "priority":  "High",
+                         "category":  "Content / Trust / Local / SXO",
+                         "type":  "confirmed_contact_inconsistency",
+                         "title":  "Confirm and standardize current location and mailbox",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/contact-us/",
+                                               "shared header on all25pages"
+                                           ],
+                         "evidence":  {
+                                          "header_location":  "Gwarkhu, Lalitpur, Nepal",
+                                          "body_location":  "Kamal Pokhari, Kathmandu, Nepal",
+                                          "header_email_href":  "mailto:info@sayoranapestmanagement.com.np",
+                                          "body_email_href":  "mailto:Info@sayonarapestmanagement.com.np"
+                                      },
+                         "recommendation":  "Confirm actual operational base, customer-visit eligibility and workingmailbox; update visibletext,hrefs,sharedheader and ownedprofiles together.",
+                         "validation":  "Owner records plus private mailbox delivery/ownership check. Differentdomainspelling is confirmed; delivery failure is not established.",
+                         "effort":  "Low after owner verification"
+                     },
+                     {
+                         "id":  "SC-05",
+                         "priority":  "High",
+                         "category":  "Content / Trust / GEO",
+                         "type":  "unqualified_safety_assurance",
+                         "title":  "Replace blanket harmless-product assurance with actual precautions",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/about-us/"
+                                           ],
+                         "evidence":  "About makes a categorical harmless-to-people/pets/environment product assurance without naming product or method-specificconditions.",
+                         "recommendation":  "Explain actual productselection,preparation,label-basedprecautions and treatment-specificreentry instructions confirmed by technicallead.",
+                         "validation":  "Check actualproducts/labels; source generalriskprinciple with EPA. No Nepallegalconclusion or U.S.lawapplicability claimed.",
+                         "primary_sources":  [
+                                                 "https://www.epa.gov/pesticide-science-and-assessing-pesticide-risks/assessing-human-health-risk-pesticides"
+                                             ],
+                         "effort":  "Medium"
+                     },
+                     {
+                         "id":  "SC-06",
+                         "priority":  "High",
+                         "category":  "Content / SXO / GEO",
+                         "type":  "service_intent_gap",
+                         "title":  "Explain actual service delivery on priority pest pages",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/services/",
+                                               "19service-detailpages"
+                                           ],
+                         "evidence":  "Shared pattern consists mainly of infestation definitions, harms and bookingform; little actualmethod,scope,preparation,followup,guaranteeterms or quotebasis.",
+                         "recommendation":  "Use actualenquiries/SearchConsole to select prioritypages and explain real assessment,includedwork,conditions andfollowup; commercial-sectorpage only ifofferingconfirmed.",
+                         "validation":  "Buyer can understand purchase; owner/technician verifies every method/promise. No arbitrarywordminimum or unmeasuredsearchvolume.",
+                         "effort":  "Medium"
+                     },
+                     {
+                         "id":  "SC-07",
+                         "priority":  "Medium",
+                         "category":  "Content / Trust",
+                         "type":  "template_policy_artifact",
+                         "title":  "Review unexplained Netherlands terms reference",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/tas/"
+                                           ],
+                         "evidence":  "Terms invoke prevailinglawofNetherlands without an explained connection to Nepalbusiness.",
+                         "recommendation":  "Owner/appropriateadviser replaces unexplainedtemplate material with accurate site/business/service terms.",
+                         "validation":  "Actualoperatingmodel and policies confirmed. Audit doesnot determine legalvalidity.",
+                         "effort":  "Medium"
+                     },
+                     {
+                         "id":  "SC-08",
+                         "priority":  "Medium",
+                         "category":  "Local / Entity",
+                         "type":  "public_identity_reconciliation",
+                         "title":  "Reconcile matching citations and sameAs",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/",
+                                               "https://sayonarapestmanagement.com.np/contact-us/"
+                                           ],
+                         "evidence":  "Yandexexactdomain+phone listsBuddhaMargWard10;FindGlocal exactdomain+phone listsNaxal and recentpostmentionsspmss.com. Organization sameAs pointshttp://shrishak.com.np/, relationshipunverified. Header/footerTikTokhandlesdiffer.",
+                         "recommendation":  "Inspect ownedaccounts,current/historiclocations and genuineentityrelationships; updateaccurateprofiles andsameAs onlyafterverification.",
+                         "validation":  "Ownerrecords establish currentbase,accountownership and anysitechange; noassumedmigration,extrabranch or unrelatedentity.",
+                         "effort":  "Medium"
+                     },
+                     {
+                         "id":  "SC-09",
+                         "priority":  "Medium",
+                         "category":  "Content / E-E-A-T / Local / GEO",
+                         "type":  "proof_context_enhancement",
+                         "title":  "Make existing documents, testimonials and recognition verifiable",
+                         "affected_urls":  [
+                                               "https://sayonarapestmanagement.com.np/about-us/",
+                                               "https://sayonarapestmanagement.com.np/"
+                                           ],
+                         "evidence":  "3documentgalleryitems,logo collection,testimonials and externalfounderinterview exist, but readableprovenance/context islimited.",
+                         "recommendation":  "Add confirmedissuer/holder/scope/dates,permissionedreviewattribution and onegenuinedatedserviceexample; link actualfounderinterview afterownerconfirmation.",
+                         "validation":  "Originalrecords,permissions,currentstatus and realisticmeasurementperiod. No fabricatedclients,reviews,credentials or outcomeclaims.",
+                         "effort":  "Medium"
+                     }
+                 ],
+    "local_identity":  {
+                           "primary_phone":  "+9779810303010",
+                           "secondary_contact_phone":  "+9779843648092",
+                           "secondary_phone_is_not_inherently_a_conflict":  true,
+                           "website_locations":  [
+                                                     "Gwarkhu, Lalitpur, Nepal (header)",
+                                                     "Kamal Pokhari, Kathmandu, Nepal (contact body)",
+                                                     "Kathmandu base/Valley coverage (footer)"
+                                                 ],
+                           "email_domain_spelling_conflict":  true,
+                           "google_maps_reference":  "https://goo.gl/maps/Ge6s7R4qoQrZuMv19",
+                           "maps_redirect_named_place":  "Sayonara Pest Management Service",
+                           "maps_place_id_reference":  "/g/11pyk0gxqt",
+                           "gbp_owner_status":  "unverified",
+                           "gbp_reviews":  "unverified",
+                           "public_citations":  [
+                                                    {
+                                                        "url":  "https://yandex.com/maps/org/sayonara_pest_management_service/236399005467/",
+                                                        "match":  "exactdomain+primaryphone",
+                                                        "location":  "Kathmandu,Ward10,BuddhaMarg",
+                                                        "hours":  "24hours"
+                                                    },
+                                                    {
+                                                        "url":  "https://www.findglocal.com/NP/Kathmandu/113448781242413/Sayonara-Pest-Management-Service",
+                                                        "match":  "exactdomain+primaryphone",
+                                                        "location":  "Naxal,Kathmandu",
+                                                        "hours":  "09:00–00:00daily",
+                                                        "note":  "Recentpostreferences spmss.com; ownership/migration not assumed"
+                                                    }
+                                                ],
+                           "published_social_links":  [
+                                                          "https://www.facebook.com/sayonara.pestmanagement/",
+                                                          "https://www.instagram.com/sayonara_pest_control/",
+                                                          "https://www.tiktok.com/@sayonara.pest.mngmt.svc",
+                                                          "https://www.tiktok.com/@sayonara.pest.control",
+                                                          "https://youtube.com/@sayonarapestcontrol"
+                                                      ]
+                       },
+    "geo_access":  {
+                       "robots":  "WildcardDisallow:/wp-json/ and /?rest_route= only",
+                       "main_content_agents_allowed":  [
+                                                           "Googlebot",
+                                                           "OAI-SearchBot",
+                                                           "Claude-SearchBot",
+                                                           "PerplexityBot",
+                                                           "Applebot",
+                                                           "GPTBot",
+                                                           "ClaudeBot",
+                                                           "CCBot",
+                                                           "Bytespider",
+                                                           "cohere-ai"
+                                                       ],
+                       "other_tokens":  "No restrictive main-page rule for Google-Extended or Applebot-Extended; training/grounding controls separate from search",
+                       "genuine_bot_waf_access_verified":  false,
+                       "llms":  {
+                                    "status":  404,
+                                    "optional":  true,
+                                    "score_penalty":  0
+                                },
+                       "markdown":  {
+                                        "home_accept_markdown":  "200HTML",
+                                        "index_md":  404,
+                                        "optional":  true
+                                    },
+                       "rsl":  "No robots advertisement; endpointsnotinventoried; nopenalty",
+                       "sameAs_relationship":  "http://shrishak.com.np/ unverified; do not definitivelylabelunrelated"
+                   },
+    "primary_sources":  [
+                            "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+                            "https://extension.psu.edu/clover-mites",
+                            "https://extension.umn.edu/garden-and-home/home-maintenance/household-insects/booklice-barklice",
+                            "https://www.epa.gov/pesticide-science-and-assessing-pesticide-risks/assessing-human-health-risk-pesticides",
+                            "https://support.google.com/business/answer/3038177",
+                            "https://support.google.com/business/answer/7091",
+                            "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+                            "https://developers.google.com/search/docs/appearance/ai-features",
+                            "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+                            "https://developers.openai.com/api/docs/bots",
+                            "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+                            "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+                        ],
+    "independent_brand_source":  "https://www.linkedin.com/posts/thechefnepal_professional-pest-management-is-not-an-optionit-activity-7412680306929074176-uwEH",
+    "limitations":  [
+                        "Scores assess publishedevidence, not actual operatingquality,licensing/customerstatus or reviewauthenticity.",
+                        "No exactGooglegeolocatedranks,keywordvolume,PAA/ads/localpack,conversionrates or AIcitations measured.",
+                        "GBPaccountdetails,Google reviews,reviewvelocity and ownerreplies unverified,notzero.",
+                        "Certificateassetsdetected,notauthenticated; clientlogos/testimonialsnotdeclaredfake.",
+                        "Counters animate and logos load after actual browser input. Initial zeros and offscreen lazy images are not reported as defects. Counter values remain unverified marketing claims.",
+                        "Facebookfetchblocked;YouTubethrottled; doesnotproveaccountabsence.",
+                        "No forms/messages submitted, no site/globalchanges, no dependencysetup."
+                    ],
+    "reports":  [
+                    "findings/content.md",
+                    "findings/local.md",
+                    "findings/sxo.md",
+                    "findings/geo.md"
+                ],
+    "rendered_verification":  {
+                                  "counters_animate":  true,
+                                  "counter_claims":  [
+                                                         "100+ happy customers",
+                                                         "100% service guarantee",
+                                                         "7 days on call",
+                                                         "1000+ completed treatments"
+                                                     ],
+                                  "claims_independently_verified":  false,
+                                  "logos_load_after_interaction":  true,
+                                  "pointer_menu_works":  true,
+                                  "gallery_destination":  "Confirmed href# placeholder, no distinct destination",
+                                  "location_selector":  "Unlabelled after interaction; see root agentic findings",
+                                  "initial_counter_zero_defect":  false
+                              }
+}

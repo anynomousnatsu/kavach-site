@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en-NP">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Commercial Pest Control in Kathmandu Valley | Kavach</title>
+<meta name="description" content="Commercial pest control in Kathmandu for restaurants, hotels and warehouses. Visits 5 AM to 9 PM and a record of every visit. Kitchens from NPR 4,000/month.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://kavachpest.com/">
+<link rel="alternate" hreflang="en-NP" href="https://kavachpest.com/">
+<link rel="alternate" hreflang="ne-NP" href="https://kavachpest.com/nepali">
+<link rel="alternate" hreflang="x-default" href="https://kavachpest.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#C5F24C">
+<meta name="author" content="Kavach Pest Management">
+<meta name="geo.region" content="NP-BA">
+<meta name="geo.placename" content="Kathmandu">
+<meta property="og:title" content="Commercial Pest Control in Kathmandu Valley | Kavach">
+<meta property="og:description" content="Commercial pest control in Kathmandu for restaurants, hotels and warehouses. Visits 5 AM to 9 PM and a record of every visit. Kitchens from NPR 4,000/month.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kavachpest.com/">
+<meta property="og:site_name" content="Kavach Pest Management">
+<meta property="og:locale" content="en_NP">
+<meta property="og:image" content="https://kavachpest.com/assets/img/og-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Illustrative image of a closed restaurant being treated for pests at night">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Commercial Pest Control in Kathmandu Valley | Kavach">
+<meta name="twitter:description" content="Commercial pest control in Kathmandu for restaurants, hotels and warehouses. Visits 5 AM to 9 PM and a record of every visit. Kitchens from NPR 4,000/month.">
+<meta name="twitter:image" content="https://kavachpest.com/assets/img/og-card.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://kavachpest.com/#business",
+      "name": "Kavach Pest Management",
+      "description": "Pest control for restaurants, hotels, warehouses and homes in the Kathmandu Valley. Visits between 5 AM and 9 PM, with a written record of every visit.",
+      "url": "https://kavachpest.com/",
+      "image": "https://kavachpest.com/assets/img/og-card.jpg",
+      "logo": "https://kavachpest.com/favicon.svg",
+      "telephone": "+977-9818499308",
+      "currenciesAccepted": "NPR",
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Kathmandu"
+        },
+        {
+          "@type": "City",
+          "name": "Lalitpur"
+        },
+        {
+          "@type": "City",
+          "name": "Bhaktapur"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Kathmandu Valley"
+        }
+      ],
+      "knowsLanguage": [
+        "en",
+        "ne"
+      ],
+      "slogan": "Every visit, on record.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Pest control programmes",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "url": "https://kavachpest.com/restaurant-pest-control",
+            "itemOffered": {
+              "@type": "Service",
+              "@id": "https://kavachpest.com/restaurant-pest-control#service",
+              "name": "Kitchen Shield: restaurant and commercial kitchen pest control"
+            },
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "minPrice": 4000,
+              "priceCurrency": "NPR",
+              "unitCode": "MON",
+              "unitText": "per month, from, on a 12-month contract"
+            },
+            "eligibleDuration": {
+              "@type": "QuantitativeValue",
+              "value": 12,
+              "unitCode": "MON"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kavachpest.com/#website",
+      "url": "https://kavachpest.com/",
+      "name": "Kavach Pest Management",
+      "inLanguage": "en-NP",
+      "publisher": {
+        "@id": "https://kavachpest.com/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://kavachpest.com/#page",
+      "url": "https://kavachpest.com/",
+      "name": "Commercial Pest Control in Kathmandu Valley | Kavach",
+      "inLanguage": "en-NP",
+      "about": {
+        "@id": "https://kavachpest.com/#business"
+      }
+    }
+  ]
+}
+</script>
+<link rel="preload" href="/assets/fonts/inter-normal-3100e775.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="/assets/css/site.min.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="container">
+    <a class="logo" href="/">
+      <svg viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C" stroke="#0B0B0B" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#0B0B0B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+      Kavach
+    </a>
+
+    <nav class="main-nav" aria-label="Main">
+      <ul>
+        <li><a href="/services">Services</a></li>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/resources">Guides</a></li>
+        <li><a href="/contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <span class="night-pill"><span class="dot"></span><span class="np-text">Visits 05:00–21:00 NPT</span></span>
+      <a class="header-phone" href="tel:+9779818499308">981-8499308</a>
+      <a class="circ" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote." aria-label="Message Kavach on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.3A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.8 9.2c.3-.7.6-.7.9-.7h.7c.2 0 .5 0 .7.6l.8 1.9c.1.3 0 .5-.1.7l-.4.5c-.1.2-.3.3-.1.6a7 7 0 0 0 3 2.5c.3.1.5.1.7-.1l.6-.7c.2-.2.4-.2.6-.1l1.8.9c.3.1.4.3.4.5a2 2 0 0 1-1.4 1.8 3.6 3.6 0 0 1-2.4-.2 11 11 0 0 1-5.6-5.2 3.9 3.9 0 0 1-.2-3Z"/></svg>
+      </a>
+      <a class="btn btn--lime btn--sm" href="/contact">Contact Us</a>
+    </div>
+
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav">
+      <span class="mt-label">Menu</span>
+    </button>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+    <ul>
+      <li><a href="/services">Services</a></li>
+      <li><a href="/pricing">Pricing</a></li>
+      <li><a href="/about">About</a></li>
+        <li><a href="/resources">Guides</a></li>
+      <li><a href="/contact">Contact</a></li>
+    </ul>
+    <div class="mobile-cta">
+      <a class="btn btn--lime btn--block" href="/contact">Request a Quote</a>
+      <a class="btn btn--ghost btn--block" href="tel:+9779818499308">Call 981-8499308</a>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<div class="container mt-16"><a class="language-link" href="/nepali" lang="ne">नेपालीमा सेवाबारे पढ्नुहोस्</a></div>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <h1>Commercial <em>Pest</em> Control<br>In Kathmandu</h1>
+      <p class="hero-answer">Pest management for restaurants, hotels and dry warehouses in Kathmandu, Lalitpur and Bhaktapur. Scheduled visits, written records and WhatsApp reports. <a href="/pricing">Restaurant programmes from NPR 4,000/month on a 12-month contract</a>; other work quoted.</p>
+      <p class="hero-deva" lang="ne">हरेक भ्रमण, अभिलेखमा।</p>
+
+      <div class="hero-stage">
+        <div class="hero-watch">
+          <a class="watch" href="/assets/docs/kavach-sample-service-record.pdf">
+            <span class="watch__ring"><span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+            </span></span>
+            <span class="watch__label">See a sample service record</span>
+          </a>
+        </div>
+
+        <figure class="hero-cutout">
+          <div class="shot shot--illus" style="aspect-ratio:5/4">
+            <picture>
+              <source type="image/webp"
+                      srcset="/assets/img/kit-cutout-480.webp 480w, /assets/img/kit-cutout-800.webp 800w, /assets/img/kit-cutout-1200.webp 1200w"
+                      sizes="(max-width: 760px) 92vw, 560px">
+              <img src="/assets/img/kit-cutout.png" width="900" height="720"
+                   alt="Illustrative image of a pest control service kit: compression sprayer, gel bait applicator, torch, respirator, gloves, bait stations and a service logbook"
+                   fetchpriority="high">
+            </picture>
+          </div>
+        </figure>
+
+        <div class="hero-aside">
+          <span class="quote-mark" aria-hidden="true">&ldquo;</span>
+          <p class="say">Evidence-based pest control for Kathmandu kitchens, hotels and warehouses.</p>
+          <div class="hero-stat">
+            <span class="big">48h</span>
+            <span class="sep" aria-hidden="true"></span>
+            <span class="txt"><strong>Free return visit</strong>If pests come back within 48 hours of a scheduled service</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE BAR ============ -->
+  <section class="tight-top tight-bottom">
+    <div class="container">
+      <form class="quotebar" action="/contact" method="get">
+        <span class="quotebar__title">Get a quote</span>
+        <div class="qb-field">
+          <label class="sr-only" for="qb-type">Facility type</label>
+          <select id="qb-type" name="facility_type">
+            <option value="">Facility type</option>
+            <option>Restaurant / F&amp;B</option>
+            <option>Hotel / Guesthouse</option>
+            <option>Warehouse / Godown</option>
+            <option>Office / Retail</option>
+            <option>Residential</option>
+          </select>
+          <svg class="qb-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+        </div>
+        <div class="qb-field">
+          <label class="sr-only" for="qb-area">Area in square feet</label>
+          <input id="qb-area" name="area_sqft" type="text" inputmode="numeric" placeholder="Area (sq ft)">
+          <svg class="qb-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h18v18H3z"/><path d="M3 9h4M17 3v4M21 15h-4M7 21v-4"/></svg>
+        </div>
+        <button class="btn btn--lime" type="submit">Continue</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="reveal">
+    <div class="container">
+      <div class="sec-split">
+        <h2>Our <em>Work</em><br>That We Do</h2>
+        <p class="lede">Three environments, three programmes: commercial kitchens, guest rooms and dry warehouses across the Kathmandu Valley. Every visit is written up in a logbook that stays on your site and photographed for your WhatsApp report.</p>
+      </div>
+
+      <div class="work-grid">
+        <figure class="shot-item">
+          <div class="shot shot--4x3 shot--illus">
+            <picture>
+              <source srcset="/assets/img/work-kitchen-480-v2.webp 480w, /assets/img/work-kitchen-800-v2.webp 800w, /assets/img/work-kitchen-1200-v2.webp 1200w" sizes="(max-width: 759px) calc(100vw - 40px), (max-width: 819px) calc(100vw - 64px), (max-width: 1139px) calc((100vw - 96px) / 2), (max-width: 1279px) calc((100vw - 112px) / 2), 584px" type="image/webp">
+              <img src="/assets/img/work-kitchen.jpg" width="960" height="720" loading="lazy"
+                   alt="Illustrative image: a technician applying cockroach gel bait under a stainless steel prep counter in a closed kitchen" decoding="async">
+            </picture>
+          </div>
+          <figcaption class="shot-cap"><i>01/</i> <a href="/restaurant-pest-control">Commercial Kitchens</a></figcaption>
+        </figure>
+
+        <figure class="shot-item">
+          <div class="shot shot--4x3 shot--illus">
+            <picture>
+              <source srcset="/assets/img/work-hotel-480-v2.webp 480w, /assets/img/work-hotel-800-v2.webp 800w, /assets/img/work-hotel-1200-v2.webp 1200w" sizes="(max-width: 759px) calc(100vw - 40px), (max-width: 819px) calc(100vw - 64px), (max-width: 1139px) calc((100vw - 96px) / 2), (max-width: 1279px) calc((100vw - 112px) / 2), 584px" type="image/webp">
+              <img src="/assets/img/work-hotel.jpg" width="960" height="720" loading="lazy"
+                   alt="Illustrative image: a technician checking a mattress seam with a torch during a hotel room inspection" decoding="async">
+            </picture>
+          </div>
+          <figcaption class="shot-cap"><i>02/</i> <a href="/hotel-pest-control">Hotels &amp; Guest Rooms</a></figcaption>
+        </figure>
+
+        <figure class="shot-item">
+          <div class="shot shot--4x3 shot--illus">
+            <picture>
+              <source srcset="/assets/img/work-warehouse-480-v2.webp 480w, /assets/img/work-warehouse-800-v2.webp 800w, /assets/img/work-warehouse-1200-v2.webp 1200w" sizes="(max-width: 759px) calc(100vw - 40px), (max-width: 819px) calc(100vw - 64px), (max-width: 1139px) calc((100vw - 96px) / 2), (max-width: 1279px) calc((100vw - 112px) / 2), 584px" type="image/webp">
+              <img src="/assets/img/work-warehouse.jpg" width="960" height="720" loading="lazy"
+                   alt="Illustrative image: a numbered rodent bait station at the base of warehouse racking, with a technician recording a reading" decoding="async">
+            </picture>
+          </div>
+          <figcaption class="shot-cap"><i>03/</i> <a href="/warehouse-pest-control">Warehouses &amp; Godowns</a></figcaption>
+        </figure>
+
+        <a class="explore-card" href="/services">
+          <h3>4 Programmes,<br>10 One-Off Treatments</h3>
+          <span class="circ circ--lime" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>
+          </span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section class="band--soft reveal">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <h2>How Every<br><em>Visit</em> Works</h2>
+      </div>
+
+      <div class="statrows">
+        <div class="statrow">
+          <div class="statrow__num">5–9 <small>Visits, 5 AM to 9 PM</small></div>
+          <p class="statrow__body">We visit between 5 AM and 9 PM at a time agreed with you in advance. For a restaurant that can mean early morning, before you open. Message us on WhatsApp and we reply within 2–3 hours.</p>
+          <div class="statrow__fig">
+            <div class="shot shot--1x1 shot--illus">
+              <picture>
+                <source srcset="/assets/img/proof-logbook.webp" type="image/webp">
+                <img src="/assets/img/proof-logbook.jpg" width="500" height="500" loading="lazy"
+                     alt="Illustrative image: a technician writing a dated entry in a bound service logbook" decoding="async">
+              </picture>
+            </div>
+          </div>
+        </div>
+
+        <div class="statrow">
+          <div class="statrow__num">48 hrs <small>Free return visit</small></div>
+          <p class="statrow__body">If pests come back within 48 hours of a scheduled service, tell us and we return to re-treat at no charge. This is written into every contract.</p>
+          <div class="statrow__fig" style="width:auto">
+            <a class="circ circ--lime" href="/pricing#guarantee" aria-label="Read the callback terms">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="statrow statrow--flip">
+          <div class="statrow__num">Every <small>Visit written up</small></div>
+          <p class="statrow__body">Each visit goes into a logbook that stays on your site: what we found, what we did, and which products and batches we used. You also get a photo report on WhatsApp and a Kavach service certificate. A Kavach service record or certificate is not a government approval.</p>
+          <div class="statrow__fig">
+            <div class="shot shot--1x1 shot--illus">
+              <picture>
+                <source srcset="/assets/img/proof-certificate.webp" type="image/webp">
+                <img src="/assets/img/proof-certificate.jpg" width="500" height="500" loading="lazy"
+                     alt="Illustrative image: a framed pest control service certificate on a kitchen wall" decoding="async">
+              </picture>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="reveal">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <h2>Programmes &amp; <em>Prices</em></h2>
+        <p class="lede mt-16">Restaurant programmes have a published starting price. Hotel, warehouse and home programmes are quoted for your site. We reply on WhatsApp within 2–3 hours, between 5 AM and 9 PM.</p>
+      </div>
+
+      <div class="plans">
+        <div class="plan">
+          <span class="plan__tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s5 4.5 5 9a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5C9.5 9 12 7 12 3Z"/><path d="M12 21v-3"/></svg>
+            Kitchen Shield
+          </span>
+          <span class="plan__price">NPR 4,000 <span>/ month, from</span></span>
+          <p class="plan__who">Restaurants, cafés, cloud kitchens</p>
+          <ul class="plan__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>1–2 visits a month</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>12-month contract</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Logbook, photo report, certificate</span></li>
+          </ul>
+          <a class="btn btn--lime btn--block" href="/restaurant-pest-control">Restaurant Programme</a>
+        </div>
+
+        <div class="plan">
+          <span class="plan__tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 18V9h13a4 4 0 0 1 4 4v5"/><path d="M3 14h17M3 18h18"/><circle cx="7.5" cy="11.5" r="1.6"/></svg>
+            Room Shield
+          </span>
+          <span class="plan__price">Quote <span>/ per property</span></span>
+          <p class="plan__who">Hotels, guesthouses, lodges</p>
+          <ul class="plan__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Every room inspected quarterly</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Per-room record card</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Infested rooms treated at a separate fee</span></li>
+          </ul>
+          <a class="btn btn--lime btn--block" href="/hotel-pest-control">Hotel Programme</a>
+        </div>
+
+        <div class="plan">
+          <span class="plan__tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 8 9-4 9 4v8l-9 4-9-4V8Z"/><path d="m3 8 9 4 9-4M12 12v8"/></svg>
+            Store Shield
+          </span>
+          <span class="plan__price">Quote <span>/ per site</span></span>
+          <p class="plan__who">Dry warehouses, godowns, retail stores</p>
+          <ul class="plan__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Numbered bait-station network</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Stored-product insect traps</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Logbook and photo report every visit</span></li>
+          </ul>
+          <a class="btn btn--lime btn--block" href="/warehouse-pest-control">Warehouse Programme</a>
+        </div>
+
+        <div class="plan">
+          <span class="plan__tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 11 8-6 8 6v9H4v-9Z"/><path d="M10 20v-6h4v6"/></svg>
+            Home Shield
+          </span>
+          <span class="plan__price">Quote <span>/ per home</span></span>
+          <p class="plan__who">Apartments, houses, duplexes</p>
+          <ul class="plan__list">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Four scheduled visits a year</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Free return visit within 48 hours</span></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg><span>Products and re-entry times on your record</span></li>
+          </ul>
+          <a class="btn btn--lime btn--block" href="/contact">Request a Quote</a>
+        </div>
+      </div>
+
+      <p class="mt-32" style="text-align:center">
+        <a class="link-arrow" href="/pricing">Prices and contract terms
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FEATURE ============ -->
+  <section class="tight-top reveal">
+    <div class="container">
+      <div class="sec-head sec-head--center">
+        <h2>Pest Control That<br><em>Fits</em> Your Hours</h2>
+      </div>
+      <div class="feature">
+        <div class="shot shot--16x9 shot--illus">
+          <picture>
+            <source type="image/webp"
+                    srcset="/assets/img/feature-night-800.webp 800w, /assets/img/feature-night.webp 1920w"
+                    sizes="(max-width: 900px) 100vw, 1200px">
+            <img src="/assets/img/feature-night.jpg" width="1600" height="900" loading="lazy"
+                 alt="Illustrative image: two technicians in respirators treating a closed restaurant at night" decoding="async">
+          </picture>
+        </div>
+        <a class="feature__play" href="/assets/docs/kavach-sample-service-record.pdf" aria-label="Open a sample service record (PDF)">
+          <span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>
+          </span>
+        </a>
+      </div>
+      <p class="feature__cap">
+        <span>Visits 05:00 – 21:00 · Kathmandu Valley</span>
+        <span>Open a sample service record (PDF)</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="band--soft reveal" id="faq">
+    <div class="container">
+      <div class="aside-split">
+        <div>
+          <h2>Common<br><em>Questions</em></h2>
+          <p class="lede mt-24">What restaurant owners, hotel managers and warehouse supervisors in Kathmandu ask us before they sign.</p>
+          <p class="mt-24">
+            <a class="link-arrow" href="/contact">Ask us something else
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg>
+            </a>
+          </p>
+        </div>
+        <div class="faq">
+        <details class="faq__item">
+          <summary>How much does pest control cost in Kathmandu?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Restaurant and commercial kitchen programmes start at NPR 4,000 a month on a 12-month contract, with one or two visits a month, depending on pest activity. Large or multi-kitchen sites are quoted. Hotel, warehouse and home programmes, and one-off treatments, are quoted for your site. Send your facility type, floor area and location. We reply on WhatsApp within 2–3 hours, between 5 AM and 9 PM.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>When do you visit restaurants?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Between 5 AM and 9 PM, at a regular time agreed with you, for example early morning before you open.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>What pests do you handle?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Cockroaches, rodents, termites, bed bugs, mosquitoes, drain and house flies, stored-product insects, birds, and snakes or other wildlife that need relocating. We do not offer fumigation.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Will your service help with a DFTQC food inspection?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Pest control is one of the hygiene points food inspectors look at. We leave a written record of every visit, covering what we found, what we did and which products we used, so you can show it when asked. A Kavach service record or certificate is not a government approval. It cannot guarantee the result of an inspection.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>What happens if pests come back after a treatment?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>If pests come back within 48 hours of a scheduled service, tell us and we return to re-treat at no charge. This is written into every contract. A guest room found infested during an inspection is a new job, not a callback, and is treated at a separate per-room fee.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Which areas of Kathmandu do you cover?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>The whole Kathmandu Valley, including Thamel, Lazimpat, Jhamsikhel, Chabahil, Baneshwor, Balaju, Patan and Bhaktapur. We come to you; there is no walk-in office. Sites outside Ring Road may carry a travel charge, which we tell you before booking.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>What products do you use, and what precautions do you take?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>In kitchens we use gel baits and targeted crack-and-crevice treatments, applied away from food-contact surfaces, and rodent bait goes inside bait stations. For bed bugs we use steam as well as a residual treatment. Your service record lists each product, its batch number and when the treated area can be used again. A written method statement is available on request. If young children, pets or anyone with asthma will be on site, tell us before the visit.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Do you do one-off treatments, or only contracts?<span class="faq__mark" aria-hidden="true"></span></summary>
+          <div class="faq__a"><p>Both. Contracts are the core of the business, but one-off treatments for bed bugs, cockroaches, termites, mosquitoes, birds and more are available, quoted on request.</p></div>
+        </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="band--soft"><div class="container content-shell"><h2>Find the right commercial service</h2><div class="answer-grid"><article class="card"><h3>Ongoing kitchen coverage</h3><p>Restaurants, cafés and cloud kitchens: recurring checks, treatment and visit records.</p><a href="/restaurant-pest-control">Restaurant programme and starting price</a></article><article class="card"><h3>A current pest problem</h3><p>Quoted <a href="/cockroach-control">cockroach control</a> or <a href="/bed-bug-treatment">bed-bug treatment</a>, with the scope agreed for your premises.</p><a href="/contact?request_type=One-off%20treatment">Ask about a treatment</a></article><article class="card"><h3>Understand the records</h3><p>Practical guides for managers comparing records, preparation and monitoring.</p><a href="/resources">Read the commercial guides</a></article></div></div></section>
+<section class="cta">
+    <div class="container">
+      <h2>Ready For A Kitchen<br>You'd <em>Show</em> Anyone?</h2>
+      <p class="lede mt-16">Tell us your facility type, floor area and location. We reply on WhatsApp within 2–3 hours, between 5 AM and 9 PM, with a price or a time to see the site.</p>
+      <div class="btn-row btn-row--center mt-32">
+        <a class="btn btn--lime" href="/contact">Request a Quote</a>
+        <a class="btn btn--ghost" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">WhatsApp Us</a>
+      </div>
+      <a class="cta__phone" href="tel:+9779818499308">981-8499308</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer"><h2 class="sr-only">Service and contact information</h2>
+  <div class="container">
+    <div class="foot-cols">
+      <div>
+        <span class="foot-brand">Kavach</span>
+        <p>Pest control for kitchens, hotels, warehouses and homes across the Kathmandu Valley. Every visit is written up and every bait station is numbered.</p>
+        <p class="deva mt-16" lang="ne" style="color:rgba(255,255,255,.7)">कवच पेस्ट म्यानेजमेन्ट</p>
+        <div class="socials">
+          <a href="https://wa.me/9779818499308" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.6 7.3L3 20.5l1.8-5.3A8.5 8.5 0 1 1 21 11.5Z"/></svg></a>
+          <a href="tel:+9779818499308" aria-label="Phone"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h3.5l1.8 4.4-2.2 1.6a12 12 0 0 0 5.9 5.9l1.6-2.2L20 14.5V18a2 2 0 0 1-2.2 2A16.8 16.8 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h3 class="h4">Services</h3>
+        <ul>
+          <li><a href="/restaurant-pest-control">Restaurants &amp; kitchens</a></li>
+          <li><a href="/hotel-pest-control">Hotels &amp; guesthouses</a></li>
+          <li><a href="/warehouse-pest-control">Warehouses &amp; godowns</a></li>
+          <li><a href="/services">All services</a></li><li><a href="/cockroach-control">Cockroach control</a></li><li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="h4">Contact</h3>
+        <ul>
+          <li>Kathmandu, Lalitpur and Bhaktapur. We come to you.</li>
+          <li><a href="https://wa.me/9779818499308">WhatsApp +977 981-8499308</a></li>
+          <li><a href="/contact">Request a quote</a></li>
+          <li><a href="/about">About Kavach</a></li><li><a href="/resources">Commercial guides</a></li><li><a href="/privacy">Privacy</a></li><li><a href="/nepali" lang="ne">नेपालीमा पढ्नुहोस्</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="h4">Service Hours</h3>
+        <ul>
+          <li>Visits 5 AM – 9 PM, by appointment</li>
+          <li>WhatsApp replies within 2–3 hours</li>
+          <li>Quotes and complaints, same hours</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="foot-meta">
+      <span>Kavach Pest Management</span>
+      <span>© 2026 · All rights reserved</span>
+      <span>Kathmandu Valley, Nepal</span>
+    </div>
+
+    <div class="wordmark">
+      <span class="mark">Kavach</span>
+      <span class="deva-sub">कवच · शिल्ड · SHIELD</span>
+      <div class="wordmark__art">
+        <div class="shot shot--illus" style="aspect-ratio:3/1">
+          <picture>
+            <source srcset="/assets/img/footer-kit.webp" type="image/webp">
+            <img src="/assets/img/footer-kit.png" width="1240" height="420" loading="lazy"
+                 alt="Illustrative image of pest control equipment: sprayer, gel applicator, bait stations, torch and logbook" decoding="async">
+          </picture>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="call-bar">
+  <a class="cb-msg" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">WhatsApp</a>
+  <a class="cb-call" href="tel:+9779818499308">Call Now</a>
+</div>
+
+<script src="/assets/js/analytics-config.js" defer></script>
+<script src="/assets/js/enquiries.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

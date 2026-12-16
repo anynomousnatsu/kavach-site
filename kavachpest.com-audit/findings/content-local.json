@@ -1,0 +1,351 @@
+{
+  "site": "https://kavachpest.com/",
+  "audit_date": "2026-10-21",
+  "timezone": "Asia/Katmandu",
+  "status": "complete",
+  "evidence": [
+    "evidence/crawl.json",
+    "evidence/pages/",
+    "evidence/robots.txt",
+    "evidence/discovery.json",
+    "public web-search sample",
+    "root rendered desktop/mobile audit"
+  ],
+  "scores": {
+    "content": {
+      "value": 78,
+      "label": "Content quality",
+      "confidence": "medium",
+      "scope": "17 live sitemap pages; editorial heuristic, not Google metric",
+      "eeat": {
+        "experience": {
+          "earned": 11,
+          "max": 20
+        },
+        "expertise": {
+          "earned": 17,
+          "max": 25
+        },
+        "authoritativeness": {
+          "earned": 9,
+          "max": 25
+        },
+        "trust": {
+          "earned": 25,
+          "max": 30
+        },
+        "total": 62
+      }
+    },
+    "geo": {
+      "value": 76,
+      "label": "AI search readiness",
+      "confidence": "medium",
+      "platform_visibility_measured": false,
+      "components": {
+        "citability": 21,
+        "structure": 18,
+        "media": 9,
+        "authority": 9,
+        "accessibility": 19
+      },
+      "component_maxima": {
+        "citability": 25,
+        "structure": 20,
+        "media": 15,
+        "authority": 20,
+        "accessibility": 20
+      }
+    },
+    "sxo": {
+      "value": 82,
+      "label": "SXO Gap Score",
+      "separate_from_seo_health": true,
+      "confidence": "medium-low",
+      "keyword": "commercial pest control in Kathmandu",
+      "verdict": "ALIGNED in public search sample",
+      "components": {
+        "page_type": 15,
+        "coverage": 14,
+        "ux": 13,
+        "schema": 12,
+        "media": 10,
+        "authority": 10,
+        "freshness": 8
+      },
+      "component_maxima": {
+        "page_type": 15,
+        "coverage": 15,
+        "ux": 15,
+        "schema": 15,
+        "media": 15,
+        "authority": 15,
+        "freshness": 10
+      },
+      "google_geolocated_serp_measured": false
+    },
+    "local": {
+      "value": 73,
+      "label": "Observable local onsite readiness; provisional",
+      "confidence": "low",
+      "full_rubric_coverage_percent": 55,
+      "earned_observed_points": 40,
+      "max_observed_points": 55,
+      "gbp_score": null,
+      "review_score": null,
+      "overall_local_visibility_measured": false,
+      "components": {
+        "local_onpage": {
+          "earned": 19,
+          "max": 20
+        },
+        "nap_citations": {
+          "earned": 11,
+          "max": 15
+        },
+        "schema": {
+          "earned": 7,
+          "max": 10
+        },
+        "authority": {
+          "earned": 3,
+          "max": 10
+        }
+      },
+      "excluded_weights": {
+        "gbp": 25,
+        "reviews": 20
+      }
+    }
+  },
+  "strengths": [
+    {
+      "id": "CL-S1",
+      "finding": "Clear commercial offer with consistent current price, 12-month commitment, visiting hours and reply expectations.",
+      "pages": [
+        "/",
+        "/services",
+        "/pricing",
+        "/contact",
+        "/restaurant-pest-control"
+      ]
+    },
+    {
+      "id": "CL-S2",
+      "finding": "Useful commercial sector, pest-treatment and buyer-guide cluster; three guides organization-authored and dated 2026-10-12.",
+      "pages": [
+        "/resources",
+        "/restaurant-pest-control-records",
+        "/hotel-bed-bug-preparation",
+        "/warehouse-pest-monitoring",
+        "/cockroach-control",
+        "/bed-bug-treatment"
+      ]
+    },
+    {
+      "id": "CL-S3",
+      "finding": "Truthful limitations: illustrations labelled, blank PDF not client evidence, private certificate not government approval; inspections and treatment fees separated.",
+      "pages": [
+        "/about",
+        "/privacy",
+        "/hotel-pest-control",
+        "/bed-bug-treatment"
+      ]
+    },
+    {
+      "id": "CL-S4",
+      "finding": "Main content and valid JSON-LD are available in raw HTML; wildcard robots permits crawl. Same normalized phone on all17pages.",
+      "pages": [
+        "/robots.txt",
+        "all17sitemapURLs"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "id": "CL-01",
+      "priority": "High",
+      "category": "Content / E-E-A-T / GEO / SXO",
+      "type": "published_evidence_gap",
+      "title": "Make actual operator and technical responsibility verifiable",
+      "evidence": "About explains process/philosophy; no named operator/technical reviewer or actual training/qualification detail identified in17 live pages. Guides have an organization byline.",
+      "affected_urls": [
+        "https://kavachpest.com/about",
+        "https://kavachpest.com/resources"
+      ],
+      "recommendation": "Add real responsible person's role/name, relevant experience and only credentials/registration information actually held and suitable for publication; link actual reviewers where relevant.",
+      "validation": "Verify each public claim against business records. Unpublished credentials are not assumed absent.",
+      "effort": "Medium; owner facts required"
+    },
+    {
+      "id": "CL-02",
+      "priority": "High",
+      "category": "Content / E-E-A-T / GEO / Local",
+      "type": "published_evidence_gap",
+      "title": "Show one genuine documented service example",
+      "evidence": "Illustrative service pictures and blank sample record are openly labelled; no completed client case study identified.",
+      "affected_urls": [
+        "https://kavachpest.com/about",
+        "https://kavachpest.com/restaurant-pest-control",
+        "https://kavachpest.com/hotel-pest-control",
+        "https://kavachpest.com/warehouse-pest-control"
+      ],
+      "recommendation": "Add a consented dated real service example with initial observations, work, redacted record/photos, follow-up and measurement period.",
+      "validation": "Retain real records and consent; do not invent customers/results/quotes or treat illustrations/templates as evidence.",
+      "effort": "Medium; authentic records and permission required"
+    },
+    {
+      "id": "CL-03",
+      "priority": "Medium",
+      "category": "Content / SXO",
+      "type": "buying_clarity",
+      "title": "Clarify total price and contract administration",
+      "evidence": "12-month restaurant commitment and starting price published; applicable tax inclusion, billing timing and cancellation/rescheduling summary not found in reviewed public copy.",
+      "affected_urls": [
+        "https://kavachpest.com/pricing"
+      ],
+      "recommendation": "Publish confirmed tax/billing/change terms or link a concise accurate terms summary.",
+      "validation": "Page and actual written quotes/contracts agree.",
+      "effort": "Low; actual policy required"
+    },
+    {
+      "id": "CL-04",
+      "priority": "Medium",
+      "category": "Content / Local / GEO",
+      "type": "search_preview_freshness",
+      "title": "Check old search previews against indexed current pages",
+      "evidence": "Public search returned older /services,/pricing,/about rates and hours. Live crawl consistently shows NPR4000 and05:00–21:00.",
+      "affected_urls": [
+        "https://kavachpest.com/services",
+        "https://kavachpest.com/pricing",
+        "https://kavachpest.com/about"
+      ],
+      "recommendation": "Compare URL Inspection indexed/live versions, last crawl and canonical; request recrawling if justified.",
+      "validation": "Repeat searches and verify first-party index status. No live inconsistency or proven Google indexing fault is asserted.",
+      "effort": "Low; Search Console access required"
+    },
+    {
+      "id": "CL-05",
+      "priority": "High verification task",
+      "category": "Local",
+      "type": "unverified_owner_data",
+      "title": "Establish actual GBP/profile and review baseline",
+      "evidence": "No unambiguous matched Kathmandu profile established by limited brand/domain/phone/platform searches; no Maps/profile link detected onsite. Similar Indian brands and Nepal PPE entity excluded.",
+      "affected_urls": [
+        "https://kavachpest.com/contact",
+        "https://kavachpest.com/about"
+      ],
+      "recommendation": "Inspect owner's actual GBP, confirm identity/category/phone/service area/hours, then link correct profile if appropriate. Create only if eligible and no existing profile.",
+      "validation": "Owner account plus public matching profile. Existence, review count, rating, recency and response rate remain unknown; this is not a verified defect.",
+      "effort": "Owner-data dependency"
+    },
+    {
+      "id": "CL-06",
+      "priority": "Low",
+      "category": "Local / Schema",
+      "type": "enhancement",
+      "title": "Encode confirmed appointment hours and genuine owned profiles",
+      "evidence": "Visible05–21 visiting window; no openingHoursSpecification/sameAs in LocalBusiness. SAB explicitly has no walk-in office.",
+      "recommendation": "After confirmation of days/hour semantics, encode accurate hours and only real owned-profile links. Do not invent an address, map pin, rating or credentials.",
+      "validation": "Visible page, schema and actual profile agree; current address-free schema not advertised as fully Google LocalBusiness rich-result eligible.",
+      "effort": "Low after owner verification"
+    },
+    {
+      "id": "CL-07",
+      "priority": "Low experiment",
+      "category": "SXO",
+      "type": "conversion_experiment",
+      "title": "Test quote-link placement after mobile introduction",
+      "evidence": "Root browser review reports quote link below mobile intro; sticky call/WhatsApp visible and menu works.",
+      "affected_urls": [
+        "https://kavachpest.com/"
+      ],
+      "recommendation": "Test clear quote link immediately after intro/value/price statement while preserving existing direct contacts.",
+      "validation": "Mobile usability and consented qualified enquiry tracking; contact click/WhatsApp handoff is not received enquiry or booking.",
+      "effort": "Low"
+    },
+    {
+      "id": "CL-08",
+      "priority": "Low",
+      "category": "Content cluster",
+      "type": "demand_validation",
+      "title": "Validate next pest-specific service page against actual demand",
+      "evidence": "Termite work and rodent proofing are currently service catalogue rows; main sector and cockroach/bed-bug pages already exist.",
+      "affected_urls": [
+        "https://kavachpest.com/services"
+      ],
+      "recommendation": "Use real enquiries/Search Console and confirmed service expertise to decide whether dedicated pages are worthwhile.",
+      "validation": "Real scope, preparation, exclusions, quoting and evidence; no city-swapped or generic mass pages; no measured keyword-volume claim.",
+      "effort": "Medium after demand confirmation"
+    }
+  ],
+  "local_identity": {
+    "business_type": "service_area",
+    "name": "Kavach Pest Management",
+    "normalized_phone": "+9779818499308",
+    "areas": [
+      "Kathmandu",
+      "Lalitpur",
+      "Bhaktapur",
+      "Kathmandu Valley"
+    ],
+    "physical_customer_office": "Website says no walk-in office",
+    "onsite_phone_mismatch": false,
+    "gbp_status": "unverified",
+    "reviews_status": "unverified"
+  },
+  "geo_access": {
+    "robots": "User-agent:*; Allow:/",
+    "search_agents": {
+      "Googlebot": "allowed by wildcard",
+      "OAI-SearchBot": "allowed by wildcard",
+      "Claude-SearchBot": "allowed by wildcard",
+      "PerplexityBot": "allowed by wildcard",
+      "Applebot": "allowed by wildcard"
+    },
+    "training_tokens": {
+      "GPTBot": "allowed by wildcard",
+      "ClaudeBot": "allowed by wildcard",
+      "Google-Extended": "no disallow",
+      "Applebot-Extended": "no disallow",
+      "CCBot": "allowed by wildcard"
+    },
+    "actual_verified_bot_access_tested": false,
+    "llms_txt": {
+      "status": 404,
+      "optional": true,
+      "score_penalty": 0
+    },
+    "markdown_alternate": {
+      "home_accept_markdown": "HTTP200 text/html",
+      "index_md": 404,
+      "optional": true
+    },
+    "rsl": "No robots licensing linkage advertised; full endpoint inventory not performed; no penalty"
+  },
+  "primary_sources": [
+    "https://developers.google.com/search/docs/fundamentals/creating-helpful-content",
+    "https://support.google.com/business/answer/3038177",
+    "https://support.google.com/business/answer/7091",
+    "https://developers.google.com/search/docs/appearance/structured-data/local-business",
+    "https://developers.google.com/search/docs/appearance/ai-features",
+    "https://developers.google.com/search/docs/fundamentals/ai-optimization-guide",
+    "https://developers.openai.com/api/docs/bots",
+    "https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler",
+    "https://docs.perplexity.ai/docs/resources/perplexity-crawlers"
+  ],
+  "limitations": [
+    "Public evidence only; no account analytics/Search Console/GBP data, no customer contact or form/message submission.",
+    "No verified legal/licensing status, customer count, reputation or operating-quality conclusion.",
+    "Search sample not geolocated Google top10; no exact ranks/volume/PAA/ads/local-pack/AI citations measured.",
+    "No backlink/citation database or review-history audit; non-results do not prove absence.",
+    "DFTQC linked PDF independent web fetch returned502; source contents not independently verified and URL not declared broken.",
+    "No automatic attribution of copy to AI; no minimum word-count, chunk-length, Wikipedia or llms requirement."
+  ],
+  "reports": [
+    "findings/content.md",
+    "findings/local.md",
+    "findings/sxo.md",
+    "findings/geo.md"
+  ]
+}

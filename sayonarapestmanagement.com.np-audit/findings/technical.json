@@ -1,0 +1,89 @@
+{
+  "target": "https://sayonarapestmanagement.com.np/",
+  "audit_date": "2026-10-21",
+  "timezone": "Asia/Katmandu",
+  "status": "complete",
+  "score": 95,
+  "unrounded_score": 94.5,
+  "score_type": "Severity-adjusted heuristic for measured technical checks, not a Google score",
+  "score_formula": "round_half_up(0.30*85 + 0.30*100 + 0.20*100 + 0.10*90 + 0.10*100) = 95",
+  "category_scores": [
+    {"category":"Crawlability", "score":85, "weight":0.30, "status":"warn", "deduction":15, "checks":["robots HTTP 200 permits public content", "Declared index and child sitemap HTTP 200/valid XML", "25/25 HTML pages HTTP 200", "24 pages reachable via raw anchors within two clicks; one orphan service page"]},
+    {"category":"Indexability signals", "score":100, "weight":0.30, "status":"pass", "checks":["25/25 single self-canonicals match final URLs", "25/25 index-follow directives", "No HTML X-Robots-Tag", "Unknown-page probe returns HTTP 404"]},
+    {"category":"URL normalization", "score":100, "weight":0.20, "status":"pass", "checks":["HTTPS apex/trailing slash canonical policy consistent", "HTTP,www,index.php and no-slash samples normalize with one-hop301", "Mail subdomain homepage currently one-hop301 to main homepage"]},
+    {"category":"Security", "score":90, "weight":0.10, "status":"warn", "deduction":10, "checks":["Verified HTTPS with system trust", "HTTP redirects to HTTPS", "No HTTP resources in inspected raw image/script/link tags", "Five optional security headers absent on all 25 HTML responses"]},
+    {"category":"Raw HTML rendering dependency", "score":100, "weight":0.10, "status":"pass", "checks":["Primary content, anchor links and metadata in raw HTML", "Largest HTML response 174139 bytes"], "scope":"Raw HTML only; comprehensive rendered parity excluded"},
+    {"category":"Mobile", "score":null, "status":"delegated", "notes":"25/25 viewport tags; actual rendered/mobile checks handled separately"},
+    {"category":"Core Web Vitals", "score":null, "status":"delegated", "notes":"See root performance findings"},
+    {"category":"Structured data eligibility", "score":null, "status":"delegated", "notes":"See schema findings"},
+    {"category":"IndexNow", "score":null, "status":"not_measured", "notes":"Server-side submission integration cannot be inferred from public HTML"}
+  ],
+  "findings": [
+    {
+      "id":"ST1", "category":"Technical SEO", "severity":"medium", "priority":"P2",
+      "title":"Residential service page has no inbound link in the observed HTML inventory",
+      "url":"https://sayonarapestmanagement.com.np/services/pest-control-for-residental-sector/",
+      "evidence":{"http_status":200,"self_canonical":true,"in_sitemap":true,"inbound_anchor_count_across_25_pages":0,"other_24_pages_max_link_depth":2},
+      "evidence_files":["evidence/technical-metrics.json","evidence/crawl.json"],
+      "impact":"Page discovery currently relies on sitemap or unobserved sources instead of the site's raw HTML navigation/contextual links; not proof of non-indexation.",
+      "recommendation":"Add a descriptive Services-page link and a relevant homepage residential-section link. Re-crawl from homepage without sitemap seeding to confirm discovery.",
+      "source":"https://developers.google.com/search/docs/crawling-indexing/links-crawlable#internal-links"
+    },
+    {
+      "id":"ST2", "category":"Technical SEO", "severity":"low", "priority":"P3",
+      "title":"Optional security headers absent across 25 HTML pages",
+      "evidence":{"affected_pages":25,"missing_headers":["Strict-Transport-Security","Content-Security-Policy","X-Frame-Options","X-Content-Type-Options","Referrer-Policy"]},
+      "evidence_files":["evidence/crawl.json","evidence/technical-metrics.json"],
+      "impact":"Security hardening opportunity, not a demonstrated ranking penalty.",
+      "recommendation":"Review hosting-level headers, stage CSP in report-only mode against WordPress/Elementor resources and forms, and add appropriate HSTS after hostname-scope review.",
+      "sources":["https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security","https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy"]
+    }
+  ],
+  "wordpress_public_visibility": {
+    "wordpress_markers_present":true,
+    "html_index_follow_count":25,
+    "html_noindex_count":0,
+    "html_xrobots_count":0,
+    "admin_search_engine_visibility_setting_verified":false,
+    "robots_response_xrobots":"noindex, follow",
+    "sitemap_response_xrobots":"noindex, follow",
+    "interpretation":"No sitewide HTML noindex observed. Resource-level noindex on robots/sitemap does not apply to the HTML URLs listed in those files.",
+    "disallowed_endpoints_not_requested":["/wp-json/","/?rest_route="],
+    "sources":["https://wordpress.org/documentation/article/settings-reading-screen/","https://developers.google.com/search/docs/crawling-indexing/robots-meta-tag"]
+  },
+  "mail_subdomain_check": {
+    "url":"https://mail.sayonarapestmanagement.com.np/",
+    "status":301,
+    "destination":"https://sayonarapestmanagement.com.np/",
+    "destination_status":200,
+    "redirect_hops":1,
+    "live_duplicate_confirmed":false,
+    "interpretation":"Current homepage redirects; public search results may be stale and cannot establish current duplicate hosting or Google-selected canonical.",
+    "evidence_file":"evidence/variants.json"
+  },
+  "sitemap": {
+    "score":100,"status":"pass","score_scope":"Measured XML/URL checks only; historical dates, image statuses and Google processing excluded",
+    "index_url":"https://sayonarapestmanagement.com.np/sitemap_index.xml",
+    "child_url":"https://sayonarapestmanagement.com.np/page-sitemap.xml",
+    "http_statuses":[200,200],"response_bytes":[430,11351],"valid_xml":true,
+    "url_count":25,"unique_url_count":25,"direct_http_200_urls":25,"https_urls":25,"canonical_matches":25,
+    "missing_observed_html_urls":[],"extra_urls":[],
+    "lastmod_count":25,"lastmod_unique_values":25,"lastmod_range":["2023-03-26T09:26:15+00:00","2025-04-21T10:48:39+00:00"],
+    "lastmod_syntax_valid":true,"future_dates":[],"lastmod_provenance_verified":false,
+    "image_references":46,"max_image_references_per_page":18,"deprecated_image_tags":[],
+    "image_statuses_measured_here":false,
+    "evidence_files":["evidence/crawl.json","evidence/robots.txt","evidence/sitemap.xml","evidence/sitemap-1.xml","evidence/technical-metrics.json"],
+    "sources":["https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap","https://developers.google.com/search/docs/crawling-indexing/sitemaps/image-sitemaps"]
+  },
+  "limitations": [
+    "Search Console, actual Google indexation, selected canonicals, rankings and Googlebot logs unavailable.",
+    "WordPress admin settings unavailable; public response signals only.",
+    "Orphan finding covers raw anchors across 25 observed pages; dynamically injected or undiscovered-page links may exist.",
+    "Comprehensive rendered desktop/mobile parity and full network mixed-content checks excluded from this sub-audit.",
+    "Crawl covers 25 linked/sitemap HTML pages; unlinked URLs outside this inventory may exist.",
+    "Image sitemap URL HTTP statuses and significant-change provenance are not scored."
+  ],
+  "evidence_files":["evidence/crawl.json","evidence/technical-metrics.json","evidence/variants.json"],
+  "website_source_changed":false,
+  "forms_submitted":false
+}

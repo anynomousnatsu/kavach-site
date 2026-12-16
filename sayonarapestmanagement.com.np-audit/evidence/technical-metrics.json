@@ -1,0 +1,301 @@
+{
+  "html_pages": 25,
+  "all_http_200": true,
+  "canonical_errors": [],
+  "unexpected_noindex": [],
+  "html_xrobots_headers": [],
+  "mixed_resource_tags": [],
+  "missing_security_headers": {
+    "https://sayonarapestmanagement.com.np/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-ants-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-bed-bugs/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-centipede-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-clover-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-cockroach/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-cricket-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-dry-fly-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-flea-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-mice-infestation/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-mosquito-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-moth-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-silverfish-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-earwig-infestation/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-spider-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-stinkbug-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-termites-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-tick-infestation/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-wasp-problem/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/privacy-policy/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/tas/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/pest-control-for-residental-sector/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/contact-us/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/services/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://sayonarapestmanagement.com.np/about-us/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ]
+  },
+  "max_crawl_depth": 2,
+  "depths": {
+    "https://sayonarapestmanagement.com.np/": 0,
+    "https://sayonarapestmanagement.com.np/about-us/": 1,
+    "https://sayonarapestmanagement.com.np/services/": 1,
+    "https://sayonarapestmanagement.com.np/contact-us/": 1,
+    "https://sayonarapestmanagement.com.np/tas/": 1,
+    "https://sayonarapestmanagement.com.np/privacy-policy/": 1,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-bed-bugs/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-mice-infestation/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-cockroach/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-mosquito-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-ants-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-flea-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-moth-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-termites-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-clover-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-silverfish-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-dry-fly-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-tick-infestation/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-spider-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-cricket-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-earwig-infestation/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-wasp-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-centipede-problem/": 2,
+    "https://sayonarapestmanagement.com.np/services/pest-removal-service-stinkbug-problem/": 2
+  },
+  "unreached_inventory_pages": [
+    "https://sayonarapestmanagement.com.np/services/pest-control-for-residental-sector/"
+  ],
+  "noninventory_internal_links": [],
+  "viewport_count": 25,
+  "max_html_response_bytes": 174139,
+  "raw_word_count_range": [
+    199,
+    1672
+  ],
+  "sitemaps": [
+    {
+      "url": "https://sayonarapestmanagement.com.np/sitemap_index.xml",
+      "status": 200,
+      "response_bytes": 430,
+      "root": "{http://www.sitemaps.org/schemas/sitemap/0.9}sitemapindex",
+      "url_count": 0,
+      "unique_urls": 0,
+      "index_children": [
+        "https://sayonarapestmanagement.com.np/page-sitemap.xml"
+      ],
+      "urls": [],
+      "lastmod_count": 1,
+      "lastmod_unique_values": 1,
+      "lastmod_range": [
+        "2025-04-21T10:48:39+00:00",
+        "2025-04-21T10:48:39+00:00"
+      ],
+      "invalid_dates": [],
+      "future_dates": [],
+      "image_entries": 0,
+      "max_images_per_url": 0,
+      "deprecated_image_tags": [],
+      "priority_count": 0,
+      "changefreq_count": 0
+    },
+    {
+      "url": "https://sayonarapestmanagement.com.np/page-sitemap.xml",
+      "status": 200,
+      "response_bytes": 11351,
+      "root": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
+      "url_count": 25,
+      "unique_urls": 25,
+      "index_children": [],
+      "urls": [
+        "https://sayonarapestmanagement.com.np/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-ants-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-bed-bugs/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-centipede-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-clover-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-cockroach/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-cricket-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-dry-fly-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-flea-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-mice-infestation/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-mosquito-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-moth-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-silverfish-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-earwig-infestation/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-spider-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-stinkbug-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-termites-problem/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-tick-infestation/",
+        "https://sayonarapestmanagement.com.np/services/pest-removal-service-wasp-problem/",
+        "https://sayonarapestmanagement.com.np/privacy-policy/",
+        "https://sayonarapestmanagement.com.np/tas/",
+        "https://sayonarapestmanagement.com.np/services/pest-control-for-residental-sector/",
+        "https://sayonarapestmanagement.com.np/contact-us/",
+        "https://sayonarapestmanagement.com.np/services/",
+        "https://sayonarapestmanagement.com.np/about-us/"
+      ],
+      "lastmod_count": 25,
+      "lastmod_unique_values": 25,
+      "lastmod_range": [
+        "2023-03-26T09:26:15+00:00",
+        "2025-04-21T10:48:39+00:00"
+      ],
+      "invalid_dates": [],
+      "future_dates": [],
+      "image_entries": 46,
+      "max_images_per_url": 18,
+      "deprecated_image_tags": [],
+      "priority_count": 0,
+      "changefreq_count": 0
+    }
+  ],
+  "sitemap_missing_html": [],
+  "sitemap_extra_html": [],
+  "sitemap_all_https": true
+}

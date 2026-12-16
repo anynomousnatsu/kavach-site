@@ -1,0 +1,521 @@
+{
+  "target": "https://kavachpest.com/",
+  "audit_date": "2026-10-21",
+  "timezone": "Asia/Katmandu",
+  "status": "complete_with_measurement_limits",
+  "summary": {
+    "health_score": 88,
+    "health_score_unrounded": 87.95555555555555,
+    "score_status": "provisional; assessed categories only",
+    "assessed_weight_percent": 90,
+    "unscored_categories": [
+      "Performance (CWV)"
+    ],
+    "score_method": "Weighted original skill rubric; missing10% performance weight excluded and remaining90% normalized. Editorial assessment, not a Google score or rank forecast.",
+    "business_type": "Local service-area pest management business; Kathmandu Valley",
+    "critical_findings_verified": 0,
+    "pages_crawled": 17,
+    "top_findings": [
+      "Publish verified technical responsibility and real service evidence",
+      "Verify actual GBP/profile and owner search data",
+      "Clarify buying terms",
+      "LocalBusiness address absent: conditional Google feature-eligibility gap"
+    ],
+    "quick_wins": [
+      "Publish confirmed billing/tax/change terms",
+      "Link the correct public GBP if owner verified",
+      "Review representative URL Inspection/last-crawl data",
+      "Use permanent path redirects if normalization is permanently intended"
+    ]
+  },
+  "categories": [
+    {
+      "name": "Technical SEO",
+      "score": 96,
+      "weight": 22,
+      "score_type": "measured-check heuristic",
+      "what_works": [
+        "17/17 canonical pages HTTP200 with matching canonicals and crawlable raw HTML",
+        "Valid matching 17-URL sitemap; true missing-path404; utility noindex",
+        "English/Nepali home and contact reciprocal hreflang"
+      ],
+      "findings": [
+        {
+          "title": "Three permanent path variants return temporary 307 redirects",
+          "severity": "Medium",
+          "description": "Temporary redirects do not supply the permanent canonicalization signal; other canonical signals already agree. No observed crawl blockage or proven indexing impact.",
+          "recommendation": "If the canonical URL policy is permanent, serve one-hop 301 or 308 for retired path variants and verify English/Nepali and service paths.",
+          "id": "T1",
+          "evidence": "evidence/variants.json",
+          "sources": [
+            "https://developers.google.com/search/docs/crawling-indexing/301-redirects"
+          ]
+        },
+        {
+          "title": "Optional security headers absent across 17 HTML responses",
+          "severity": "Low",
+          "description": "Security hardening opportunity; no claim of a direct ranking penalty.",
+          "recommendation": "Define and test a suitable host-level policy, including HSTS and a staged CSP, before enforcement.",
+          "id": "T2",
+          "evidence": "evidence/technical-metrics.json",
+          "sources": [
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Strict-Transport-Security",
+            "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Content-Security-Policy"
+          ]
+        }
+      ],
+      "detail_file": "findings/technical.md"
+    },
+    {
+      "name": "Content Quality",
+      "score": 78,
+      "weight": 23,
+      "score_type": "editorial heuristic",
+      "what_works": [
+        "Useful sector/treatment/buyer-guide content",
+        "Consistent price, term, hours and scope; illustrative assets disclosed"
+      ],
+      "findings": [
+        {
+          "title": "Publish verifiable technical responsibility",
+          "severity": "High",
+          "description": "About explains process but no named responsible technical person/profile was identified. This does not establish that qualifications do not exist.",
+          "recommendation": "Add factual responsible-person role/experience and verified appropriate credentials; identify actual guide reviewers.",
+          "id": "A1",
+          "evidence": [
+            "evidence/pages/about.html"
+          ]
+        },
+        {
+          "title": "Add a genuine dated service example",
+          "severity": "High",
+          "description": "Published pictures and blank specimen are labelled illustrative; a completed-service case was not identified.",
+          "recommendation": "Publish one permissioned real record/photo example with redactions, dates, scope and bounded observations.",
+          "id": "A2"
+        },
+        {
+          "title": "Clarify buying terms",
+          "severity": "Medium",
+          "description": "Tax inclusion/exclusion, billing and cancellation/rescheduling detail was not identified in reviewed pricing copy.",
+          "recommendation": "Publish actual policy consistent with written contracts.",
+          "id": "A5"
+        },
+        {
+          "title": "Check stale search previews",
+          "severity": "Medium",
+          "description": "Search sample returned older rates/hours while live pages are consistent; this is not proof of a Google indexation fault.",
+          "recommendation": "Use owner GSC crawl/canonical information to investigate and close this verification task.",
+          "id": "A4"
+        }
+      ],
+      "detail_file": "findings/content.md"
+    },
+    {
+      "name": "On-Page SEO",
+      "score": 96,
+      "weight": 20,
+      "score_type": "editorial/measured-presence heuristic",
+      "what_works": [
+        "17 unique titles and descriptions; one H1 and language attribute per page",
+        "Distinct relevant service destinations and linked guides"
+      ],
+      "findings": [],
+      "detail_file": "findings/on-page.md"
+    },
+    {
+      "name": "Schema / Structured Data",
+      "score": 85,
+      "score_type": "editorial_audit_judgment",
+      "score_rubric": {
+        "syntax": 25,
+        "page_coverage": 25,
+        "entity_content_consistency": 25,
+        "google_feature_eligibility": 10,
+        "maximum_per_dimension": 25
+      },
+      "what_works": [
+        "17 JSON-LD blocks on 17 pages parse and use HTTPS Schema.org context.",
+        "16 BreadcrumbList nodes have named, ordered items and absolute URLs.",
+        "Article, Service, ContactPage, CollectionPage, WebPage and WebSite fit page purposes.",
+        "Telephone, coverage, restaurant minimum price/term and guide modified dates agree with visible content.",
+        "Five rendered homepage/contact snapshots retain the raw HTML JSON-LD."
+      ],
+      "findings": [
+        {
+          "id": "SCHEMA-01",
+          "title": "LocalBusiness lacks Google's required address",
+          "severity": "Medium",
+          "description": "All 17 LocalBusiness nodes omit address. The contact page says no walk-in office. This limits Google's Local Business structured-data eligibility; it is one repeated issue, not an indexing failure.",
+          "recommendation": "Only add a genuine, accurate address if appropriate to disclose and explain on-site. Otherwise retain truthful service-area markup and accept the feature limitation. Never invent location details.",
+          "affected_count": 17,
+          "evidence": [
+            "evidence/schema-validation.json",
+            "evidence/pages/contact.html"
+          ],
+          "source": "https://developers.google.com/search/docs/appearance/structured-data/local-business"
+        },
+        {
+          "id": "SCHEMA-02",
+          "title": "Visit hours remain prose-only",
+          "severity": "Info",
+          "description": "5 AM to 9 PM appointment windows appear in prose; no openingHoursSpecification. Weekdays and exceptions unverified.",
+          "recommendation": "Consider optional structured hours only after verifying days/exceptions; do not imply walk-in opening hours."
+        }
+      ],
+      "metrics": {
+        "pages": 17,
+        "json_ld_blocks": 17,
+        "json_syntax_errors": 0,
+        "microdata_schema_count": 0,
+        "rdfa_schema_count": 0,
+        "localbusiness": 17,
+        "breadcrumb_lists": 16,
+        "article": 3,
+        "service_top_level_occurrences": 9,
+        "distinct_service_ids": 6
+      },
+      "limitations": [
+        "No Google Rich Results Test execution",
+        "No Schema.org online validator execution",
+        "Historical publication dates unverified"
+      ],
+      "weight": 10,
+      "detail_file": "findings/schema.md"
+    },
+    {
+      "name": "Performance (CWV)",
+      "score": null,
+      "weight": 10,
+      "status": "unscored",
+      "score_type": "no field/Lighthouse score",
+      "what_works": [
+        "Local browser LCP/CLS observations encouraging",
+        "No normal-CPU long tasks or page exceptions observed"
+      ],
+      "findings": [
+        {
+          "title": "Establish field performance baseline",
+          "severity": "Medium",
+          "description": "PSI mobile and desktop returned429; no CrUX or field INP obtained.",
+          "recommendation": "Collect supported GSC/CrUX or suitable real-user data; keep lab runs clearly labelled.",
+          "id": "A7"
+        }
+      ],
+      "detail_file": "findings/performance.md"
+    },
+    {
+      "name": "AI Search Readiness",
+      "score": 76,
+      "weight": 10,
+      "score_type": "editorial readiness heuristic; visibility unmeasured",
+      "what_works": [
+        "Raw answer-bearing HTML and open robots policy",
+        "Useful descriptive sections; sampled controls have accessible names"
+      ],
+      "findings": [
+        {
+          "title": "Strengthen verifiable evidence and identity",
+          "severity": "High",
+          "description": "Independent identity/case evidence is limited in the public sample; actual AI citations unmeasured.",
+          "recommendation": "Prioritize A1/A2 and verify only genuine profile links."
+        },
+        {
+          "id": "AGENT-01",
+          "title": "Formal Lighthouse and Agent-UX measurements unavailable",
+          "severity": "Info",
+          "description": "Managed runtime not ready; shared PSI mobile/desktop returned429. No fraction, denominator or heuristic score computed.",
+          "recommendation": "Collect a current Lighthouse/axe baseline when measurement access is available. Keep manual evidence separate."
+        },
+        {
+          "id": "AGENT-02",
+          "title": "Optional llms.txt and Markdown delivery absent",
+          "severity": "Info",
+          "description": "/llms.txt and /index.md return404; homepage Accept:text/markdown returns200 HTML. HTML readable.",
+          "recommendation": "Optional backlog only for a concrete maintainable user need; no ranking/citation gain established."
+        },
+        {
+          "id": "AGENT-03",
+          "title": "Optional agent protocols not established",
+          "severity": "Info",
+          "description": "No static WebMCP/catalog signal. Both catalog paths and API/OAuth/A2A/UCP discovery paths return404. Runtime tools not enumerated.",
+          "recommendation": "Do not add empty catalogs or protocols for nonexistent services. Preserve semantic forms."
+        }
+      ],
+      "detail_file": "findings/geo.md",
+      "agentic_detail_file": "findings/agentic.md",
+      "agentic_score": null
+    },
+    {
+      "name": "Images",
+      "score": 96,
+      "weight": 5,
+      "score_type": "measured-presence/editorial heuristic",
+      "what_works": [
+        "All image occurrences have alt and dimensions",
+        "Responsive WebP/lazy delivery; all40 checked assets200"
+      ],
+      "findings": [],
+      "detail_file": "findings/images.md"
+    }
+  ],
+  "supplementary": {
+    "sitemap": {
+      "score": 100,
+      "status": "pass",
+      "score_scope": "Measured checks only; lastmod provenance and Google processing excluded",
+      "url": "https://kavachpest.com/sitemap.xml",
+      "http_status": 200,
+      "response_bytes": 1660,
+      "valid_xml": true,
+      "url_count": 17,
+      "unique_url_count": 17,
+      "direct_http_200_urls": 17,
+      "canonical_agreement_count": 17,
+      "indexable_directives_count": 17,
+      "https_urls": 17,
+      "missing_observed_html_urls": [],
+      "extra_urls": [],
+      "lastmod_values": [
+        "2026-10-12"
+      ],
+      "lastmod_syntax_valid": true,
+      "lastmod_provenance_verified": false,
+      "observation": "Uniform dates plausibly reflect the local Oct 12 release; not established as an error. Maintain dates based on significant page changes.",
+      "evidence_files": [
+        "evidence/crawl.json",
+        "evidence/sitemap.xml",
+        "evidence/robots.txt",
+        "evidence/technical-metrics.json"
+      ],
+      "source": "https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap"
+    },
+    "local": {
+      "value": 73,
+      "label": "Observable local onsite readiness; provisional",
+      "confidence": "low",
+      "full_rubric_coverage_percent": 55,
+      "earned_observed_points": 40,
+      "max_observed_points": 55,
+      "gbp_score": null,
+      "review_score": null,
+      "overall_local_visibility_measured": false,
+      "components": {
+        "local_onpage": {
+          "earned": 19,
+          "max": 20
+        },
+        "nap_citations": {
+          "earned": 11,
+          "max": 15
+        },
+        "schema": {
+          "earned": 7,
+          "max": 10
+        },
+        "authority": {
+          "earned": 3,
+          "max": 10
+        }
+      },
+      "excluded_weights": {
+        "gbp": 25,
+        "reviews": 20
+      }
+    },
+    "sxo": {
+      "value": 82,
+      "label": "SXO Gap Score",
+      "separate_from_seo_health": true,
+      "confidence": "medium-low",
+      "keyword": "commercial pest control in Kathmandu",
+      "verdict": "ALIGNED in public search sample",
+      "components": {
+        "page_type": 15,
+        "coverage": 14,
+        "ux": 13,
+        "schema": 12,
+        "media": 10,
+        "authority": 10,
+        "freshness": 8
+      },
+      "component_maxima": {
+        "page_type": 15,
+        "coverage": 15,
+        "ux": 15,
+        "schema": 15,
+        "media": 15,
+        "authority": 15,
+        "freshness": 10
+      },
+      "google_geolocated_serp_measured": false
+    },
+    "eeat": {
+      "experience": {
+        "earned": 11,
+        "max": 20
+      },
+      "expertise": {
+        "earned": 17,
+        "max": 25
+      },
+      "authoritativeness": {
+        "earned": 9,
+        "max": 25
+      },
+      "trust": {
+        "earned": 25,
+        "max": 30
+      },
+      "total": 62
+    },
+    "agentic": {
+      "name": "AI Search Readiness",
+      "contribution": "agent_readiness_only_merge_with_geo",
+      "score": null,
+      "score_status": "Lighthouse/Agent-UX unavailable; manual diagnostics only",
+      "what_works": [
+        "Primary text/links in raw HTML on all 17 pages.",
+        "Reachable robots.txt consistently permits crawling.",
+        "No unnamed sampled exposed links/buttons/textboxes/comboboxes across five CDP snapshots.",
+        "Native labelled controls and one main landmark across 17 pages.",
+        "Discovery endpoints return genuine 404 status.",
+        "Quote form explains WhatsApp hand-off and final send by visitor."
+      ],
+      "findings": [
+        {
+          "id": "AGENT-01",
+          "title": "Formal Lighthouse and Agent-UX measurements unavailable",
+          "severity": "Info",
+          "description": "Managed runtime not ready; shared PSI mobile/desktop returned429. No fraction, denominator or heuristic score computed.",
+          "recommendation": "Collect a current Lighthouse/axe baseline when measurement access is available. Keep manual evidence separate."
+        },
+        {
+          "id": "AGENT-02",
+          "title": "Optional llms.txt and Markdown delivery absent",
+          "severity": "Info",
+          "description": "/llms.txt and /index.md return404; homepage Accept:text/markdown returns200 HTML. HTML readable.",
+          "recommendation": "Optional backlog only for a concrete maintainable user need; no ranking/citation gain established."
+        },
+        {
+          "id": "AGENT-03",
+          "title": "Optional agent protocols not established",
+          "severity": "Info",
+          "description": "No static WebMCP/catalog signal. Both catalog paths and API/OAuth/A2A/UCP discovery paths return404. Runtime tools not enumerated.",
+          "recommendation": "Do not add empty catalogs or protocols for nonexistent services. Preserve semantic forms."
+        }
+      ],
+      "metrics": {
+        "lighthouse_mobile_fraction": null,
+        "lighthouse_desktop_fraction": null,
+        "lighthouse_version": null,
+        "agent_ux_heuristic": null,
+        "ax_snapshot_count": 5,
+        "unnamed_sampled_exposed_interactive": 0,
+        "observed_p0_failures": 0,
+        "p0_coverage": "partial: verified-agent WAF and full accessibility rules not tested"
+      },
+      "access_policy": {
+        "training": "wildcard allow; no purpose group/Content-Signal",
+        "search": "wildcard allow; inclusion/citation unmeasured",
+        "user_triggered": "wildcard allow; actual agent/edge untested"
+      },
+      "evidence": [
+        "evidence/discovery.json",
+        "evidence/agent-ax-summary.json",
+        "evidence/browser.json",
+        "evidence/robots.txt",
+        "evidence/psi-mobile.json",
+        "evidence/psi-desktop.json"
+      ],
+      "limitations": [
+        "No bot UA spoofing",
+        "No WAF logs",
+        "No exhaustive keyboard/focus/overlay tests",
+        "No form submission",
+        "No runtime WebMCP enumeration"
+      ]
+    }
+  },
+  "action_plan": {
+    "detail_file": "ACTION-PLAN.md",
+    "phases": [
+      {
+        "name": "Phase1: Identity, proof and baseline",
+        "timeframe": "Week1",
+        "items": [
+          "A1 factual operator/technical responsibility",
+          "A2 genuine permissioned service evidence",
+          "A3 owner GBP verification",
+          "A4 owner GSC/index/query baseline"
+        ]
+      },
+      {
+        "name": "Phase2: Clarity and technical improvements",
+        "timeframe": "Weeks2–3",
+        "items": [
+          "A5 verified tax/billing/change terms",
+          "A6 conditional truthful schema eligibility",
+          "A7 field performance baseline",
+          "A8 permanent redirects where appropriate"
+        ]
+      },
+      {
+        "name": "Phase3: Evidence-led expansion",
+        "timeframe": "Month2",
+        "items": [
+          "Verify/link real profiles and reviews",
+          "Consider demand-supported pest/Nepali pages",
+          "Optional mobile quote-link experiment and measured font work"
+        ]
+      },
+      {
+        "name": "Phase4: Monitoring",
+        "timeframe": "Ongoing; review4–6weeks after changes",
+        "items": [
+          "Track relevant query impressions, index coverage and qualified enquiries",
+          "Track verified GBP interactions",
+          "Track supported fieldCWV; repeat crawl after deployments"
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "crawl_pages": 17,
+    "http200_pages": 17,
+    "assets_checked": 40,
+    "assets_http200": 40,
+    "mobile_throttled_lcp_ms": [
+      2196,
+      1600,
+      1620
+    ],
+    "mobile_throttled_cls": [
+      0,
+      0,
+      0
+    ],
+    "field_cwv_status": "unverified",
+    "field_inp_ms": null,
+    "lighthouse_score": null,
+    "lighthouse_agentic_fraction": null
+  },
+  "limitations": [
+    "No authenticated Search Console/GA4/GBP data; actual Google indexation, selected canonicals, traffic, local pack and conversions unverified.",
+    "No CrUX/fieldINP; PSI API quota429 for both strategies; no Lighthouse score.",
+    "Limited cached public search sample; no full backlink/citation database or geo-grid.",
+    "JSON-LD checked offline; no official Rich Results Test/Schema.org validator execution.",
+    "Managed skill runtime unconfigured; existing local tools used with no dependency installation.",
+    "No business credentials/customer count/operating quality verified; public absence is not proof of nonexistence.",
+    "DFTQC linked source content could not be independently verified."
+  ],
+  "artifacts": {
+    "report": "FULL-AUDIT-REPORT.md",
+    "action_plan": "ACTION-PLAN.md",
+    "findings_dir": "findings/",
+    "evidence_dir": "evidence/",
+    "screenshots_dir": "screenshots/",
+    "page_inventory": "evidence/page-inventory.csv"
+  },
+  "website_source_changed": false,
+  "forms_submitted": false
+}

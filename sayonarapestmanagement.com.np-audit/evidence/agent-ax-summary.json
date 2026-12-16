@@ -1,0 +1,346 @@
+{
+  "date": "2026-10-21",
+  "method": "CDP exposed role/name scan only, not axe or Agent-UX heuristic",
+  "snapshots": [
+    {
+      "file": "contact-interacted-ax.json",
+      "exposed_nodes": 373,
+      "interactive_count": 37,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 26,
+        "generic": 130,
+        "StaticText": 52,
+        "InlineTextBox": 77,
+        "heading": 10,
+        "list": 7,
+        "paragraph": 18,
+        "image": 5,
+        "listitem": 18,
+        "form": 2,
+        "strong": 2,
+        "status": 2,
+        "region": 1,
+        "LayoutTable": 1,
+        "combobox": 1,
+        "textbox": 5,
+        "LabelText": 1,
+        "button": 4,
+        "LayoutTableRow": 1,
+        "MenuListPopup": 1,
+        "checkbox": 1,
+        "LayoutTableCell": 2,
+        "option": 5
+      },
+      "unnamed_interactive": [
+        {
+          "nodeId": "45",
+          "backendDOMNodeId": 45,
+          "role": "combobox",
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "hasPopup",
+              "value": {
+                "type": "token",
+                "value": "menu"
+              }
+            },
+            {
+              "name": "expanded",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": false
+              }
+            }
+          ]
+        }
+      ],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "",
+          "backendDOMNodeId": 45
+        },
+        {
+          "role": "textbox",
+          "name": "Your Full Name*",
+          "backendDOMNodeId": 46
+        },
+        {
+          "role": "textbox",
+          "name": "Your Email Address*",
+          "backendDOMNodeId": 47
+        },
+        {
+          "role": "textbox",
+          "name": "Your Number*",
+          "backendDOMNodeId": 48
+        },
+        {
+          "role": "textbox",
+          "name": "Name your pest problem*",
+          "backendDOMNodeId": 49
+        },
+        {
+          "role": "textbox",
+          "name": "Your Email Address",
+          "backendDOMNodeId": 53
+        },
+        {
+          "role": "checkbox",
+          "name": "Accept Terms & Conditions",
+          "backendDOMNodeId": 50
+        }
+      ]
+    },
+    {
+      "file": "contact-mobile-ax.json",
+      "exposed_nodes": 313,
+      "interactive_count": 34,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 25,
+        "generic": 84,
+        "StaticText": 49,
+        "InlineTextBox": 74,
+        "heading": 10,
+        "list": 7,
+        "paragraph": 18,
+        "image": 5,
+        "listitem": 18,
+        "form": 2,
+        "strong": 2,
+        "status": 2,
+        "combobox": 1,
+        "textbox": 5,
+        "LabelText": 1,
+        "button": 2,
+        "MenuListPopup": 1,
+        "checkbox": 1,
+        "option": 5
+      },
+      "unnamed_interactive": [
+        {
+          "nodeId": "8",
+          "backendDOMNodeId": 8,
+          "role": "combobox",
+          "properties": [
+            {
+              "name": "invalid",
+              "value": {
+                "type": "token",
+                "value": "false"
+              }
+            },
+            {
+              "name": "focusable",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": true
+              }
+            },
+            {
+              "name": "hasPopup",
+              "value": {
+                "type": "token",
+                "value": "menu"
+              }
+            },
+            {
+              "name": "expanded",
+              "value": {
+                "type": "booleanOrUndefined",
+                "value": false
+              }
+            }
+          ]
+        }
+      ],
+      "form_controls": [
+        {
+          "role": "combobox",
+          "name": "",
+          "backendDOMNodeId": 8
+        },
+        {
+          "role": "textbox",
+          "name": "Your Full Name*",
+          "backendDOMNodeId": 9
+        },
+        {
+          "role": "textbox",
+          "name": "Your Email Address*",
+          "backendDOMNodeId": 10
+        },
+        {
+          "role": "textbox",
+          "name": "Your Number*",
+          "backendDOMNodeId": 11
+        },
+        {
+          "role": "textbox",
+          "name": "Name your pest problem*",
+          "backendDOMNodeId": 12
+        },
+        {
+          "role": "textbox",
+          "name": "Your Email Address",
+          "backendDOMNodeId": 16
+        },
+        {
+          "role": "checkbox",
+          "name": "Accept Terms & Conditions",
+          "backendDOMNodeId": 13
+        }
+      ]
+    },
+    {
+      "file": "desktop-ax.json",
+      "exposed_nodes": 716,
+      "interactive_count": 49,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 40,
+        "generic": 238,
+        "StaticText": 85,
+        "InlineTextBox": 164,
+        "image": 48,
+        "list": 7,
+        "navigation": 1,
+        "heading": 15,
+        "region": 1,
+        "button": 8,
+        "paragraph": 11,
+        "listitem": 23,
+        "form": 1,
+        "strong": 2,
+        "group": 35,
+        "status": 1,
+        "figure": 34,
+        "textbox": 1
+      },
+      "unnamed_interactive": [],
+      "form_controls": [
+        {
+          "role": "textbox",
+          "name": "Your Email Address",
+          "backendDOMNodeId": 10
+        }
+      ]
+    },
+    {
+      "file": "laptop-ax.json",
+      "exposed_nodes": 716,
+      "interactive_count": 49,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 40,
+        "generic": 238,
+        "StaticText": 85,
+        "InlineTextBox": 164,
+        "image": 48,
+        "list": 7,
+        "navigation": 1,
+        "heading": 15,
+        "region": 1,
+        "button": 8,
+        "paragraph": 11,
+        "listitem": 23,
+        "form": 1,
+        "strong": 2,
+        "group": 35,
+        "status": 1,
+        "figure": 34,
+        "textbox": 1
+      },
+      "unnamed_interactive": [],
+      "form_controls": [
+        {
+          "role": "textbox",
+          "name": "Your Email Address",
+          "backendDOMNodeId": 15
+        }
+      ]
+    },
+    {
+      "file": "mobile-ax.json",
+      "exposed_nodes": 651,
+      "interactive_count": 36,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 27,
+        "generic": 223,
+        "StaticText": 72,
+        "InlineTextBox": 155,
+        "image": 44,
+        "heading": 15,
+        "region": 1,
+        "button": 8,
+        "paragraph": 11,
+        "list": 5,
+        "listitem": 15,
+        "form": 1,
+        "strong": 2,
+        "group": 35,
+        "status": 1,
+        "figure": 34,
+        "textbox": 1
+      },
+      "unnamed_interactive": [],
+      "form_controls": [
+        {
+          "role": "textbox",
+          "name": "Your Email Address",
+          "backendDOMNodeId": 10
+        }
+      ]
+    },
+    {
+      "file": "tablet-ax.json",
+      "exposed_nodes": 641,
+      "interactive_count": 36,
+      "roles": {
+        "RootWebArea": 1,
+        "link": 27,
+        "generic": 223,
+        "StaticText": 72,
+        "InlineTextBox": 145,
+        "image": 44,
+        "heading": 15,
+        "region": 1,
+        "button": 8,
+        "paragraph": 11,
+        "list": 5,
+        "listitem": 15,
+        "form": 1,
+        "strong": 2,
+        "group": 35,
+        "status": 1,
+        "figure": 34,
+        "textbox": 1
+      },
+      "unnamed_interactive": [],
+      "form_controls": [
+        {
+          "role": "textbox",
+          "name": "Your Email Address",
+          "backendDOMNodeId": 8
+        }
+      ]
+    }
+  ]
+}

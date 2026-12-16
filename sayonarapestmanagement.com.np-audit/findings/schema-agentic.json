@@ -1,0 +1,113 @@
+{
+  "date": "2026-10-21",
+  "status": "complete_with_measurement_limits",
+  "categories": [
+    {
+      "name": "Schema / Structured Data",
+      "score": 72,
+      "score_type": "editorial_audit_judgment",
+      "score_rubric": {"syntax": 25, "relevant_entity_coverage": 15, "identity_consistency": 10, "documented_feature_checks": 22, "maximum_per_dimension": 25},
+      "what_works": [
+        "26 JSON-LD blocks on 25 pages all parse with HTTPS Schema.org context.",
+        "Linked WebPage, Organization, WebSite and image graphs deploy consistently.",
+        "24 interior BreadcrumbList nodes meet checked Google minimum/properties.",
+        "Five rendered homepage/contact samples match raw schema.",
+        "No rating or Product markup was detected."
+      ],
+      "findings": [
+        {
+          "id": "SCHEMA-01",
+          "title": "Verify external sameAs and publisher identity",
+          "severity": "Medium",
+          "description": "Organization.sameAs and article:publisher repeat http://shrishak.com.np/ across 25 pages. Same-business identity is not established; external fetch failed, so the target is unverified rather than definitively characterized as unrelated.",
+          "recommendation": "Verify identity equivalence; otherwise remove this identity claim and use verified official business profiles. Do not equate a supplier/developer credit with business identity.",
+          "source": "https://schema.org/sameAs",
+          "evidence": ["evidence/schema-validation.json", "evidence/crawl.json"],
+          "affected_count": 25
+        },
+        {
+          "id": "SCHEMA-02",
+          "title": "Add verified local and service details after contact cleanup",
+          "severity": "Medium",
+          "description": "No LocalBusiness or Service entity; existing Organization omits contact/address properties. Organization has no Google-required properties. Header/body address and email spelling conflicts prevent a trustworthy complete business graph.",
+          "recommendation": "Resolve canonical contact facts, then reuse one business ID for accurate local/service markup. Do not invent location, hours, licenses, identifiers or ratings."
+        },
+        {
+          "id": "SCHEMA-03",
+          "title": "Correct repeated WebSite name spelling",
+          "severity": "Low",
+          "description": "WebSite name and alternateName say Mangement on all25graphs; visible branding says Management.",
+          "recommendation": "Correct existing Yoast site-name settings; merge verified fields from evidence/website-name-correction.json rather than adding duplicate graphs."
+        },
+        {
+          "id": "SCHEMA-04",
+          "title": "Homepage breadcrumb has only one item",
+          "severity": "Low",
+          "description": "Google's breadcrumb feature requires at least two ListItems; homepage contains only Home. The other24interiorlists meet checked requirements.",
+          "recommendation": "Omit unnecessary homepage breadcrumb; retain truthful interior trails. Do not invent another hierarchy level."
+        },
+        {
+          "id": "SCHEMA-05",
+          "title": "Existing FAQPage is informational",
+          "severity": "Info",
+          "description": "Homepage has7FAQquestions. Google FAQ rich results retired from May7,2026; no expansion for that feature is warranted.",
+          "recommendation": "Keep truthful FAQ content; existing markup may remain. No rich-result or citation benefit is promised."
+        }
+      ],
+      "metrics": {"pages": 25, "json_ld_blocks": 26, "json_syntax_errors": 0, "organization": 25, "website": 25, "webpage": 25, "breadcrumb_lists": 25, "breadcrumb_lists_meeting_checked_minimum": 24, "faqpage": 1, "faq_questions": 7, "localbusiness": 0, "service": 0, "microdata_schema_count": 0, "rdfa_schema_count": 0},
+      "limitations": ["No official Rich Results Test", "No complete online Schema.org validation", "Business identity/location confirmation outstanding"]
+    },
+    {
+      "name": "AI Search Readiness",
+      "contribution": "agent_readiness_only_merge_with_geo",
+      "score": null,
+      "score_status": "Lighthouse and managed Agent-UX unavailable; manual diagnostics only",
+      "what_works": ["Substantial server HTML on25pages", "Robots200permits ordinary public content", "Low CLS in local recorded sessions", "Discovery paths correctly404 rather than catch-all200", "Most sampled exposed interactive controls have names"],
+      "findings": [
+        {
+          "id": "AGENT-01",
+          "title": "Contact location selector lacks an accessible name after initialization",
+          "severity": "Medium",
+          "agent_priority": "P0",
+          "description": "Initial and actual-wheel/post-script-init contact AX expose the same unnamed combobox. select[name=ChooseLocation] has no associated label or aria name; option text is not a control label.",
+          "recommendation": "Add a persistent visible label associated with a unique select ID in each instance. Reinspect AX name/required/options after initialization without submitting.",
+          "evidence": ["evidence/contact-mobile-ax.json", "evidence/contact-interacted-ax.json", "evidence/menu-check.json", "evidence/agent-ax-summary.json", "evidence/pages/contact-us.html"]
+        },
+        {
+          "id": "AGENT-02",
+          "title": "Main landmark absent in sampled trees",
+          "severity": "Low",
+          "description": "All6AXsnapshots lack main; all25rawpages lack a main element.",
+          "recommendation": "Backlog after control-name fix: expose one logical main content region."
+        },
+        {
+          "id": "AGENT-03",
+          "title": "Formal agent measurements unavailable",
+          "severity": "Info",
+          "description": "Managed runtime unconfigured; PSI429bothmodes. No Lighthouse fraction/denominator or Agent-UX heuristic computed.",
+          "recommendation": "Collect a real Lighthouse/axe baseline when measurement access is available."
+        },
+        {
+          "id": "AGENT-04",
+          "title": "Optional agent discovery absent",
+          "severity": "Info",
+          "description": "llms/catalog/API/OAuth/A2A/UCP paths404; Markdown Accept returnsHTML; index.md404; no static WebMCP signal. Runtime tools not enumerated.",
+          "recommendation": "No SEO penalty assigned. Resolve measured accessibility/identity issues first; do not create empty protocol files."
+        },
+        {
+          "id": "AGENT-05",
+          "title": "Mobile menu trigger lacks button semantics, name and state",
+          "severity": "Medium",
+          "agent_priority": "P0",
+          "description": "Pointer clicking .nav-icon .elementor-icon opens navigation links, but trigger is a div containing an aria-hidden bars SVG with no button role, name or expanded/controls state. This is not a pointer-menu failure.",
+          "recommendation": "Use a native labelled Menu button with synchronized aria-expanded and aria-controls. Verify keyboard open/close, focus and exposed state.",
+          "evidence": ["evidence/menu-check.json", "evidence/mobile-ax.json"]
+        }
+      ],
+      "metrics": {"lighthouse_mobile_fraction": null, "lighthouse_desktop_fraction": null, "lighthouse_version": null, "agent_ux_heuristic": null, "ax_snapshot_count": 6, "observed_unnamed_exposed_interactive": 1, "observed_p0_issues": 2, "main_landmark_snapshots": 0, "p0_coverage": "partial: full accessibility rules and verified-agent WAF untested"},
+      "access_policy": {"training": "wildcard allows content; no purpose-specific group/Content-Signal", "search": "wildcard content allowed, wp-json and rest_route paths disallowed", "user_triggered": "same on-site path preferences; real agent/edge behaviour untested"},
+      "evidence": ["evidence/discovery.json", "evidence/agent-ax-summary.json", "evidence/contact-interacted-ax.json", "evidence/menu-check.json", "evidence/browser.json", "evidence/focused-browser.json", "evidence/robots.txt", "evidence/psi-mobile.json", "evidence/psi-desktop.json"],
+      "limitations": ["No bot-UA spoofing", "No WAF logs", "No complete keyboard/focus/popup tests", "No form submission", "No runtime WebMCP enumeration"]
+    }
+  ]
+}

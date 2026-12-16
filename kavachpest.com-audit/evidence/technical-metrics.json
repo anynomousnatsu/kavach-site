@@ -1,0 +1,175 @@
+{
+  "html_pages": 17,
+  "status_counts": {
+    "200": 17
+  },
+  "max_crawl_depth": 2,
+  "depths": {
+    "https://kavachpest.com/": 0,
+    "https://kavachpest.com/services": 1,
+    "https://kavachpest.com/pricing": 1,
+    "https://kavachpest.com/about": 1,
+    "https://kavachpest.com/resources": 1,
+    "https://kavachpest.com/contact": 1,
+    "https://kavachpest.com/nepali": 1,
+    "https://kavachpest.com/restaurant-pest-control": 1,
+    "https://kavachpest.com/hotel-pest-control": 1,
+    "https://kavachpest.com/warehouse-pest-control": 1,
+    "https://kavachpest.com/cockroach-control": 1,
+    "https://kavachpest.com/bed-bug-treatment": 1,
+    "https://kavachpest.com/privacy": 1,
+    "https://kavachpest.com/restaurant-pest-control-records": 2,
+    "https://kavachpest.com/hotel-bed-bug-preparation": 2,
+    "https://kavachpest.com/warehouse-pest-monitoring": 2,
+    "https://kavachpest.com/contact-nepali": 2
+  },
+  "orphan_pages_within_observed_inventory": [],
+  "noninventory_internal_anchor_targets": [
+    "https://kavachpest.com/assets/docs/kavach-sample-service-record.pdf"
+  ],
+  "canonical_errors": [],
+  "unexpected_noindex": [],
+  "mixed_resource_tag_urls": [],
+  "hreflang_reciprocity_errors": [],
+  "missing_security_headers": {
+    "https://kavachpest.com/": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/about": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/bed-bug-treatment": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/cockroach-control": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/contact": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/contact-nepali": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/hotel-bed-bug-preparation": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/hotel-pest-control": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/nepali": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/pricing": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/privacy": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/resources": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/restaurant-pest-control": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/restaurant-pest-control-records": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/services": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/warehouse-pest-control": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ],
+    "https://kavachpest.com/warehouse-pest-monitoring": [
+      "strict-transport-security",
+      "content-security-policy",
+      "x-frame-options",
+      "x-content-type-options",
+      "referrer-policy"
+    ]
+  },
+  "viewport_count": 17,
+  "min_raw_word_count_including_navigation_footer": 292,
+  "max_raw_word_count_including_navigation_footer": 1141,
+  "max_http_html_bytes": 36208,
+  "sitemap": {
+    "http_status": 200,
+    "http_bytes": 1660,
+    "xml_root": "{http://www.sitemaps.org/schemas/sitemap/0.9}urlset",
+    "url_count": 17,
+    "unique_url_count": 17,
+    "missing_html_urls": [],
+    "extra_html_urls": [],
+    "all_https": true,
+    "lastmod_values": [
+      "2026-10-12"
+    ],
+    "invalid_lastmod": [],
+    "priority_count": 0,
+    "changefreq_count": 0
+  }
+}

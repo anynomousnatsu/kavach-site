@@ -1,0 +1,457 @@
+{
+  "measured_at_utc": "2026-10-21T14:45:18.763576+00:00",
+  "method": "SSRF-safe pinned sessions; system trust; TLS verification enabled; fixed main/www/mail hosts; robots checked; no forms",
+  "additional_robots_responses": [
+    {
+      "url": "https://www.sayonarapestmanagement.com.np/robots.txt",
+      "status": 301,
+      "location": "https://sayonarapestmanagement.com.np/robots.txt",
+      "headers": {
+        "Date": "Wed, 21 Oct 2026 14:45:03 GMT",
+        "Content-Type": "text/html; charset=UTF-8",
+        "Transfer-Encoding": "chunked",
+        "Connection": "keep-alive",
+        "location": "https://sayonarapestmanagement.com.np/robots.txt",
+        "x-dns-prefetch-control": "on",
+        "x-redirect-by": "WordPress",
+        "x-litespeed-cache": "hit",
+        "vary": "User-Agent",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "cf-cache-status": "MISS",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kpCIiUupL5Kux%2F4lRLrTNB089c70HdGrabAgDZ%2FEJVLYmIlq7Srn8m2%2FLK5aOaRRATsTdLVhhyKMsRvZ%2FBZbIDYcZbrIGcOPvucEb5u5kuakcZv2uSPFopfmO5ig3Oy4srkbTTu50y%2FFmR9MkppPI8MPwEM%3D\"}]}",
+        "Server": "cloudflare",
+        "CF-RAY": "a4e10b31e981988a-KTM"
+      },
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "url": "https://mail.sayonarapestmanagement.com.np/robots.txt",
+      "status": 200,
+      "location": null,
+      "headers": {
+        "Date": "Wed, 21 Oct 2026 14:45:16 GMT",
+        "Content-Type": "text/plain; charset=utf-8",
+        "Content-Length": "135",
+        "Connection": "keep-alive",
+        "x-dns-prefetch-control": "on",
+        "x-robots-tag": "noindex, follow",
+        "etag": "\"572-1792108996;br\"",
+        "x-litespeed-cache": "hit",
+        "Content-Encoding": "br",
+        "vary": "Accept-Encoding,User-Agent",
+        "alt-svc": "h3=\":443\"; ma=86400",
+        "Accept-Ranges": "bytes",
+        "cf-cache-status": "MISS",
+        "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HEXWURTTVlZpyw6YX4LG2l2wO1hLxD7kJ7Kxmca%2FJn0YoxJv%2BBH54KoEgw8eF9YuY%2BaJX2RDTqDqNyLdPw98kezRBCcMcafnYo%2BKVkhKwi2LwAjgBzaEe2aJpEHlBSw5o4vB2mj647blRq7OgUH7rpU7Lt1%2F\"}]}",
+        "Server": "cloudflare",
+        "CF-RAY": "a4e10b85fc149d7c-KTM"
+      },
+      "bytes": 221,
+      "sha256": "cf4f5dd3a9c6fc116c06a19bb2b6395baf09f665749cc1a06b14503cf2c68254"
+    }
+  ],
+  "probes": [
+    {
+      "requested_url": "http://sayonarapestmanagement.com.np/",
+      "chain": [
+        {
+          "url": "http://sayonarapestmanagement.com.np/",
+          "status": 301,
+          "location": "https://sayonarapestmanagement.com.np/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:00 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "Location": "https://sayonarapestmanagement.com.np/",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Z4OozsGJUFAiewWA%2Fwvl593JU7OLfSH0UbmsaYh%2FePztts%2F3AOyq%2B%2FW9%2BF9B77CPGiSjbRAwEMkx1LZoqJrHic01NzStn2nCWC3IkQSi7vWI7JEgMJtrYtJ6tPyu%2F%2Fijm4bro0dOiFROT4MeYe8VCw%3D%3D\"}]}",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b26fd069888-KTM",
+            "alt-svc": "h3=\":443\"; ma=86400"
+          },
+          "bytes": 167,
+          "sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f"
+        },
+        {
+          "url": "https://sayonarapestmanagement.com.np/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:01 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SAeoISC281JS1HT9Kop0jmueUTEmUuvldaTdxx0u85yZBEE%2BWFcT0eO3%2FrigJulhtVTGRytpc3ftGy7el25JsVanGcSXds38IvSsEX3bUGV7Vhzj%2FSKiAwcNXfOjNSBQoyvP8aEbiB5ilh7Irif4GA%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b27ba0c4365-KTM"
+          },
+          "bytes": 173772,
+          "sha256": "c4c7dc3b1a8fb4d305b5cf5a28df298c66d1e346c14b5fd8ce621af55b68afa9",
+          "body_file": "variant-0.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://www.sayonarapestmanagement.com.np/",
+      "chain": [
+        {
+          "url": "https://www.sayonarapestmanagement.com.np/",
+          "status": 301,
+          "location": "https://sayonarapestmanagement.com.np/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:05 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "location": "https://sayonarapestmanagement.com.np/",
+            "x-dns-prefetch-control": "on",
+            "x-redirect-by": "WordPress",
+            "x-litespeed-cache": "miss",
+            "vary": "User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "MISS",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=HSxGJd05CJVyqOaMSZiWP0n%2FBehGKd4vj4JhnijAoX2w317u8Tvd2eymPJbuJauvWtVhe2aPMYBy7%2Fdx48HrJRav%2BLFJ1HbkJEygfmddVo2bVHXC9zRye4TpM4ELxQn97pEx83sRG67OwhTNFt8Jaboen9w%3D\"}]}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b36a9234f3c-KTM"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://sayonarapestmanagement.com.np/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:05 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=i0REf8leJrpT2JwxwNObN%2BMLsZIeIAJkPwJprN%2BhiKDPpEAZUZJDdPpFNbdBGGlVO8RNLcHXVYLwcXyDOng6DpS7bOmP2EN75viiDOnTaj5ARNSsuYeSDGVKWjucyVZj%2FDPx1WwbwFrbVp8hjZVwMA%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b44ffc658b9-KTM"
+          },
+          "bytes": 173772,
+          "sha256": "c4c7dc3b1a8fb4d305b5cf5a28df298c66d1e346c14b5fd8ce621af55b68afa9",
+          "body_file": "variant-1.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://sayonarapestmanagement.com.np/index.php",
+      "chain": [
+        {
+          "url": "https://sayonarapestmanagement.com.np/index.php",
+          "status": 301,
+          "location": "https://sayonarapestmanagement.com.np/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:08 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "location": "https://sayonarapestmanagement.com.np/",
+            "x-dns-prefetch-control": "on",
+            "x-redirect-by": "WordPress",
+            "x-litespeed-cache": "miss",
+            "vary": "User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=VhYtllutbQNHn4sFckOFYR4qSaNGH3dl9b7NZXtgXwaE18LnCgoEZbEhlFayfe27RnF2a5xALMNPYtrCTuwBAufa0NRIy132ZgIn15Uzx%2FJ7zOAB8x%2F%2BLzUOzfyJglTdrNRi5axM3p6nVH%2BiwmAzdw%3D%3D\"}]}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b4c9b8d9e82-KTM"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://sayonarapestmanagement.com.np/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:08 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LV0MrYXWYEWy6ELm65zL%2FtJtljG2M6daCE3EVUdsLGEHazYuMqOR98nCftthgXGVzPWB6dbuG8GFj9lIt7j%2BkYwZwYBeUG%2Fk0IgF6eOilfFOTBn3v1dCzW23qg6%2FmzUrDHAWHBwyNOtQaU0PAqimJw%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b563e949d7c-KTM"
+          },
+          "bytes": 173772,
+          "sha256": "c4c7dc3b1a8fb4d305b5cf5a28df298c66d1e346c14b5fd8ce621af55b68afa9",
+          "body_file": "variant-2.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://sayonarapestmanagement.com.np/services",
+      "chain": [
+        {
+          "url": "https://sayonarapestmanagement.com.np/services",
+          "status": 301,
+          "location": "https://sayonarapestmanagement.com.np/services/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:09 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "location": "https://sayonarapestmanagement.com.np/services/",
+            "x-dns-prefetch-control": "on",
+            "x-redirect-by": "WordPress",
+            "x-litespeed-cache": "hit",
+            "vary": "User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=kWNq3euNZxP7e2ohPyXG8uYATS5Wfv%2FAdmuGwRIyk4prpfuCAzkUPkTmNBT0AFw2vaW%2FugttY9%2B5yQ4xmuJWc4%2FlEthzQxAz1RETPBTP%2FWUPPSizDELj%2BTd%2F9K4mPQfqLBqp9JTZalA9KMjtHTkKEw%3D%3D\"}]}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b5deea24f3c-KTM"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://sayonarapestmanagement.com.np/services/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:10 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=rUFv8XKfOLEolGnEIJG9cgsyPICGsj12eWXbp%2BAvz8a8Iy0rQu9Z9zdiaJ0cC9Zt0RIPlS8ibfLm8Wuj%2B85c40zmDP%2ByKo%2F%2B%2F%2BrCMSGPHovsvPGrnkRIy9VqOy08RfZ%2BbwrrO3cKQUX3m0%2BStFLO7Q%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b5fe9787b80-KTM"
+          },
+          "bytes": 149245,
+          "sha256": "167234eff36d89cc74cdafac93a10e62ac14921e002542ce97865673a8236ded",
+          "body_file": "variant-3.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/services/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://sayonarapestmanagement.com.np/services/",
+      "chain": [
+        {
+          "url": "https://sayonarapestmanagement.com.np/services/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:11 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Q%2BD9HRTSrwIkZEvkTZPOD42qDCJvDFglPeJ8uvnTNeHLk8cmPYwzFYIJohczr4rb2gu2LtONt%2Fqv%2Fcc5DH89PDrkutBMBHxA0Jto99i%2F5IxznPqb%2F5lg36IQaRFJeHPVyr44sSDWoPRBeB8tumchCg%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b676f2398d6-KTM"
+          },
+          "bytes": 149245,
+          "sha256": "167234eff36d89cc74cdafac93a10e62ac14921e002542ce97865673a8236ded",
+          "body_file": "variant-4.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/services/",
+      "final_status": 200,
+      "redirects": 0
+    },
+    {
+      "requested_url": "https://sayonarapestmanagement.com.np/about-us",
+      "chain": [
+        {
+          "url": "https://sayonarapestmanagement.com.np/about-us",
+          "status": 301,
+          "location": "https://sayonarapestmanagement.com.np/about-us/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:12 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "location": "https://sayonarapestmanagement.com.np/about-us/",
+            "x-dns-prefetch-control": "on",
+            "x-redirect-by": "WordPress",
+            "x-litespeed-cache": "hit",
+            "vary": "User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=SlgTAUET07RdhaW9zSy63Ndx8LXjqrPVg3s3UyHlv8M5kH1SDCRcsTuwewc7Yux4a%2F0DMhtcXQ6M48HxZCz8S22YlTMh7aW0jlr1fFTSSPnM5kVEtJwMlc1wAZF0Trzp0965Y4k9JNthcy%2FqVauDkQ%3D%3D\"}]}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b6f1e63cc10-KTM"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://sayonarapestmanagement.com.np/about-us/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:12 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=Iu%2FcOFchxN88T%2BTe5CKqV20LSBunpbAXodwj7pMb2kfHucxmAOy%2Btxt%2FzJIMCWpxJIbjiGfceGYYgJQHFntEuw07FXbajQISjBryHb1HTdU9T2KN1bYB4KB1CMCXQFmwMty8hEn0IlpqMK1ELqw1fg%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b70ec6b9e7a-KTM"
+          },
+          "bytes": 121383,
+          "sha256": "db096d651d287f059807067bee96fe3657bf70508ca9d1c8766d670bb5214d1a",
+          "body_file": "variant-5.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/about-us/",
+      "final_status": 200,
+      "redirects": 1
+    },
+    {
+      "requested_url": "https://sayonarapestmanagement.com.np/audit-missing-page-20261021",
+      "chain": [
+        {
+          "url": "https://sayonarapestmanagement.com.np/audit-missing-page-20261021",
+          "status": 404,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:14 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "expires": "Wed, 11 Jan 1984 05:00:00 GMT",
+            "Cache-Control": "no-cache, must-revalidate, max-age=0, no-store, private",
+            "x-litespeed-cache-control": "public,max-age=3600",
+            "x-litespeed-tag": "9b7_HTTP.404,9b7_404,9b7_URL.b27459144a60e883d5fa0008ce8c10fa,9b7_guest,9b7_,9b7_MIN.6ee468e7b933d268fe7892c78dab0e3a.css,9b7_MIN.f1b2a4671fa73fdde03223d06a5f247a.js",
+            "x-litespeed-cache": "miss",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=s4QdNpzPHoeP4vYt0AB%2B14y1MShrfwvp0rTLEupU5L46h9FV7iZWRjFTivqoCUg4jeQ6G9NAohStZis8EHyDMYP6kixaeMifz4mvxFvdu3RTeo5aFtMFIaoUt5tTUltodkqHrWd8vbmKAphNN%2FSUMQ%3D%3D\"}]}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b7879c44365-KTM"
+          },
+          "bytes": 116874,
+          "sha256": "5e260282ebd75980344cdf19d7ef52e576de6e14724b8945c162f12be88d0a66",
+          "body_file": "variant-6.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/audit-missing-page-20261021",
+      "final_status": 404,
+      "redirects": 0
+    },
+    {
+      "requested_url": "https://mail.sayonarapestmanagement.com.np/",
+      "chain": [
+        {
+          "url": "https://mail.sayonarapestmanagement.com.np/",
+          "status": 301,
+          "location": "https://sayonarapestmanagement.com.np/",
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:17 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "location": "https://sayonarapestmanagement.com.np/",
+            "x-dns-prefetch-control": "on",
+            "x-redirect-by": "WordPress",
+            "x-litespeed-cache": "miss",
+            "vary": "User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=LcpTyH7%2FT6grh5j6gUlrJabraEyXlRJGIP9uWmuJPOmazr5JwhXe0mKP9jVnSIjGJrZuvbpDmdPm9ODQqpeHsg6NILBRs52Ui%2BHD%2FvIRZMNZkjpYUhm6L2oyX6xqjDLpIRtkekTc%2Bb2Hn0XHOTPTUMAMEq9U\"}]}",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b8a1aedc6af-KTM"
+          },
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "url": "https://sayonarapestmanagement.com.np/",
+          "status": 200,
+          "location": null,
+          "headers": {
+            "Date": "Wed, 21 Oct 2026 14:45:18 GMT",
+            "Content-Type": "text/html; charset=UTF-8",
+            "Transfer-Encoding": "chunked",
+            "Connection": "keep-alive",
+            "x-dns-prefetch-control": "on",
+            "Report-To": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=rretK7bEH7w%2FZ%2Fu2iWRHL%2FIU1jLZIjTcapRyE1SF2W7xP6BCywkpevl8LN1fOO6FPU7ZcYN2TVGykvN%2FsGOD6E5im7VYQMbZnwDpY9FF7QTxg2sdOX4rAIfiwOzzVIax5iP0LNmArdlH85sUWV8OgA%3D%3D\"}]}",
+            "x-litespeed-cache": "hit",
+            "Nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+            "vary": "Accept-Encoding,User-Agent",
+            "alt-svc": "h3=\":443\"; ma=86400",
+            "cf-cache-status": "DYNAMIC",
+            "Content-Encoding": "br",
+            "Server": "cloudflare",
+            "CF-RAY": "a4e10b9238ad4f3c-KTM"
+          },
+          "bytes": 173772,
+          "sha256": "c4c7dc3b1a8fb4d305b5cf5a28df298c66d1e346c14b5fd8ce621af55b68afa9",
+          "body_file": "variant-7.html"
+        }
+      ],
+      "final_url": "https://sayonarapestmanagement.com.np/",
+      "final_status": 200,
+      "redirects": 1
+    }
+  ]
+}

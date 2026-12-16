@@ -1,0 +1,27 @@
+[
+  {
+    "file": "contact-mobile-rendered.html",
+    "json_ld_blocks": 1,
+    "matches_raw": true
+  },
+  {
+    "file": "desktop-rendered.html",
+    "json_ld_blocks": 1,
+    "matches_raw": true
+  },
+  {
+    "file": "laptop-rendered.html",
+    "json_ld_blocks": 1,
+    "matches_raw": true
+  },
+  {
+    "file": "mobile-rendered.html",
+    "json_ld_blocks": 1,
+    "matches_raw": true
+  },
+  {
+    "file": "tablet-rendered.html",
+    "json_ld_blocks": 1,
+    "matches_raw": true
+  }
+]

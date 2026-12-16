@@ -22,7 +22,9 @@ src = (ROOT / "resources.html").read_text(encoding="utf-8")
 head_links = re.search(r'<link rel="preload"[\s\S]*?design\.min\.css">', src).group(0)
 header = re.search(r'<body>[\s\S]*?</header>', src).group(0)
 footer = re.search(r'</main>([\s\S]*)$', src).group(1)
-business = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', src).group(1))["@graph"][0]
+site_graph = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', src).group(1))["@graph"]
+business = site_graph[0]
+website = next(n for n in site_graph if n.get("@type") == "WebSite")
 # The blog is the current section on every blog page, not Guides.
 header = header.replace(' aria-current="page"', "")
 header = header.replace('<a href="/blog">Blog</a>', '<a href="/blog" aria-current="page">Blog</a>')
@@ -57,6 +59,7 @@ def head(title, description, url, graph):
 <meta property="og:site_name" content="Kavach Pest Management">
 <meta property="og:locale" content="en_NP">
 <meta property="og:image" content="{OG_IMAGE}">
+<meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Kavach: pest control in Kathmandu, beside a blank service record">
@@ -64,6 +67,7 @@ def head(title, description, url, graph):
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{OG_IMAGE}">
+<meta name="twitter:image:alt" content="Kavach: pest control in Kathmandu, beside a blank service record">
 <script type="application/ld+json">
 {ld}
 </script>
@@ -73,7 +77,7 @@ def head(title, description, url, graph):
 
 
 def crumbs_ld(items):
-    return {"@type": "BreadcrumbList", "itemListElement": [
+    return {"@type": "BreadcrumbList", "@id": items[-1][1] + "#breadcrumb", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
 
 
@@ -89,7 +93,7 @@ def block_html(block):
 
 def post_page(post, others):
     url = f"{DOMAIN}/{post['slug']}"
-    graph = [business, {
+    graph = [business, website, {
         "@type": "BlogPosting",
         "@id": url + "#page",
         "url": url,
@@ -104,6 +108,7 @@ def post_page(post, others):
         "about": {"@id": DOMAIN + "/#business"},
         "image": OG_IMAGE,
         "isPartOf": {"@id": DOMAIN + "/blog#page"},
+        "breadcrumb": {"@id": url + "#breadcrumb"},
         "mainEntityOfPage": {"@id": url},
     }, crumbs_ld([("Home", DOMAIN + "/"), ("Blog", DOMAIN + "/blog"), (post["short"], url)])]
 
@@ -177,13 +182,15 @@ def hub_page():
     url = DOMAIN + "/blog"
     title = "Pest Control Blog: Simple Tips for Homes in Kathmandu | Kavach"
     description = "Easy guides on cockroaches, bed bugs, termites, rats, mosquitoes and dengue, pest control cost and safety, for homes and businesses in Kathmandu."
-    graph = [business, {
+    graph = [business, website, {
         "@type": "Blog",
         "@id": url + "#page",
         "url": url,
         "name": title,
         "description": description,
         "inLanguage": "en-NP",
+        "isPartOf": {"@id": DOMAIN + "/#website"},
+        "breadcrumb": {"@id": url + "#breadcrumb"},
         "publisher": {"@id": DOMAIN + "/#business"},
         "about": {"@id": DOMAIN + "/#business"},
         "dateModified": PUBLISHED,

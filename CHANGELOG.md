@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.1.5.0] - 2026-12-16
+
+### Added
+
+- A full page for each pest people in Nepal search for: rats and mice, termites, mosquitoes, ants, flies, house lizards, pigeons, snakes, spiders, centipedes and scorpions, wasps and hornets, ticks and fleas, silverfish, and grain insects.
+- Find your pest from a list on the services page, with the Nepali names. Every English page links to it.
+- Choose any of these pests on the English and Nepali quote forms.
+
+### Changed
+
+- The cockroach and bed-bug pages are rewritten in full, with signs, what to do first and common mistakes.
+
 ## [0.1.4.0] - 2026-12-16
 
 ### Added

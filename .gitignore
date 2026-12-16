@@ -10,3 +10,4 @@ desktop.ini
 
 # Local scratch
 *.log
+__pycache__/

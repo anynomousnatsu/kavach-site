@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.6.0] - 2026-12-16
+
+### Added
+
+- A pest control blog at /blog, with ten simple guides: cockroaches in the kitchen, signs of bed bugs, termite treatment before building, pest control cost, safety with kids and pets, how often to do pest control, mosquitoes and dengue, rats and mice, what to do before and after a visit, and how to choose a company.
+- Blog in the main menu and the footer of every page, and links to the matching post from the cockroach, bed-bug, termite, rat, mosquito and pricing pages.
+- `tools/build_blog.py` builds the blog pages, and `tools/check_blog_text.py` checks the writing rules: no dashes or semicolons, no stock AI phrases, about half points and half paragraphs, and an easy reading level.
+
 ## [0.1.5.0] - 2026-12-16
 
 ### Added

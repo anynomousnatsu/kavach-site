@@ -342,6 +342,8 @@ a:hover { text-decoration-thickness: .16em; }
 .points { margin-top: 1rem; padding-left: 1.25rem; max-width: 65ch; list-style: disc; }
 .points li + li { margin-top: .5rem; }
 .points li::marker { color: var(--ink-soft); }
+ol.points { list-style: decimal; }
+ol.points li::marker { font-weight: 600; color: var(--ink); }
 
 /* Pest list on the services page */
 .pests { display: grid; gap: 0 3rem; margin-top: 1.5rem; padding: 0; list-style: none; }

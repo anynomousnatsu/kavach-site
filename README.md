@@ -1,6 +1,6 @@
 # Kavach Pest Management — Website
 
-Static site with 17 intended indexable pages, plus two noindex legacy/error
+Static site with 31 intended indexable pages, plus two noindex legacy/error
 templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 
 **Phone:** 981-8499308 (`+977 9818499308`) — WhatsApp and tap-to-call on every page. No Viber.
@@ -10,15 +10,18 @@ templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 | File | URL | Content |
 |---|---|---|
 | `index.html` | `/` | Hero, quote bar, work grid, how a visit works, programmes, visible FAQ, CTA |
-| `services.html` | `/services` | Four Shield programmes · ten one-off treatments (all quoted) |
+| `services.html` | `/services` | Four Shield programmes · ten one-off treatments (all quoted) · `#pests` list of all pest pages |
 | `restaurant-pest-control.html` | `/restaurant-pest-control` | Kitchen Shield sector page |
 | `hotel-pest-control.html` | `/hotel-pest-control` | Room Shield sector page — quarterly room inspections, bed-bug treatment |
 | `warehouse-pest-control.html` | `/warehouse-pest-control` | Store Shield sector page — dry warehouses and godowns only |
 | `pricing.html` | `/pricing` | How quoting works: `#inspection` routes, programme terms, `#guarantee` callback clause |
 | `about.html` | `/about` | Why records, four operating rules, what we don't do |
 | `contact.html` | `/contact` | Quote form that opens WhatsApp + direct contact |
-| `cockroach-control.html` | `/cockroach-control` | Quoted cockroach treatment, distinct from the recurring kitchen programme |
-| `bed-bug-treatment.html` | `/bed-bug-treatment` | Hotel/home treatment, separate from quarterly hotel inspections |
+| `cockroach-control.html` | `/cockroach-control` | Full cockroach page; one-off treatment, distinct from the recurring kitchen programme |
+| `bed-bug-treatment.html` | `/bed-bug-treatment` | Full bed-bug page; hotel/home treatment, separate from quarterly hotel inspections |
+| `rodent-control.html`, `termite-control.html`, `mosquito-control.html`, `ant-control.html`, `fly-control.html`, `lizard-control.html`, `pigeon-control.html`, `spider-control.html`, `silverfish-control.html` | same names | One page per pest: signs, what to do first, what Kavach does, questions |
+| `tick-and-flea-control.html`, `wasp-and-hornet-control.html`, `centipede-and-scorpion-control.html`, `grain-insect-control.html` | same names | As above, for paired pests |
+| `snake-removal.html` | `/snake-removal` | What to do now, bite first aid from the national guidelines. Call is the main button here and on the wasp page |
 | `resources.html` | `/resources` | Commercial buyer guide hub |
 | `restaurant-pest-control-records.html` | `/restaurant-pest-control-records` | Record checklist; blank specimen distinguished from completed-client proof |
 | `hotel-bed-bug-preparation.html` | `/hotel-bed-bug-preparation` | Hotel assessment information and access checklist |
@@ -41,7 +44,7 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 
 ## Design system
 
-Plain and readable, built around the service record. One stylesheet for all 19 pages:
+Plain and readable, built around the service record. One stylesheet for all 33 pages:
 edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
 `design.min.css`. Commit both; there is no build step on the hosting platform.
 
@@ -67,7 +70,7 @@ and Request a quote appears once the buttons at the top have scrolled away. No s
 generated photos.
 
 **Parts:** `.first` (opening section) · `.facts` (label beside answer) · `.sites` (linked
-list of services) · `.steps` (real sequences only) · `.checks` (plain checklist) · `.keeps`
+list of services) · `.steps` (real sequences only) · `.checks` (plain checklist) · `.points` (bullet points) · `.pests` (pest list on services) · `.keeps`
 (records the customer keeps) · `.plan` (SVG floor plan) · `.record` (blank service record) ·
 `.promise` (return-visit clause) · `.faq` · `.table--stack` (rows become blocks on phones;
 needs `data-label`) · `.form` · `.call-bar`.
@@ -104,7 +107,7 @@ or `lang="ne-NP"` for the two Nepali pages. No
 | Type | Where | Notes |
 |---|---|---|
 | `LocalBusiness` (`/#business`) | every page | Service-area business: no address, no opening hours until days are confirmed |
-| `Service` | services, each sector page and the two one-off treatment pages | `@id` = page URL + `#service`; no `Offer` or price markup |
+| `Service` | services, each sector page and the 16 pest pages | `@id` = page URL + `#service`; no `Offer` or price markup |
 | `WebPage` / `ContactPage` | existing public pages | Page entity separate from the business ID |
 | `Article` | three buyer guides | Organization author, actual content date and relevant programme links |
 | `CollectionPage` | resources | Guide hub |
@@ -225,7 +228,7 @@ Visits 5 AM – 9 PM by appointment · WhatsApp replies (quotes and complaints) 
 inspection, which is a free visit in person or photos, videos or a guided video call,
 depending on the site · restaurants: 12-month contract, 1–2 visits a month · records: logbook, WhatsApp photo report, certificate, per-room
 card (no monthly trend report) · steam for bed bugs · dry warehouses only · no
-fumigation · no office · no Viber · not yet a registered company (never write "Pvt.
+fumigation · every pest with its own page is a job Kavach takes (confirmed 2026-12-16) · no office · no Viber · not yet a registered company (never write "Pvt.
 Ltd.") · pages use labelled drawings, not photos.
 
 Change any of these and grep the whole site — they repeat across pages, and the

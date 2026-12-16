@@ -51,8 +51,8 @@
   font-weight: 400 800;
   font-stretch: 100%;
   font-display: swap;
-  src: url(/assets/fonts/noto-sans-devanagari-labels-cf7f97dc.woff2) format('woff2');
-  unicode-range: U+20, U+905, U+915-917, U+91a, U+91c, U+91f, U+921-924, U+928, U+92a, U+92c-930, U+932, U+935-936, U+938-939, U+93e-941, U+947, U+94b, U+94d, U+964;
+  src: url(/assets/fonts/noto-sans-devanagari-labels-433f9dde.woff2) format('woff2');
+  unicode-range: U+20, U+901, U+905, U+909, U+915-91d, U+91f, U+921, U+927-928, U+92a, U+92c-930, U+932, U+935, U+938, U+93e-941, U+947, U+94b, U+94d;
 }
 
 /* ---- Tokens ---- */
@@ -337,3 +337,15 @@ a:hover { text-decoration-thickness: .16em; }
 }
 .call-bar .btn--quiet { flex: .6; }
 .first .lead + .small { margin-top: 1rem; }
+
+/* Plain bullet points, for pages people scan */
+.points { margin-top: 1rem; padding-left: 1.25rem; max-width: 65ch; list-style: disc; }
+.points li + li { margin-top: .5rem; }
+.points li::marker { color: var(--ink-soft); }
+
+/* Pest list on the services page */
+.pests { display: grid; gap: 0 3rem; margin-top: 1.5rem; padding: 0; list-style: none; }
+.pests li { padding-block: .875rem; border-bottom: 1px solid var(--field); }
+.pests a { font-weight: var(--weight-head); }
+.pests p { margin-top: .125rem; color: var(--ink-soft); }
+@media (min-width: 48em) { .pests { grid-template-columns: 1fr 1fr; } }

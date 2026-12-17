@@ -23,8 +23,8 @@ templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 | `tick-and-flea-control.html`, `wasp-and-hornet-control.html`, `centipede-and-scorpion-control.html`, `grain-insect-control.html` | same names | As above, for paired pests |
 | `snake-removal.html` | `/snake-removal` | What to do now, bite first aid from the national guidelines. Call is the main button here and on the wasp page |
 | `resources.html` | `/resources` | Commercial buyer guide hub |
-| `blog.html` | `/blog` | Blog hub listing the ten posts |
-| ten post pages, e.g. `signs-of-bed-bugs.html` | `/signs-of-bed-bugs` etc. | Simple guides for home owners. Edit the text in `tools/blog_posts.py`, run `python tools/check_blog_text.py`, then `python tools/build_blog.py`. Never edit the generated HTML by hand |
+| `blog.html` | `/blog` | Blog hub listing the twenty posts |
+| twenty post pages, e.g. `signs-of-bed-bugs.html` | `/signs-of-bed-bugs` etc. | Simple guides for home owners. Edit the text in `tools/blog_posts.py`, run `python tools/check_blog_text.py`, then `python tools/build_blog.py`. Never edit the generated HTML by hand |
 | `restaurant-pest-control-records.html` | `/restaurant-pest-control-records` | Record checklist; blank specimen distinguished from completed-client proof |
 | `hotel-bed-bug-preparation.html` | `/hotel-bed-bug-preparation` | Hotel assessment information and access checklist |
 | `warehouse-pest-monitoring.html` | `/warehouse-pest-monitoring` | Dry-storage station/visit-record guide |
@@ -111,7 +111,7 @@ or `lang="ne-NP"` for the two Nepali pages. No
 | `LocalBusiness` (`/#business`) | every page | Service-area business: no address, no opening hours until days are confirmed |
 | `Service` | services, each sector page and the 16 pest pages | `@id` = page URL + `#service`; no `Offer` or price markup |
 | `WebPage` / `ContactPage` | existing public pages | Page entity separate from the business ID |
-| `Blog` / `BlogPosting` | blog hub and ten posts | Organization author, published date |
+| `Blog` / `BlogPosting` | blog hub and twenty posts | Organization author, published date |
 | `Article` | three buyer guides | Organization author, actual content date and relevant programme links |
 | `CollectionPage` | resources | Guide hub |
 | `BreadcrumbList` | inner pages | Sector pages: Home → Services → sector, matching the visible breadcrumb |

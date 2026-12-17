@@ -14,8 +14,17 @@ sys.path.insert(0, str(ROOT / "tools"))
 from blog_posts import POSTS  # noqa: E402
 
 DOMAIN = "https://kavachpest.com"
-PUBLISHED = "2026-12-16"
-PUBLISHED_TEXT = "16 December 2026"
+PUBLISHED = "2026-12-16"  # posts without their own "date"
+MONTHS = "January February March April May June July August September October November December".split()
+
+
+def nice_date(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} {MONTHS[int(m) - 1]} {y}"
+
+
+def post_date(post):
+    return post.get("date", PUBLISHED)
 OG_IMAGE = DOMAIN + "/assets/img/og-kavach-record.jpg"
 
 src = (ROOT / "resources.html").read_text(encoding="utf-8")
@@ -101,8 +110,8 @@ def post_page(post, others):
         "headline": post["h1"],
         "description": post["description"],
         "inLanguage": "en-NP",
-        "datePublished": PUBLISHED,
-        "dateModified": PUBLISHED,
+        "datePublished": post_date(post),
+        "dateModified": post_date(post),
         "author": {"@id": DOMAIN + "/#business"},
         "publisher": {"@id": DOMAIN + "/#business"},
         "about": {"@id": DOMAIN + "/#business"},
@@ -120,7 +129,7 @@ def post_page(post, others):
       <div class="prose">
         <h1>{post['h1']}</h1>
         <p class="lead">{post['lead']}</p>
-        <p class="small byline">By Kavach Pest Management. Published <time datetime="{PUBLISHED}">{PUBLISHED_TEXT}</time>.</p>
+        <p class="small byline">By Kavach Pest Management. Published <time datetime="{post_date(post)}">{nice_date(post_date(post))}</time>.</p>
       </div>
     </div>
   </section>
@@ -193,7 +202,7 @@ def hub_page():
         "breadcrumb": {"@id": url + "#breadcrumb"},
         "publisher": {"@id": DOMAIN + "/#business"},
         "about": {"@id": DOMAIN + "/#business"},
-        "dateModified": PUBLISHED,
+        "dateModified": max(post_date(p) for p in POSTS),
         "blogPost": [{"@id": f"{DOMAIN}/{p['slug']}#page"} for p in POSTS],
     }, crumbs_ld([("Home", DOMAIN + "/"), ("Blog", url)])]
     items = "\n".join(

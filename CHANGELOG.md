@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.1.8.0] - 2026-12-17
+
+### Added
+
+- Ten more blog posts: ants in the kitchen, house lizards, flies at home, insects in rice and flour, home remedies for pests, pest control before moving in, a restaurant kitchen pest checklist, what a hotel should do when a guest finds bed bugs, keeping snakes away and stopping pigeons on a balcony.
+- Links to the matching post from the ant, lizard, fly, grain insect, snake, pigeon, restaurant, hotel and home pages.
+
+### Changed
+
+- Each blog post can carry its own publish date.
+
 ## [0.1.6.0] - 2026-12-16
 
 ### Added

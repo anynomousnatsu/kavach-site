@@ -157,25 +157,44 @@
   ]
 }
 </script>
-<link rel="preload" href="/assets/fonts/mukta-400-510168c7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/mukta-700-1907b5bc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-normal-8f704806.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/design.min.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM <svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#arrow"/></svg></a>
+
 <header class="site-head">
+  <div class="wrap head-bar">
+    <a class="head-tel num" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>981-8499308</a>
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Menu">
+        <ul>
+          <li><a href="/services" aria-current="page">Services</a></li>
+          <li><a href="/services#pests">Find your pest</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/resources">Guides</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
+        </ul>
+        <a class="btn btn--green" href="/contact">Request a quote</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<div class="nav-bar">
   <div class="wrap">
-    <a class="logo" href="/">
-      <svg viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C" stroke="#173D2D" stroke-width="1.8" stroke-linejoin="round"/>
-        <path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      Kavach
-    </a>
-    <nav class="site-nav push wide" aria-label="Main">
+    <nav class="site-nav" aria-label="Main">
       <ul>
         <li><a href="/services" aria-current="page">Services</a></li>
+        <li><a href="/services#pests">Find your pest</a></li>
         <li><a href="/pricing">Pricing</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/resources">Guides</a></li>
@@ -184,31 +203,18 @@
         <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
       </ul>
     </nav>
-    <a class="head-tel num" href="tel:+9779818499308">981-8499308</a>
-    <details class="menu">
-      <summary>Menu</summary>
-      <nav aria-label="Menu">
-        <ul>
-          <li><a href="/services" aria-current="page">Services</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/resources">Guides</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
-        </ul>
-      </nav>
-    </details>
+    <a class="btn btn--green" href="/contact">Request a quote</a>
   </div>
-</header>
+</div>
 
 <main id="main">
 
-  <section class="first">
-    <div class="wrap">
-      <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Homes</span></nav>
-      <div class="split">
-        <div>
+  <section class="first bleed">
+    <div class="bleed-media">
+      <img src="/assets/img/photo-home-960.webp" srcset="/assets/img/photo-home-480.webp 480w, /assets/img/photo-home-960.webp 960w, /assets/img/photo-home-1440.webp 1440w" sizes="100vw" width="1440" height="1080" alt="Technician treating the gap under kitchen cabinets in a home" fetchpriority="high">
+      <div class="wrap">
+        <div class="copy">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Homes</span></nav>
           <h1>Home pest control in Kathmandu</h1>
           <p class="lead">Regular visits or a single treatment for flats, houses and duplexes in Kathmandu, Lalitpur and Bhaktapur. Every visit is written down, so you know what was used in your home and when you can use the rooms again.</p>
           <div class="actions">
@@ -217,21 +223,22 @@
           </div>
           <p class="small">We reply on WhatsApp within <span class="num">2&ndash;3 hours</span>, between 5&nbsp;AM and 9&nbsp;PM.</p>
         </div>
-        <div>
-          <h2 class="h3">The Home Shield programme</h2>
-          <dl class="facts">
+      </div>
+      <span class="note">Illustrative image</span>
+    </div>
+    <div class="wrap">
+        <h2 class="h3">The Home Shield programme</h2>
+          <dl class="facts strip">
             <div><dt>For</dt><dd>Apartments, houses and duplexes</dd></div>
             <div><dt>Visits</dt><dd>Four scheduled visits a year, for crawling and flying pests</dd></div>
             <div><dt>Price</dt><dd>Quoted after a site inspection</dd></div>
             <div><dt>Inspection</dt><dd>A free visit, or photos, videos or a guided video call, depending on the home</dd></div>
             <div><dt>Record</dt><dd>Products used and re-entry times, written down after each visit</dd></div>
           </dl>
-        </div>
-      </div>
     </div>
   </section>
 
-  <section class="section surface">
+  <section class="section">
     <div class="wrap split">
       <div class="prose">
         <h2>Regular visits or a one-off treatment?</h2>
@@ -251,35 +258,35 @@
     </div>
   </section>
 
-  <section class="section" id="pests">
+  <section class="section surface" id="pests">
     <div class="wrap">
       <div class="prose">
         <h2>Pests we treat in homes</h2>
         <p>Each page covers the signs, what you can do yourself first, what we do and how we quote.</p>
       </div>
       <ul class="pests">
-        <li><a href="/cockroach-control">Cockroaches</a> <span lang="ne">साङ्लो</span><p>Kitchen cupboards, the fridge motor and drains</p></li>
-        <li><a href="/bed-bug-treatment">Bed bugs</a> <span lang="ne">उडुस</span><p>Itchy bites in the morning, black dots on the mattress</p></li>
-        <li><a href="/rodent-control">Rats and mice</a> <span lang="ne">मुसा</span><p>Droppings, chewed wires, noise in the ceiling</p></li>
-        <li><a href="/termite-control">Termites</a> <span lang="ne">धमिरा</span><p>Mud tubes on the wall, hollow door frames</p></li>
-        <li><a href="/mosquito-control">Mosquitoes</a> <span lang="ne">लामखुट्टे</span><p>Dengue, and water standing around the house</p></li>
-        <li><a href="/ant-control">Ants</a> <span lang="ne">कमिला</span><p>Trails in the kitchen that come back after spraying</p></li>
-        <li><a href="/fly-control">Flies</a> <span lang="ne">झिँगा</span><p>House flies, fruit flies and drain flies</p></li>
-        <li><a href="/lizard-control">House lizards</a> <span lang="ne">माउसुली</span><p>Droppings on walls and shelves</p></li>
-        <li><a href="/pigeon-control">Pigeons</a> <span lang="ne">परेवा</span><p>Nets and spikes for balconies, ducts and ledges</p></li>
-        <li><a href="/snake-removal">Snakes</a> <span lang="ne">सर्प</span><p>What to do now, and who to call</p></li>
-        <li><a href="/spider-control">Spiders</a> <span lang="ne">माकुरा</span><p>Webs that come back in corners and stairwells</p></li>
-        <li><a href="/centipede-and-scorpion-control">Centipedes and scorpions</a> <span lang="ne">खजुरो, बिच्छी</span><p>Seen at night near drains and damp walls</p></li>
-        <li><a href="/wasp-and-hornet-control">Wasps and hornets</a> <span lang="ne">अरिङ्गाल, बारुलो</span><p>A nest on the house or in a tree</p></li>
-        <li><a href="/tick-and-flea-control">Ticks and fleas</a> <span lang="ne">किर्ना, उपियाँ</span><p>On the dog, and in the rooms it uses</p></li>
-        <li><a href="/silverfish-control">Silverfish</a><p>Books, papers and damp bathrooms</p></li>
-        <li><a href="/grain-insect-control">Rice weevils</a> <span lang="ne">घुन</span><p>Small beetles in rice, flour or dal</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#cockroach"/></svg><a href="/cockroach-control">Cockroaches</a> <span lang="ne">साङ्लो</span><p>Kitchen cupboards, the fridge motor and drains</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#bed-bug"/></svg><a href="/bed-bug-treatment">Bed bugs</a> <span lang="ne">उडुस</span><p>Itchy bites in the morning, black dots on the mattress</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#rat"/></svg><a href="/rodent-control">Rats and mice</a> <span lang="ne">मुसा</span><p>Droppings, chewed wires, noise in the ceiling</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#termite"/></svg><a href="/termite-control">Termites</a> <span lang="ne">धमिरा</span><p>Mud tubes on the wall, hollow door frames</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#mosquito"/></svg><a href="/mosquito-control">Mosquitoes</a> <span lang="ne">लामखुट्टे</span><p>Dengue, and water standing around the house</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#ant"/></svg><a href="/ant-control">Ants</a> <span lang="ne">कमिला</span><p>Trails in the kitchen that come back after spraying</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#fly"/></svg><a href="/fly-control">Flies</a> <span lang="ne">झिँगा</span><p>House flies, fruit flies and drain flies</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#lizard"/></svg><a href="/lizard-control">House lizards</a> <span lang="ne">माउसुली</span><p>Droppings on walls and shelves</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pigeon"/></svg><a href="/pigeon-control">Pigeons</a> <span lang="ne">परेवा</span><p>Nets and spikes for balconies, ducts and ledges</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#snake"/></svg><a href="/snake-removal">Snakes</a> <span lang="ne">सर्प</span><p>What to do now, and who to call</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#spider"/></svg><a href="/spider-control">Spiders</a> <span lang="ne">माकुरा</span><p>Webs that come back in corners and stairwells</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#centipede"/></svg><a href="/centipede-and-scorpion-control">Centipedes and scorpions</a> <span lang="ne">खजुरो, बिच्छी</span><p>Seen at night near drains and damp walls</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#wasp"/></svg><a href="/wasp-and-hornet-control">Wasps and hornets</a> <span lang="ne">अरिङ्गाल, बारुलो</span><p>A nest on the house or in a tree</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#tick"/></svg><a href="/tick-and-flea-control">Ticks and fleas</a> <span lang="ne">किर्ना, उपियाँ</span><p>On the dog, and in the rooms it uses</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#silverfish"/></svg><a href="/silverfish-control">Silverfish</a><p>Books, papers and damp bathrooms</p></li>
+        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#weevil"/></svg><a href="/grain-insect-control">Rice weevils</a> <span lang="ne">घुन</span><p>Small beetles in rice, flour or dal</p></li>
       </ul>
     </div>
   </section>
 
-  <section class="section surface">
-    <div class="wrap split">
+  <section class="section">
+    <div class="wrap stack">
       <div class="prose">
         <h2>How a home visit works</h2>
         <p>We visit between 5&nbsp;AM and 9&nbsp;PM, at a time agreed with you.</p>
@@ -293,29 +300,33 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap split">
+  <section class="section dark">
+    <div class="wrap stack">
       <div class="prose">
         <h2>Children, pets and safety</h2>
         <p>Tell us before the visit about small children, pregnancy, asthma or pets. We tell you which rooms to keep empty and when you can use them again.</p>
         <p>A method statement is available on request, so you can see what will be used before we start.</p>
       </div>
       <dl class="keeps">
-        <div><dt>Products and re-entry times</dt><dd>Written on your record after every visit.</dd></div>
-        <div><dt>Photo report on WhatsApp</dt><dd>Sent after the visit.</dd></div>
-        <div><dt>Method statement</dt><dd>Available on request.</dd></div>
+        <div><dt><span class="disc"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#clip"/></svg></span><span>Products and re-entry times</span></dt><dd>Written on your record after every visit.</dd></div>
+        <div><dt><span class="disc"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#camera"/></svg></span><span>Photo report on WhatsApp</span></dt><dd>Sent after the visit.</dd></div>
+        <div><dt><span class="disc"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#clip"/></svg></span><span>Method statement</span></dt><dd>Available on request.</dd></div>
       </dl>
     </div>
   </section>
 
-  <section class="promise">
-    <div class="wrap">
-      <h2>Pests back within 48 hours? We return free.</h2>
-      <p>If pests come back within 48 hours of a scheduled Home Shield service, tell us and we return to re-treat at no charge.</p>
+  <section class="promise surface">
+    <div class="wrap tiles">
+      <div class="tile">
+        <span class="disc"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#shield"/></svg></span>
+        <h2>Pests back within 48 hours? We return free.</h2>
+        <p>If pests come back within 48 hours of a scheduled Home Shield service, tell us and we return to re-treat at no charge.</p>
+      </div>
+      <figure class="art" aria-hidden="true"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#shield"/></svg></figure>
     </div>
   </section>
 
-  <section class="section" id="faq">
+  <section class="section faqs" id="faq">
     <div class="wrap split">
       <h2>Questions about home pest control</h2>
       <div class="faq">
@@ -343,7 +354,8 @@
     </div>
   </section>
 
-  <section class="section surface">
+  <section class="section cta">
+    <img src="/assets/img/photo-home-960.webp" srcset="/assets/img/photo-home-480.webp 480w, /assets/img/photo-home-960.webp 960w, /assets/img/photo-home-1440.webp 1440w" sizes="100vw" width="1440" height="1080" alt="" loading="lazy" decoding="async">
     <div class="wrap split">
       <div class="prose">
         <h2>Ask for a quote for your home</h2>
@@ -369,31 +381,30 @@
 </main>
 
 <footer class="site-foot"><h2 class="visually-hidden">Contact and links</h2>
-  <div class="wrap foot-grid">
-    <div>
+  <div class="wrap">
+    <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
       <p><b>Kavach Pest Management</b></p>
       <p lang="ne">कवच पेस्ट म्यानेजमेन्ट</p>
       <p>Kathmandu, Lalitpur and Bhaktapur. We come to you.</p>
-    </div>
-    <div>
       <p>Call <a class="num" href="tel:+9779818499308">981-8499308</a></p>
       <p><a href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">Message us on WhatsApp</a></p>
       <p>Visits 5&nbsp;AM to 9&nbsp;PM, by appointment</p>
     </div>
-    <ul>
-      <li><a href="/restaurant-pest-control">Restaurants</a></li>
-      <li><a href="/hotel-pest-control">Hotels</a></li>
-      <li><a href="/warehouse-pest-control">Warehouses</a></li>
-      <li><a href="/home-pest-control">Homes</a></li>
-      <li><a href="/services">All services</a></li>
-      <li><a href="/pricing">Pricing</a></li>
-      <li><a href="/resources">Guides</a></li>
-      <li><a href="/blog">Pest control blog</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="/privacy">Privacy</a></li>
-    </ul>
+    <div>
+      <p class="foot-h">Services</p>
+      <ul>
+        <li><a href="/restaurant-pest-control">Restaurants</a></li>
+        <li><a href="/hotel-pest-control">Hotels</a></li>
+        <li><a href="/warehouse-pest-control">Warehouses</a></li>
+        <li><a href="/home-pest-control">Homes</a></li>
+        <li><a href="/services#one-off">One-off treatments</a></li>
+        <li><a href="/services">All services</a></li>
+      </ul>
+    </div>
     <nav class="foot-pests" aria-label="Pests we treat">
-      <p><b>Pests we treat</b></p>
+      <p class="foot-h">Pests we treat</p>
       <ul>
         <li><a href="/cockroach-control">Cockroach control</a></li>
         <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
@@ -413,6 +424,19 @@
         <li><a href="/grain-insect-control">Rice weevils</a></li>
       </ul>
     </nav>
+    <div>
+      <p class="foot-h">Company</p>
+      <ul>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/resources">Guides</a></li>
+        <li><a href="/blog">Pest control blog</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul>
+    </div>
+    </div>
+    <p class="foot-end">Photos on this site are illustrative images. They do not show client jobs.</p>
   </div>
 </footer>
 

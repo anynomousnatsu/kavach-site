@@ -168,25 +168,44 @@
   ]
 }
 </script>
-<link rel="preload" href="/assets/fonts/mukta-400-510168c7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/mukta-700-1907b5bc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/archivo-normal-8f704806.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/design.min.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
+<a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM <svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#arrow"/></svg></a>
+
 <header class="site-head">
+  <div class="wrap head-bar">
+    <a class="head-tel num" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>981-8499308</a>
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
+    <details class="menu">
+      <summary>Menu</summary>
+      <nav aria-label="Menu">
+        <ul>
+          <li><a href="/services" aria-current="page">Services</a></li>
+          <li><a href="/services#pests">Find your pest</a></li>
+          <li><a href="/pricing">Pricing</a></li>
+          <li><a href="/about">About</a></li>
+          <li><a href="/resources">Guides</a></li>
+          <li><a href="/blog">Blog</a></li>
+          <li><a href="/contact">Contact</a></li>
+          <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
+        </ul>
+        <a class="btn btn--green" href="/contact">Request a quote</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<div class="nav-bar">
   <div class="wrap">
-    <a class="logo" href="/">
-      <svg viewBox="0 0 32 32" aria-hidden="true">
-        <path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C" stroke="#173D2D" stroke-width="1.8" stroke-linejoin="round"/>
-        <path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      Kavach
-    </a>
-    <nav class="site-nav push wide" aria-label="Main">
+    <nav class="site-nav" aria-label="Main">
       <ul>
         <li><a href="/services" aria-current="page">Services</a></li>
+        <li><a href="/services#pests">Find your pest</a></li>
         <li><a href="/pricing">Pricing</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/resources">Guides</a></li>
@@ -195,30 +214,16 @@
         <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
       </ul>
     </nav>
-    <a class="head-tel num" href="tel:+9779818499308">981-8499308</a>
-    <details class="menu">
-      <summary>Menu</summary>
-      <nav aria-label="Menu">
-        <ul>
-          <li><a href="/services" aria-current="page">Services</a></li>
-          <li><a href="/pricing">Pricing</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/resources">Guides</a></li>
-          <li><a href="/blog">Blog</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
-        </ul>
-      </nav>
-    </details>
+    <a class="btn btn--green" href="/contact">Request a quote</a>
   </div>
-</header>
+</div>
 
 <main id="main">
 
   <section class="first">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/services">Services</a> <span aria-hidden="true">/</span> <span aria-current="page">Bed bugs</span></nav>
-      <div class="split">
+      <div class="hero">
         <div>
           <h1>Bed bug treatment for hotels and homes</h1>
           <p class="lead">Bed bugs (udus, <span lang="ne">उडुस</span>) hide in the bed frame and come out when you sleep. We inspect first, then use steam and a residual treatment. We work in Kathmandu, Lalitpur and Bhaktapur, and agree any room-use precautions before we start.</p>
@@ -228,19 +233,20 @@
           </div>
           <p class="small">We reply on WhatsApp within <span class="num">2&ndash;3 hours</span>, between 5&nbsp;AM and 9&nbsp;PM.</p>
         </div>
-        <dl class="facts">
-          <div><dt>Hotels</dt><dd>Steam plus a residual treatment, over three visits</dd></div>
-          <div><dt>Homes</dt><dd>One-off treatment, agreed for your property</dd></div>
-          <div><dt>Price</dt><dd>Quoted after a site inspection. Hotel treatment is quoted per room.</dd></div>
-          <div><dt>Inspection</dt><dd>A free visit, or photos, videos or a guided video call, depending on the site</dd></div>
-        </dl>
+        <figure class="art" role="img" aria-label="Line drawing of a bed bug"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#bed-bug"/></svg></figure>
       </div>
+      <dl class="facts strip">
+        <div><dt>Hotels</dt><dd>Steam plus a residual treatment, over three visits</dd></div>
+        <div><dt>Homes</dt><dd>One-off treatment, agreed for your property</dd></div>
+        <div><dt>Price</dt><dd>Quoted after a site inspection. Hotel treatment is quoted per room.</dd></div>
+        <div><dt>Inspection</dt><dd>A free visit, or photos, videos or a guided video call, depending on the site</dd></div>
+      </dl>
     </div>
   </section>
 
-  <section class="section surface">
-    <div class="wrap split">
-      <div class="prose">
+  <section class="section">
+    <div class="wrap split panels">
+      <div class="panel">
         <h2>How to check if it&rsquo;s bed bugs</h2>
         <p>Use a torch and an old card to run along the seams. Look for these.</p>
         <ul class="points">
@@ -251,7 +257,7 @@
           <li>Itchy bites on skin that was uncovered. Some people don&rsquo;t react at all, so check the bed too.</li>
         </ul>
       </div>
-      <div class="prose">
+      <div class="panel">
         <h2>Where to look, in this order</h2>
         <ul class="points">
           <li>Mattress seams, corners and the label</li>
@@ -265,9 +271,9 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap split">
-      <div class="prose">
+  <section class="section surface">
+    <div class="wrap split panels">
+      <div class="panel">
         <h2>How they got in</h2>
         <ul class="points">
           <li>In luggage, after a bus trip, a hotel or a stay with relatives</li>
@@ -277,9 +283,9 @@
         </ul>
         <p>It has nothing to do with being dirty. They want a sleeping person, not crumbs.</p>
       </div>
-      <div class="prose">
+      <div class="panel">
         <h2>Mistakes that make it worse</h2>
-        <ul class="points">
+        <ul class="points points--no">
           <li>Moving to another room to sleep. They follow, and then you have two rooms.</li>
           <li>Throwing the mattress out and keeping the frame. Most of them may be in the frame.</li>
           <li>Using a fogger or smoke bomb. <a href="https://ipm.ucanr.edu/home-and-landscape/bed-bugs/">They don&rsquo;t work on bed bugs</a> and can harm you.</li>
@@ -290,7 +296,7 @@
     </div>
   </section>
 
-  <section class="section surface">
+  <section class="section">
     <div class="wrap split">
       <div class="prose">
         <h2>What you can do today</h2>
@@ -307,8 +313,8 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap split">
+  <section class="section surface">
+    <div class="wrap stack">
       <div class="prose">
         <h2>What we do</h2>
         <p>Hotel managers should also read <a href="/hotel-bed-bug-preparation">how to prepare a room for assessment</a>.</p>
@@ -324,10 +330,10 @@
     </div>
   </section>
 
-  <section class="section surface">
+  <section class="section">
     <div class="wrap">
       <h2>For hotels: treatment or regular inspections?</h2>
-      <ul class="sites">
+      <ul class="sites sites--3">
         <li><h3>A room has bed bugs now</h3><p>We inspect the reported room and nearby rooms to assess the extent. The per-room fee is quoted before treatment starts. The room stays out of use until we advise that it can be used again.</p></li>
         <li><h3><a href="/hotel-pest-control">You want every room checked</a></h3><p>Room Shield covers an inspection of each guest room every quarter, with a record card per room. An infestation found during an inspection is a separate treatment job, not an included callback.</p></li>
         <li><h3><a href="/restaurant-pest-control">The hotel kitchen needs cover too</a></h3><p>Kitchens are quoted separately.</p></li>
@@ -335,11 +341,11 @@
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap split">
-      <div class="prose">
+  <section class="section surface">
+    <div class="wrap split panels">
+      <div class="panel">
         <h2>Before we treat your home</h2>
-        <ul class="points">
+        <ul class="points points--do">
           <li>Don&rsquo;t move furniture to other rooms.</li>
           <li>Bag up clothes and bedding from the room. Wash them or dry them hot.</li>
           <li>Empty the bedside table and the bed box.</li>
@@ -347,9 +353,9 @@
           <li>Plan to keep the room empty until the time we give you.</li>
         </ul>
       </div>
-      <div class="prose">
+      <div class="panel">
         <h2>To avoid bringing them home again</h2>
-        <ul class="points">
+        <ul class="points points--do">
           <li>In a hotel, look at the mattress seam before you put your bag down.</li>
           <li>Keep the suitcase on a rack or in the bathroom, not on the bed.</li>
           <li>Wash travel clothes as soon as you are home.</li>
@@ -359,7 +365,7 @@
     </div>
   </section>
 
-  <section class="section surface">
+  <section class="section faqs">
     <div class="wrap split">
       <h2>Questions about bed-bug treatment</h2>
       <div class="faq">
@@ -395,7 +401,8 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section cta">
+    <img src="/assets/img/photo-hotel-960.webp" srcset="/assets/img/photo-hotel-480.webp 480w, /assets/img/photo-hotel-960.webp 960w, /assets/img/photo-hotel-1440.webp 1440w" sizes="100vw" width="1440" height="1080" alt="" loading="lazy" decoding="async">
     <div class="wrap split">
       <div class="prose">
         <h2>Tell us what you have found</h2>
@@ -421,31 +428,30 @@
 </main>
 
 <footer class="site-foot"><h2 class="visually-hidden">Contact and links</h2>
-  <div class="wrap foot-grid">
-    <div>
+  <div class="wrap">
+    <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
       <p><b>Kavach Pest Management</b></p>
       <p lang="ne">कवच पेस्ट म्यानेजमेन्ट</p>
       <p>Kathmandu, Lalitpur and Bhaktapur. We come to you.</p>
-    </div>
-    <div>
       <p>Call <a class="num" href="tel:+9779818499308">981-8499308</a></p>
       <p><a href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">Message us on WhatsApp</a></p>
       <p>Visits 5&nbsp;AM to 9&nbsp;PM, by appointment</p>
     </div>
-    <ul>
-      <li><a href="/restaurant-pest-control">Restaurants</a></li>
-      <li><a href="/hotel-pest-control">Hotels</a></li>
-      <li><a href="/warehouse-pest-control">Warehouses</a></li>
-      <li><a href="/home-pest-control">Homes</a></li>
-      <li><a href="/services">All services</a></li>
-      <li><a href="/pricing">Pricing</a></li>
-      <li><a href="/resources">Guides</a></li>
-      <li><a href="/blog">Pest control blog</a></li>
-      <li><a href="/contact">Contact</a></li>
-      <li><a href="/privacy">Privacy</a></li>
-    </ul>
+    <div>
+      <p class="foot-h">Services</p>
+      <ul>
+        <li><a href="/restaurant-pest-control">Restaurants</a></li>
+        <li><a href="/hotel-pest-control">Hotels</a></li>
+        <li><a href="/warehouse-pest-control">Warehouses</a></li>
+        <li><a href="/home-pest-control">Homes</a></li>
+        <li><a href="/services#one-off">One-off treatments</a></li>
+        <li><a href="/services">All services</a></li>
+      </ul>
+    </div>
     <nav class="foot-pests" aria-label="Pests we treat">
-      <p><b>Pests we treat</b></p>
+      <p class="foot-h">Pests we treat</p>
       <ul>
         <li><a href="/cockroach-control">Cockroach control</a></li>
         <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
@@ -465,6 +471,19 @@
         <li><a href="/grain-insect-control">Rice weevils</a></li>
       </ul>
     </nav>
+    <div>
+      <p class="foot-h">Company</p>
+      <ul>
+        <li><a href="/pricing">Pricing</a></li>
+        <li><a href="/about">About</a></li>
+        <li><a href="/resources">Guides</a></li>
+        <li><a href="/blog">Pest control blog</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="/privacy">Privacy</a></li>
+      </ul>
+    </div>
+    </div>
+    <p class="foot-end">Photos on this site are illustrative images. They do not show client jobs.</p>
   </div>
 </footer>
 

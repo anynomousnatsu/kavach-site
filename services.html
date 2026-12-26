@@ -191,22 +191,25 @@
   ]
 }
 </script>
-<link rel="preload" href="/assets/fonts/mukta-400-510168c7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/mukta-700-1907b5bc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-400-7d93459d.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-700-9338e65f.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/design.min.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM <svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#arrow"/></svg></a>
+<div class="util">
+  <div class="wrap">
+    <a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM</a>
+    <a class="util-tel" href="tel:+9779818499308">Need help? <b class="num">981-8499308</b></a>
+    <a class="pill" href="/nepali" lang="ne">नेपालीमा</a>
+  </div>
+</div>
 
 <header class="site-head">
   <div class="wrap head-bar">
-    <a class="head-tel num" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>981-8499308</a>
-    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
-    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
     <details class="menu">
-      <summary>Menu</summary>
+      <summary><span class="bars" aria-hidden="true"></span>Menu</summary>
       <nav aria-label="Menu">
         <ul>
           <li><a href="/services" aria-current="page">Services</a></li>
@@ -218,9 +221,16 @@
           <li><a href="/contact">Contact</a></li>
           <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
         </ul>
-        <a class="btn btn--green" href="/contact">Request a quote</a>
+        <a class="btn" href="/contact">Request a quote</a>
       </nav>
     </details>
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#173D2D"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#C5F24C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
+    <div class="acts">
+      <a class="act" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>Call</a>
+      <a class="act" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote."><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#chat"/></svg>WhatsApp</a>
+      <a class="btn" href="/contact">Request a quote</a>
+    </div>
   </div>
 </header>
 
@@ -228,35 +238,57 @@
   <div class="wrap">
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/services" aria-current="page">Services</a></li>
-        <li><a href="/services#pests">Find your pest</a></li>
+        <li class="has-sub"><a href="/services" aria-current="page">Services</a><button class="sub-open" type="button" aria-expanded="false" aria-label="Show services"></button>
+          <ul class="sub">
+            <li><a href="/restaurant-pest-control">Restaurants</a></li>
+            <li><a href="/hotel-pest-control">Hotels</a></li>
+            <li><a href="/warehouse-pest-control">Warehouses</a></li>
+            <li><a href="/home-pest-control">Homes</a></li>
+            <li><a href="/services#one-off">One-off treatments</a></li>
+            <li><a href="/services">All services</a></li>
+          </ul></li>
+        <li class="has-sub"><a href="/services#pests">Find your pest</a><button class="sub-open" type="button" aria-expanded="false" aria-label="Show pests"></button>
+          <ul class="sub sub--two">
+            <li><a href="/cockroach-control">Cockroach control</a></li>
+            <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
+            <li><a href="/rodent-control">Rats and mice</a></li>
+            <li><a href="/termite-control">Termites</a></li>
+            <li><a href="/mosquito-control">Mosquitoes</a></li>
+            <li><a href="/ant-control">Ants</a></li>
+            <li><a href="/fly-control">Flies</a></li>
+            <li><a href="/lizard-control">House lizards</a></li>
+            <li><a href="/pigeon-control">Pigeons and birds</a></li>
+            <li><a href="/snake-removal">Snakes</a></li>
+            <li><a href="/spider-control">Spiders</a></li>
+            <li><a href="/centipede-and-scorpion-control">Centipedes, scorpions</a></li>
+            <li><a href="/wasp-and-hornet-control">Wasps and hornets</a></li>
+            <li><a href="/tick-and-flea-control">Ticks and fleas</a></li>
+            <li><a href="/silverfish-control">Silverfish</a></li>
+            <li><a href="/grain-insect-control">Grain insects</a></li>
+          </ul></li>
         <li><a href="/pricing">Pricing</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/resources">Guides</a></li>
         <li><a href="/blog">Blog</a></li>
         <li><a href="/contact">Contact</a></li>
-        <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
       </ul>
     </nav>
-    <a class="btn btn--green" href="/contact">Request a quote</a>
   </div>
 </div>
 
 <main id="main">
 
-  <section class="first">
+  <section class="first first--photo">
+    <div class="back"><img src="/assets/img/pic-lounge-960.webp" srcset="/assets/img/pic-lounge-480.webp 480w, /assets/img/pic-lounge-960.webp 960w, /assets/img/pic-lounge-1440.webp 1440w" sizes="100vw" width="1440" height="960" alt="" fetchpriority="high"></div>
     <div class="wrap">
-      <div class="hero">
-      <div>
-      <h1>Pest control services in Kathmandu</h1>
-      <p class="lead">Regular programmes for restaurants, hotels, dry warehouses and homes across the Kathmandu Valley, and one-off treatments when you need a single problem dealt with.</p>
-      <div class="actions">
+      <div class="hero-text">
+        <h1>Pest control services in Kathmandu</h1>
+        <p class="lead">Regular programmes for restaurants, hotels, dry warehouses and homes across the Kathmandu Valley, and one-off treatments when you need a single problem dealt with.</p>
+        <div class="actions">
         <a class="btn" href="/contact">Request a quote</a>
         <a class="btn btn--quiet" href="tel:+9779818499308">Call 981-8499308</a>
       </div>
-      <p class="small">Every price is <a href="/pricing">quoted after a site inspection</a>. Know what you have seen? <a href="#pests">Find your pest</a>.</p>
-      </div>
-      <figure class="pic"><img src="/assets/img/photo-team-960.webp" srcset="/assets/img/photo-team-480.webp 480w, /assets/img/photo-team-960.webp 960w, /assets/img/photo-team-1050.webp 1050w" sizes="(min-width: 62rem) 50vw, 100vw" width="1050" height="1400" alt="Two technicians checking a restaurant kitchen with a torch and a tablet" fetchpriority="high"><figcaption>Illustrative image</figcaption></figure>
+        <p class="small">Every price is <a href="/pricing">quoted after a site inspection</a>. Know what you have seen? <a href="#pests">Find your pest</a>.</p>
       </div>
     </div>
   </section>
@@ -265,9 +297,9 @@
     <div class="wrap">
       <h2>Regular visits for businesses</h2>
       <ul class="sites sites--3">
-        <li><img src="/assets/img/photo-kitchen-960.webp" srcset="/assets/img/photo-kitchen-480.webp 480w, /assets/img/photo-kitchen-960.webp 960w, /assets/img/photo-kitchen-1440.webp 1440w" sizes="(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" width="1440" height="1080" alt="Technician applying cockroach gel bait under a steel counter in a restaurant kitchen" loading="lazy" decoding="async"><h3><a href="/restaurant-pest-control">Restaurants and commercial kitchens</a></h3><div><p><b>1&ndash;2 visits a month on a 12-month contract.</b> Cockroach gel baiting, drain treatment, numbered rodent bait stations and insect light trap checks.</p><p class="small">Our Kitchen Shield programme. Also for caf&eacute;s, bakeries, cloud kitchens and hotel kitchens.</p></div></li>
-        <li><img src="/assets/img/photo-hotel-960.webp" srcset="/assets/img/photo-hotel-480.webp 480w, /assets/img/photo-hotel-960.webp 960w, /assets/img/photo-hotel-1440.webp 1440w" sizes="(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" width="1440" height="1080" alt="Technician checking the seam of a hotel mattress with a torch" loading="lazy" decoding="async"><h3><a href="/hotel-pest-control">Hotels and guesthouses</a></h3><div><p><b>Every guest room inspected each quarter.</b> A record card per room, and a rodent programme for service areas and roof lines. Rooms found with bed bugs are treated at a separate per-room fee.</p><p class="small">Our Room Shield programme. Also for lodges and hostels.</p></div></li>
-        <li><img src="/assets/img/photo-warehouse-960.webp" srcset="/assets/img/photo-warehouse-480.webp 480w, /assets/img/photo-warehouse-960.webp 960w, /assets/img/photo-warehouse-1440.webp 1440w" sizes="(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" width="1440" height="1080" alt="Technician writing notes beside a numbered rodent bait station in a warehouse" loading="lazy" decoding="async"><h3><a href="/warehouse-pest-control">Dry warehouses and godowns</a></h3><div><p><b>A monthly programme.</b> A numbered, mapped bait-station network and traps that monitor stored-product insects. We can recommend rodent proofing, quoted separately.</p><p class="small">Our Store Shield programme. Also for distributors and supermarkets.</p></div></li>
+        <li><img src="/assets/img/pic-kitchen-960.webp" srcset="/assets/img/pic-kitchen-480.webp 480w, /assets/img/pic-kitchen-960.webp 960w, /assets/img/pic-kitchen-1440.webp 1440w" sizes="(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="Chef cooking at a steel counter in a restaurant kitchen" loading="lazy" decoding="async"><h3><a href="/restaurant-pest-control">Restaurants and commercial kitchens</a></h3><div><p><b>1&ndash;2 visits a month on a 12-month contract.</b> Cockroach gel baiting, drain treatment, numbered rodent bait stations and insect light trap checks.</p><p class="small">Our Kitchen Shield programme. Also for caf&eacute;s, bakeries, cloud kitchens and hotel kitchens.</p></div></li>
+        <li><img src="/assets/img/pic-hotel-960.webp" srcset="/assets/img/pic-hotel-480.webp 480w, /assets/img/pic-hotel-960.webp 960w, /assets/img/pic-hotel-1440.webp 1440w" sizes="(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="Hotel room with a made bed and a bedside table" loading="lazy" decoding="async"><h3><a href="/hotel-pest-control">Hotels and guesthouses</a></h3><div><p><b>Every guest room inspected each quarter.</b> A record card per room, and a rodent programme for service areas and roof lines. Rooms found with bed bugs are treated at a separate per-room fee.</p><p class="small">Our Room Shield programme. Also for lodges and hostels.</p></div></li>
+        <li><img src="/assets/img/pic-warehouse-960.webp" srcset="/assets/img/pic-warehouse-480.webp 480w, /assets/img/pic-warehouse-960.webp 960w, /assets/img/pic-warehouse-1440.webp 1440w" sizes="(min-width: 62rem) 33vw, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="Warehouse with white sacks stacked on pallets" loading="lazy" decoding="async"><h3><a href="/warehouse-pest-control">Dry warehouses and godowns</a></h3><div><p><b>A monthly programme.</b> A numbered, mapped bait-station network and traps that monitor stored-product insects. We can recommend rodent proofing, quoted separately.</p><p class="small">Our Store Shield programme. Also for distributors and supermarkets.</p></div></li>
       </ul>
     </div>
   </section>
@@ -287,7 +319,7 @@
         <li>Staff of our restaurant, hotel and warehouse programme clients get a discount.</li>
       </ul>
       </div>
-      <figure class="pic"><img src="/assets/img/photo-home-960.webp" srcset="/assets/img/photo-home-480.webp 480w, /assets/img/photo-home-960.webp 960w, /assets/img/photo-home-1440.webp 1440w" sizes="(min-width: 62rem) 50vw, 100vw" width="1440" height="1080" alt="Technician treating the gap under kitchen cabinets in a home" loading="lazy" decoding="async"><figcaption>Illustrative image</figcaption></figure>
+      <figure class="pic"><img src="/assets/img/pic-bedroom-960.webp" srcset="/assets/img/pic-bedroom-480.webp 480w, /assets/img/pic-bedroom-960.webp 960w, /assets/img/pic-bedroom-1440.webp 1440w" sizes="(min-width: 62rem) 50vw, 100vw" width="1440" height="960" alt="Technician in protective clothing checking around a bed" loading="lazy" decoding="async"></figure>
     </div>
   </section>
 
@@ -323,22 +355,22 @@
         <p>Each page covers the signs, what you can do yourself, what we do and how we quote.</p>
       </div>
       <ul class="pests">
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#cockroach"/></svg><a href="/cockroach-control">Cockroaches</a> <span lang="ne">साङ्लो</span><p>Kitchen cupboards, fridge motors and drains</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#bed-bug"/></svg><a href="/bed-bug-treatment">Bed bugs</a> <span lang="ne">उडुस</span><p>Itchy bites in the morning, black dots on the mattress</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#rat"/></svg><a href="/rodent-control">Rats and mice</a> <span lang="ne">मुसा</span><p>Droppings, chewed wires, noise in the ceiling</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#termite"/></svg><a href="/termite-control">Termites</a> <span lang="ne">धमिरा</span><p>Mud tubes on the wall, hollow door frames</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#mosquito"/></svg><a href="/mosquito-control">Mosquitoes</a> <span lang="ne">लामखुट्टे</span><p>Dengue, and water standing around the house</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#ant"/></svg><a href="/ant-control">Ants</a> <span lang="ne">कमिला</span><p>Trails in the kitchen that come back after spraying</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#fly"/></svg><a href="/fly-control">Flies</a> <span lang="ne">झिँगा</span><p>House flies, fruit flies and drain flies</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#lizard"/></svg><a href="/lizard-control">House lizards</a> <span lang="ne">माउसुली</span><p>Droppings on walls and shelves</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pigeon"/></svg><a href="/pigeon-control">Pigeons and birds</a> <span lang="ne">परेवा</span><p>Nets and spikes for balconies, ducts and ledges</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#snake"/></svg><a href="/snake-removal">Snakes</a> <span lang="ne">सर्प</span><p>What to do now, and who to call</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#spider"/></svg><a href="/spider-control">Spiders</a> <span lang="ne">माकुरा</span><p>Webs that come back, and the &ldquo;makura le muteko&rdquo; rash</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#centipede"/></svg><a href="/centipede-and-scorpion-control">Centipedes and scorpions</a> <span lang="ne">खजुरो, बिच्छी</span><p>Seen at night near drains and damp walls</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#wasp"/></svg><a href="/wasp-and-hornet-control">Wasps and hornets</a> <span lang="ne">अरिङ्गाल, बारुलो</span><p>A nest on the house or in a tree</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#tick"/></svg><a href="/tick-and-flea-control">Ticks and fleas</a> <span lang="ne">किर्ना, उपियाँ</span><p>On the dog, and in the rooms it uses</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#silverfish"/></svg><a href="/silverfish-control">Silverfish</a><p>Books, papers and damp bathrooms</p></li>
-        <li><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#weevil"/></svg><a href="/grain-insect-control">Rice weevils and grain insects</a> <span lang="ne">घुन</span><p>Small beetles in rice, flour or dal</p></li>
+        <li><img src="/assets/img/pic-cockroach-960.webp" srcset="/assets/img/pic-cockroach-480.webp 480w, /assets/img/pic-cockroach-960.webp 960w, /assets/img/pic-cockroach-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/cockroach-control">Cockroaches</a> <span lang="ne">साङ्लो</span><p>Kitchen cupboards, fridge motors and drains</p></li>
+        <li><img src="/assets/img/pic-bed-bug-960.webp" srcset="/assets/img/pic-bed-bug-480.webp 480w, /assets/img/pic-bed-bug-960.webp 960w, /assets/img/pic-bed-bug-1200.webp 1200w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1200" height="800" alt="" loading="lazy" decoding="async"><a href="/bed-bug-treatment">Bed bugs</a> <span lang="ne">उडुस</span><p>Itchy bites in the morning, black dots on the mattress</p></li>
+        <li><img src="/assets/img/pic-rat-960.webp" srcset="/assets/img/pic-rat-480.webp 480w, /assets/img/pic-rat-960.webp 960w, /assets/img/pic-rat-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/rodent-control">Rats and mice</a> <span lang="ne">मुसा</span><p>Droppings, chewed wires, noise in the ceiling</p></li>
+        <li><img src="/assets/img/pic-termite-960.webp" srcset="/assets/img/pic-termite-480.webp 480w, /assets/img/pic-termite-960.webp 960w, /assets/img/pic-termite-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/termite-control">Termites</a> <span lang="ne">धमिरा</span><p>Mud tubes on the wall, hollow door frames</p></li>
+        <li><img src="/assets/img/pic-mosquito-960.webp" srcset="/assets/img/pic-mosquito-480.webp 480w, /assets/img/pic-mosquito-960.webp 960w, /assets/img/pic-mosquito-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/mosquito-control">Mosquitoes</a> <span lang="ne">लामखुट्टे</span><p>Dengue, and water standing around the house</p></li>
+        <li><img src="/assets/img/pic-ant-960.webp" srcset="/assets/img/pic-ant-480.webp 480w, /assets/img/pic-ant-960.webp 960w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="960" height="640" alt="" loading="lazy" decoding="async"><a href="/ant-control">Ants</a> <span lang="ne">कमिला</span><p>Trails in the kitchen that come back after spraying</p></li>
+        <li><img src="/assets/img/pic-fly-960.webp" srcset="/assets/img/pic-fly-480.webp 480w, /assets/img/pic-fly-960.webp 960w, /assets/img/pic-fly-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/fly-control">Flies</a> <span lang="ne">झिँगा</span><p>House flies, fruit flies and drain flies</p></li>
+        <li><img src="/assets/img/pic-lizard-960.webp" srcset="/assets/img/pic-lizard-480.webp 480w, /assets/img/pic-lizard-960.webp 960w, /assets/img/pic-lizard-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/lizard-control">House lizards</a> <span lang="ne">माउसुली</span><p>Droppings on walls and shelves</p></li>
+        <li><img src="/assets/img/pic-pigeon-960.webp" srcset="/assets/img/pic-pigeon-480.webp 480w, /assets/img/pic-pigeon-960.webp 960w, /assets/img/pic-pigeon-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/pigeon-control">Pigeons and birds</a> <span lang="ne">परेवा</span><p>Nets and spikes for balconies, ducts and ledges</p></li>
+        <li><img src="/assets/img/pic-snake-960.webp" srcset="/assets/img/pic-snake-480.webp 480w, /assets/img/pic-snake-960.webp 960w, /assets/img/pic-snake-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/snake-removal">Snakes</a> <span lang="ne">सर्प</span><p>What to do now, and who to call</p></li>
+        <li><img src="/assets/img/pic-spider-960.webp" srcset="/assets/img/pic-spider-480.webp 480w, /assets/img/pic-spider-960.webp 960w, /assets/img/pic-spider-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/spider-control">Spiders</a> <span lang="ne">माकुरा</span><p>Webs that come back, and the &ldquo;makura le muteko&rdquo; rash</p></li>
+        <li><img src="/assets/img/pic-centipede-960.webp" srcset="/assets/img/pic-centipede-480.webp 480w, /assets/img/pic-centipede-960.webp 960w, /assets/img/pic-centipede-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/centipede-and-scorpion-control">Centipedes and scorpions</a> <span lang="ne">खजुरो, बिच्छी</span><p>Seen at night near drains and damp walls</p></li>
+        <li><img src="/assets/img/pic-wasp-960.webp" srcset="/assets/img/pic-wasp-480.webp 480w, /assets/img/pic-wasp-960.webp 960w, /assets/img/pic-wasp-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/wasp-and-hornet-control">Wasps and hornets</a> <span lang="ne">अरिङ्गाल, बारुलो</span><p>A nest on the house or in a tree</p></li>
+        <li><img src="/assets/img/pic-tick-960.webp" srcset="/assets/img/pic-tick-480.webp 480w, /assets/img/pic-tick-960.webp 960w, /assets/img/pic-tick-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/tick-and-flea-control">Ticks and fleas</a> <span lang="ne">किर्ना, उपियाँ</span><p>On the dog, and in the rooms it uses</p></li>
+        <li><img src="/assets/img/pic-silverfish-960.webp" srcset="/assets/img/pic-silverfish-480.webp 480w, /assets/img/pic-silverfish-960.webp 960w, /assets/img/pic-silverfish-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/silverfish-control">Silverfish</a><p>Books, papers and damp bathrooms</p></li>
+        <li><img src="/assets/img/pic-grain-960.webp" srcset="/assets/img/pic-grain-480.webp 480w, /assets/img/pic-grain-960.webp 960w, /assets/img/pic-grain-1440.webp 1440w" sizes="(min-width: 62rem) 18rem, (min-width: 40rem) 33vw, 50vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><a href="/grain-insect-control">Rice weevils and grain insects</a> <span lang="ne">घुन</span><p>Small beetles in rice, flour or dal</p></li>
       </ul>
     </div>
   </section>
@@ -368,7 +400,7 @@
   <div class="wrap">
     <div class="foot-grid">
     <div class="foot-brand">
-      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#173D2D"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#C5F24C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
       <p><b>Kavach Pest Management</b></p>
       <p lang="ne">कवच पेस्ट म्यानेजमेन्ट</p>
       <p>Kathmandu, Lalitpur and Bhaktapur. We come to you.</p>

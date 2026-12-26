@@ -24,7 +24,7 @@ templates. Plain HTML/CSS/JS — no framework, no build step, no form backend.
 | `snake-removal.html` | `/snake-removal` | What to do now, bite first aid from the national guidelines. Call is the main button here and on the wasp page |
 | `resources.html` | `/resources` | Commercial buyer guide hub |
 | `blog.html` | `/blog` | Blog hub listing the twenty posts |
-| twenty post pages, e.g. `signs-of-bed-bugs.html` | `/signs-of-bed-bugs` etc. | Simple guides for home owners. Edit the text in `tools/blog_posts.py`, run `python tools/check_blog_text.py`, then `python tools/build_blog.py`. Never edit the generated HTML by hand |
+| twenty post pages, e.g. `signs-of-bed-bugs.html` | `/signs-of-bed-bugs` etc. | Simple guides for home owners. Edit the text in `tools/blog_posts.py`, give a new post a picture in `ART` in `tools/build_blog.py`, run `python tools/check_blog_text.py`, then `python tools/build_blog.py`. Never edit the generated HTML by hand |
 | `restaurant-pest-control-records.html` | `/restaurant-pest-control-records` | Record checklist; blank specimen distinguished from completed-client proof |
 | `hotel-bed-bug-preparation.html` | `/hotel-bed-bug-preparation` | Hotel assessment information and access checklist |
 | `warehouse-pest-monitoring.html` | `/warehouse-pest-monitoring` | Dry-storage station/visit-record guide |
@@ -46,46 +46,57 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 
 ## Design system
 
-Plain and readable, built around the service record. One stylesheet for all 33 pages:
+The layout uses the patterns common on large US pest-control sites: notice bar, dark header,
+photo opening, pest list, numbered steps and a four-column footer. Sections are separated by space,
+headings and thin rules, not by cards. The words,
+colours, logo, icons and photos are Kavach's own. One stylesheet for all 55 pages:
 edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
 `design.min.css`. Commit both; there is no build step on the hosting platform.
 
 | Token | Value | Use |
 |---|---|---|
-| `--ink` | `#15291F` | text and headings |
-| `--ink-soft` | `#4C6155` | captions and hints |
-| `--page` / `--surface` | `#FFFFFF` / `#EEF3EA` | page and alternating bands |
-| `--line` / `--field` | `#CCD8CE` / `#73887A` | light rules / input borders |
-| `--brand` | `#173D2D` | logo, return-visit band, drawings |
-| `--action` | `#C5F24C` | the main button only (and trap markers in drawings) |
+| `--ink` / `--ink-soft` | `#1C2420` / `#505C55` | text / captions and hints |
+| `--page` / `--surface` | `#FFFFFF` / `#F3F5F0` | page / the closing request |
+| `--sand` | `#E8ECE3` | picture placeholder, record headings, floor plans |
+| `--line` / `--field` | `#D3D9D1` / `#74827A` | thin rules / input borders |
+| `--brand` | `#173D2D` | headings, header, photo openings, footer |
+| `--deep` | `#112E22` | notice bar |
+| `--action` | `#C5F24C` | the main button and the logo, nothing else |
+| `--green` | `#1F6B47` | menu-row button, ticks and step numbers |
 | `--link` | `#1C5A3E` | links |
 
-**Type.** Mukta 400/600/700 for Latin text. Nepali pages use Noto Sans Devanagari; English
+**Type.** Mukta (400, 600, 700) for Latin text. Nepali pages use Noto Sans Devanagari; English
 pages load only a small subset of it for their fixed Nepali labels. After changing those
 labels, run `python tools/subset_nepali_labels.py` (free Fonts API), then
 `python tools/build_css.py`. Fonts are self-hosted with hashed filenames, and the SIL Open
 Font Licence files are in `assets/fonts/`.
 
-**House rules.** Sentence-case headings. One filled button per section, always the same
+**House rules.** Sentence-case headings, left-aligned. Photos have square corners; only buttons and
+fields are slightly rounded (4px). A box means a form, the service record or a danger warning. No icons
+in circles. One filled button per section, always the same
 action ("Request a quote"). Phone number visible in the header. On phones, a bar with Call
-and Request a quote appears once the buttons at the top have scrolled away. No stock or
-generated photos.
+and Request a quote appears once the buttons at the top have scrolled away. Large
+photos carry an "Illustrative image" label until they are replaced by real ones.
 
-**Parts:** `.first` (opening section) · `.facts` (label beside answer) · `.sites` (linked
-list of services) · `.steps` (real sequences only) · `.checks` (plain checklist) · `.points` (bullet points) · `.pests` (pest list on services) · `.keeps`
-(records the customer keeps) · `.plan` (SVG floor plan) · `.record` (blank service record) ·
-`.promise` (return-visit clause) · `.faq` · `.table--stack` (rows become blocks on phones;
-needs `data-label`) · `.form` · `.call-bar`.
+**Parts:** `.promo` (notice bar) · `.site-head` / `.nav-bar` · `.first` (opening section), with
+`.bleed` (home, restaurant, hotel, warehouse: words on green, photo to the edge) or words beside a
+picture · `.trust` and `.facts` (short facts) · `.sites` (photos with words under them) · `.posts`
+(blog list) · `.pests` (pest list) · `.tiles` (words beside a photo) · `.panels` / `.panel` (two
+columns) · `.points--do` / `.points--no` · `.keeps` · `.steps` (real sequences only) · `.checks` ·
+`.plan` and `.record` (drawings) · `.faq` · `.table--stack` (rows become blocks on phones; needs
+`data-label`) · `.form` · `.cta` (closing request) · `.call-bar`.
 
 ## Images
 
-The pages use drawings made in HTML and SVG: the blank service record, two simplified rooms
-and an example station map labelled "not a real site". The share images are
-`assets/img/og-kavach-record.jpg` and `og-kavach-record-ne.jpg` (1200×630).
+`photo-*.webp` files are smaller copies of the generated photos described in
+[IMAGE-PROMPTS.md](IMAGE-PROMPTS.md). They do not show client jobs: large photos have a
+visible "Illustrative image" label, and the footer line covers the small ones.
+Replace them with real photos once a
+client has agreed.
 
-The earlier generated photos are still in `assets/img/`, with their prompts in
-[IMAGE-PROMPTS.md](IMAGE-PROMPTS.md), but no page uses them. Replace drawings with real
-photos only when a client has agreed to it.
+`icons-v1.svg` holds the pest drawings and the small icons. The blank service record, the two
+simplified rooms and the example station map are drawn in HTML and SVG. The share images are
+`assets/img/og-kavach-record.jpg` and `og-kavach-record-ne.jpg` (1200×630).
 
 ## SEO
 
@@ -232,7 +243,7 @@ inspection, which is a free visit in person or photos, videos or a guided video 
 depending on the site · restaurants: 12-month contract, 1–2 visits a month · records: logbook, WhatsApp photo report, certificate, per-room
 card (no monthly trend report) · steam for bed bugs · dry warehouses only · no
 fumigation · every pest with its own page is a job Kavach takes (confirmed 2026-12-16) · no office · no Viber · not yet a registered company (never write "Pvt.
-Ltd.") · pages use labelled drawings, not photos.
+Ltd.") · photos are illustrative and labelled so.
 
 Change any of these and grep the whole site — they repeat across pages, and the
 callback clause must read the same everywhere, including the sample PDF.
@@ -245,14 +256,14 @@ callback clause must read the same everywhere, including the sample PDF.
 3. **Licence/credential evidence** — owner confirmation and actual documents are
    required before any credential or compliance claim is added.
 4. **Days of operation** — add `openingHoursSpecification` once the days are confirmed.
-5. **Real photos** with client permission, to add beside the drawings.
+5. **Real photos** with client permission, to replace the illustrative ones.
 6. **Demand/performance evidence** — owner Search Console/lead data and live field
    CWV are still needed; local lab checks do not establish ranking or field results.
 
 ## Launch gate
 
 - [x] No horizontal overflow at 320–1280px on any page
-- [x] Drawings have honest labels and text descriptions
+- [x] Photos and drawings have honest labels and text descriptions
 - [x] No `.html` internal links; 0 internal 3xx in a local crawl
 - [x] Structured data uses only schema.org types; no price markup, because no price is published
 - [x] Quote form opens WhatsApp with the request pre-filled

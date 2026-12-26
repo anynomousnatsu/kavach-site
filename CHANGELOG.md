@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.9.0] - 2026-12-26
+
+### Added
+
+- A picture or drawing at the top of every service, pest and blog page, and a drawing for each of the 16 pests.
+- Find your pest on the home page, with a link to each pest page.
+- A list of sections at the start of every blog post, so readers can jump to the part they need.
+
+### Changed
+
+- Every page has a new look: notice bar, dark header with the phone number, larger opening section, numbered steps, clear lists for what to do and what to avoid, and a footer with every pest page.
+- Text is set in Mukta. Sections are separated by space and thin lines instead of coloured boxes, photos have square corners, and the lime colour is kept for the main button.
+- Photos are back. Large ones are labelled "Illustrative image", and the footer says no photo shows a client job.
+- `tools/build_blog.py` builds blog pages in the new design.
+
 ## [0.1.8.0] - 2026-12-17
 
 ### Added

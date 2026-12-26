@@ -250,7 +250,7 @@ def post_page(post, others):
     <div class="wrap split">
       <div class="prose">
         <h2>Need help with pests?</h2>
-        <p>Send us the type of place, the area and what you have seen. We reply on WhatsApp within <span class="num">2 to 3 hours</span>, between 5&nbsp;AM and 9&nbsp;PM. The inspection is free, and every price is quoted in writing. You can also read about <a href="{post['pest_link'][0]}">{post['pest_link'][1]}</a>.</p>
+        <p>Kavach does <a href="/">pest control in Kathmandu</a>, Lalitpur and Bhaktapur, for homes and businesses. Send us the type of place, the area and what you have seen. We reply on WhatsApp within <span class="num">2 to 3 hours</span>, between 5&nbsp;AM and 9&nbsp;PM. The inspection is free, and every price is quoted in writing. You can also read about <a href="{post['pest_link'][0]}">{post['pest_link'][1]}</a>.</p>
         <div class="actions">
           <a class="btn" href="{post['quote']}">Request a quote</a>
           <a class="btn btn--quiet" href="tel:+9779818499308">Call 981-8499308</a>
@@ -318,7 +318,7 @@ def hub_page():
     <div class="wrap">
       <div class="prose">
       <h2>Have a pest problem now?</h2>
-      <p>Send us the type of place, the area and what you have seen. We reply on WhatsApp within 2 to 3 hours.</p>
+      <p>Send us the type of place, the area and what you have seen. We reply on WhatsApp within 2 to 3 hours. Kavach does <a href="/">pest control in Kathmandu</a>, Lalitpur and Bhaktapur.</p>
       <div class="actions">
         <a class="btn" href="/contact">Request a quote</a>
         <a class="btn btn--quiet" href="tel:+9779818499308">Call 981-8499308</a>

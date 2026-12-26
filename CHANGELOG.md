@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.10.1] - 2026-12-26
+
+### Changed
+
+- The pricing and services pages have clearer titles and descriptions for search results.
+- Every blog page links to the home page with the words "pest control in Kathmandu".
+
 ## [0.1.10.0] - 2026-12-26
 
 ### Added

@@ -148,22 +148,25 @@
   ]
 }
 </script>
-<link rel="preload" href="/assets/fonts/mukta-400-510168c7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/mukta-700-1907b5bc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-400-7d93459d.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-700-9338e65f.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/design.min.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM <svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#arrow"/></svg></a>
+<div class="util">
+  <div class="wrap">
+    <a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM</a>
+    <a class="util-tel" href="tel:+9779818499308">Need help? <b class="num">981-8499308</b></a>
+    <a class="pill" href="/nepali" lang="ne">नेपालीमा</a>
+  </div>
+</div>
 
 <header class="site-head">
   <div class="wrap head-bar">
-    <a class="head-tel num" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>981-8499308</a>
-    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
-    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
     <details class="menu">
-      <summary>Menu</summary>
+      <summary><span class="bars" aria-hidden="true"></span>Menu</summary>
       <nav aria-label="Menu">
         <ul>
           <li><a href="/services">Services</a></li>
@@ -175,9 +178,16 @@
           <li><a href="/contact">Contact</a></li>
           <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
         </ul>
-        <a class="btn btn--green" href="/contact">Request a quote</a>
+        <a class="btn" href="/contact">Request a quote</a>
       </nav>
     </details>
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#173D2D"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#C5F24C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
+    <div class="acts">
+      <a class="act" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>Call</a>
+      <a class="act" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote."><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#chat"/></svg>WhatsApp</a>
+      <a class="btn" href="/contact">Request a quote</a>
+    </div>
   </div>
 </header>
 
@@ -185,17 +195,41 @@
   <div class="wrap">
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/services">Services</a></li>
-        <li><a href="/services#pests">Find your pest</a></li>
+        <li class="has-sub"><a href="/services">Services</a><button class="sub-open" type="button" aria-expanded="false" aria-label="Show services"></button>
+          <ul class="sub">
+            <li><a href="/restaurant-pest-control">Restaurants</a></li>
+            <li><a href="/hotel-pest-control">Hotels</a></li>
+            <li><a href="/warehouse-pest-control">Warehouses</a></li>
+            <li><a href="/home-pest-control">Homes</a></li>
+            <li><a href="/services#one-off">One-off treatments</a></li>
+            <li><a href="/services">All services</a></li>
+          </ul></li>
+        <li class="has-sub"><a href="/services#pests">Find your pest</a><button class="sub-open" type="button" aria-expanded="false" aria-label="Show pests"></button>
+          <ul class="sub sub--two">
+            <li><a href="/cockroach-control">Cockroach control</a></li>
+            <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
+            <li><a href="/rodent-control">Rats and mice</a></li>
+            <li><a href="/termite-control">Termites</a></li>
+            <li><a href="/mosquito-control">Mosquitoes</a></li>
+            <li><a href="/ant-control">Ants</a></li>
+            <li><a href="/fly-control">Flies</a></li>
+            <li><a href="/lizard-control">House lizards</a></li>
+            <li><a href="/pigeon-control">Pigeons and birds</a></li>
+            <li><a href="/snake-removal">Snakes</a></li>
+            <li><a href="/spider-control">Spiders</a></li>
+            <li><a href="/centipede-and-scorpion-control">Centipedes, scorpions</a></li>
+            <li><a href="/wasp-and-hornet-control">Wasps and hornets</a></li>
+            <li><a href="/tick-and-flea-control">Ticks and fleas</a></li>
+            <li><a href="/silverfish-control">Silverfish</a></li>
+            <li><a href="/grain-insect-control">Grain insects</a></li>
+          </ul></li>
         <li><a href="/pricing">Pricing</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/resources">Guides</a></li>
         <li><a href="/blog" aria-current="page">Blog</a></li>
         <li><a href="/contact">Contact</a></li>
-        <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
       </ul>
     </nav>
-    <a class="btn btn--green" href="/contact">Request a quote</a>
   </div>
 </div>
 
@@ -204,19 +238,21 @@
   <section class="first">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog">Blog</a> <span aria-hidden="true">/</span> <span aria-current="page">Choosing a pest control company</span></nav>
-      <div class="hero">
-        <div>
-          <h1>How to choose a pest control company in Kathmandu</h1>
-          <p class="lead">Searching for pest control near you gives a long list. How do you pick the right one? Ask the questions in this guide. A good company will answer them clearly.</p>
-          <p class="small byline">By Kavach Pest Management. Published <time datetime="2026-12-16">16 December 2026</time>.</p>
-        </div>
-        <figure class="pic"><img src="/assets/img/photo-team-960.webp" srcset="/assets/img/photo-team-480.webp 480w, /assets/img/photo-team-960.webp 960w, /assets/img/photo-team-1050.webp 1050w" sizes="(min-width: 62rem) 50vw, 100vw" width="1050" height="1400" alt="Two technicians checking a restaurant kitchen with a torch and a tablet" fetchpriority="high"><figcaption>Illustrative image</figcaption></figure>
+      <div class="hero-text">
+        <h1>How to choose a pest control company in Kathmandu</h1>
+        <p class="lead">Searching for pest control near you gives a long list. How do you pick the right one? Ask the questions in this guide. A good company will answer them clearly.</p>
+        <p class="small byline">By Kavach Pest Management. Published <time datetime="2026-12-16">16 December 2026</time>.</p>
       </div>
     </div>
   </section>
 
-  <div class="section">
-    <div class="wrap post">
+  <div class="wrap with-side">
+    <div class="side-stack">
+      <aside class="side" aria-label="Request a quote">
+        <p class="side-h">Need help with pests?</p>
+        <a class="btn" href="/contact">Request a quote</a>
+        <a class="side-tel" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg><span>Call <span class="num">981-8499308</span></span></a>
+      </aside>
       <nav class="toc" aria-label="On this page">
         <p class="foot-h">On this page</p>
         <ul>
@@ -228,7 +264,9 @@
           <li><a href="#how-kavach-works">How Kavach works</a></li>
         </ul>
       </nav>
-      <div class="post-body">
+    </div>
+    <div class="main-col post-body">
+        <figure class="pic"><img src="/assets/img/pic-work-960.webp" srcset="/assets/img/pic-work-480.webp 480w, /assets/img/pic-work-960.webp 960w, /assets/img/pic-work-1440.webp 1440w" sizes="(min-width: 78rem) 50rem, (min-width: 62rem) 65vw, 100vw" width="1440" height="810" alt="Technician in protective clothing kneeling on a floor beside a hand sprayer" fetchpriority="high"></figure>
         <section id="questions-to-ask-before-you-hire">
           <h2>Questions to ask before you hire</h2>
           <p>Ask these on the phone or on WhatsApp. Keep the answers in writing. This makes it easy to compare two or three companies.</p>
@@ -303,7 +341,6 @@
             <li>Visits from 5 AM to 9 PM in Kathmandu, Lalitpur and Bhaktapur</li>
           </ul>
         </section>
-      </div>
     </div>
   </div>
 
@@ -328,6 +365,7 @@
   </section>
 
   <section class="section cta">
+    <div class="bugs" aria-hidden="true"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#ant"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#cockroach"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#spider"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#fly"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#bed-bug"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#mosquito"/></svg></div>
     <div class="wrap split">
       <div class="prose">
         <h2>Need help with pests?</h2>
@@ -354,7 +392,7 @@
   <div class="wrap">
     <div class="foot-grid">
     <div class="foot-brand">
-      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#173D2D"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#C5F24C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
       <p><b>Kavach Pest Management</b></p>
       <p lang="ne">कवच पेस्ट म्यानेजमेन्ट</p>
       <p>Kathmandu, Lalitpur and Bhaktapur. We come to you.</p>

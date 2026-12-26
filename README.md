@@ -46,53 +46,47 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 
 ## Design system
 
-The layout uses the patterns common on large US pest-control sites: notice bar, dark header,
-photo opening, pest list, numbered steps and a four-column footer. Sections are separated by space,
-headings and thin rules, not by cards. The words,
-colours, logo, icons and photos are Kavach's own. One stylesheet for all 55 pages:
-edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
+The layout uses patterns common on large US pest-control sites: grey notice bar, white header, menus
+with every service and pest, a big photo opening with quick links, a request panel beside long pages
+and a dark closing band. The words, colours, logo and drawings are Kavach's own. One stylesheet for
+all 55 pages: edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
 `design.min.css`. Commit both; there is no build step on the hosting platform.
 
 | Token | Value | Use |
 |---|---|---|
-| `--ink` / `--ink-soft` | `#1C2420` / `#505C55` | text / captions and hints |
-| `--page` / `--surface` | `#FFFFFF` / `#F3F5F0` | page / the closing request |
-| `--sand` | `#E8ECE3` | picture placeholder, record headings, floor plans |
-| `--line` / `--field` | `#D3D9D1` / `#74827A` | thin rules / input borders |
-| `--brand` | `#173D2D` | headings, header, photo openings, footer |
-| `--deep` | `#112E22` | notice bar |
-| `--action` | `#C5F24C` | the main button and the logo, nothing else |
-| `--green` | `#1F6B47` | menu-row button, ticks and step numbers |
+| `--ink` / `--ink-soft` | `#1C2420` / `#4F5B54` | text / captions and hints |
+| `--page` / `--surface` | `#FFFFFF` / `#F1F3EF` | page / notice bar, promise and question bands |
+| `--sand` | `#E5E9E1` | bar under the pest tiles, record headings, floor plans |
+| `--line` / `--field` | `#D5DAD3` / `#74827A` | thin rules / input borders |
+| `--brand` | `#173D2D` | openings, request panel, closing band, logo |
+| `--action` | `#C5F24C` | the main button, and ticks on dark green |
+| `--green` | `#1F6B47` | icons, step numbers, stripe under the home photo |
 | `--link` | `#1C5A3E` | links |
 
-**Type.** Mukta (400, 600, 700) for Latin text. Nepali pages use Noto Sans Devanagari; English
+**Type.** Poppins (400, 600, 700) for Latin text. Nepali pages use Noto Sans Devanagari; English
 pages load only a small subset of it for their fixed Nepali labels. After changing those
 labels, run `python tools/subset_nepali_labels.py` (free Fonts API), then
 `python tools/build_css.py`. Fonts are self-hosted with hashed filenames, and the SIL Open
 Font Licence files are in `assets/fonts/`.
 
-**House rules.** Sentence-case headings, left-aligned. Photos have square corners; only buttons and
-fields are slightly rounded (4px). A box means a form, the service record or a danger warning. No icons
-in circles. One filled button per section, always the same
-action ("Request a quote"). Phone number visible in the header. On phones, a bar with Call
-and Request a quote appears once the buttons at the top have scrolled away. Large
-photos carry an "Illustrative image" label until they are replaced by real ones.
+**House rules.** Sentence-case headings, centred on full-width sections and left-aligned beside the
+request panel. Buttons are pills, photos have 14px corners, bordered cards are for real sequences only.
+The main action is always "Request a quote". On phones, a bar with Call and Request a quote appears
+once the buttons at the top have scrolled away.
 
-**Parts:** `.promo` (notice bar) · `.site-head` / `.nav-bar` · `.first` (opening section), with
-`.bleed` (home, restaurant, hotel, warehouse: words on green, photo to the edge) or words beside a
-picture · `.trust` and `.facts` (short facts) · `.sites` (photos with words under them) · `.posts`
-(blog list) · `.pests` (pest list) · `.tiles` (words beside a photo) · `.panels` / `.panel` (two
-columns) · `.points--do` / `.points--no` · `.keeps` · `.steps` (real sequences only) · `.checks` ·
-`.plan` and `.record` (drawings) · `.faq` · `.table--stack` (rows become blocks on phones; needs
-`data-label`) · `.form` · `.cta` (closing request) · `.call-bar`.
+**Parts:** `.util` (notice bar) · `.site-head` / `.nav-bar` / `.sub` (menus) · `.first` (opening), with
+`--home`, `--photo` or `--form` · `.with-side` / `.side` / `.main-col` (request panel beside the page) ·
+`.facts` · `.sites` (photos with words under them) · `.posts` (blog list) · `.pests` and `.pests--mini` ·
+`.pledge` (return-visit promise) · `.tiles` (words beside a photo) · `.panels` / `.panel` ·
+`.points--do` / `.points--no` · `.keeps` · `.steps` · `.checks` · `.plan` and `.record` (drawings) ·
+`.faq` · `.table--stack` (rows become blocks on phones; needs `data-label`) · `.form` · `.cta` and
+`.ask-us` (dark closing band) · `.call-bar`.
 
 ## Images
 
-`photo-*.webp` files are smaller copies of the generated photos described in
-[IMAGE-PROMPTS.md](IMAGE-PROMPTS.md). They do not show client jobs: large photos have a
-visible "Illustrative image" label, and the footer line covers the small ones.
-Replace them with real photos once a
-client has agreed.
+`pic-*.webp` files are free stock photos. Sources and licences are in
+[tools/PHOTO-CREDITS.md](tools/PHOTO-CREDITS.md). They do not show client jobs, and the footer says
+so on every page. Replace them with real photos once a client has agreed.
 
 `icons-v1.svg` holds the pest drawings and the small icons. The blank service record, the two
 simplified rooms and the example station map are drawn in HTML and SVG. The share images are
@@ -243,7 +237,7 @@ inspection, which is a free visit in person or photos, videos or a guided video 
 depending on the site · restaurants: 12-month contract, 1–2 visits a month · records: logbook, WhatsApp photo report, certificate, per-room
 card (no monthly trend report) · steam for bed bugs · dry warehouses only · no
 fumigation · every pest with its own page is a job Kavach takes (confirmed 2026-12-16) · no office · no Viber · not yet a registered company (never write "Pvt.
-Ltd.") · photos are illustrative and labelled so.
+Ltd.") · photos are illustrative, and the footer says so.
 
 Change any of these and grep the whole site — they repeat across pages, and the
 callback clause must read the same everywhere, including the sample PDF.

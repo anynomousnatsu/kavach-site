@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.1.10.0] - 2026-12-26
+
+### Added
+
+- Menus for services and for all 16 pests in the desktop header.
+- Quick links to the four most common pests on the home page photo.
+- A request panel that stays beside service, pest, guide and blog pages on larger screens.
+- A photo of the pest on every pest page, in the pest list and on the matching blog posts.
+
+### Changed
+
+- New layout on every page: grey notice bar, white header, large openings, centred headings, pill buttons and a dark closing band with pest drawings.
+- Text is set in Poppins.
+- The generated photos are replaced by free stock photos. Sources are in `tools/PHOTO-CREDITS.md`.
+
 ## [0.1.9.0] - 2026-12-26
 
 ### Added

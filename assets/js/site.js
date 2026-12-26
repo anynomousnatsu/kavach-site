@@ -61,6 +61,26 @@
     });
   }
 
+  /* ---- Desktop submenus: hover works alone, the small arrow is for keys and touch */
+  var openers = document.querySelectorAll('.sub-open');
+  function closeSubs(except) {
+    Array.prototype.forEach.call(openers, function (b) { if (b !== except) b.setAttribute('aria-expanded', 'false'); });
+  }
+  Array.prototype.forEach.call(openers, function (b) {
+    b.addEventListener('click', function () {
+      closeSubs(b);
+      b.setAttribute('aria-expanded', b.getAttribute('aria-expanded') === 'true' ? 'false' : 'true');
+    });
+    b.parentNode.addEventListener('focusout', function (e) {
+      if (!b.parentNode.contains(e.relatedTarget)) b.setAttribute('aria-expanded', 'false');
+    });
+    b.parentNode.addEventListener('keydown', function (e) {
+      if (e.key !== 'Escape' || b.getAttribute('aria-expanded') !== 'true') return;
+      closeSubs();
+      b.focus();
+    });
+  });
+
   /* ---- Phone bar: hide it while the same actions show --- */
   var bar = document.querySelector('.call-bar');
   var same = document.querySelectorAll('.first .actions, .form');

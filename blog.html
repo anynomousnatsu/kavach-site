@@ -195,22 +195,25 @@
   ]
 }
 </script>
-<link rel="preload" href="/assets/fonts/mukta-400-510168c7.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/assets/fonts/mukta-700-1907b5bc.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-400-7d93459d.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/poppins-700-9338e65f.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/design.min.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
-<a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM <svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#arrow"/></svg></a>
+<div class="util">
+  <div class="wrap">
+    <a class="promo" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote.">We reply on WhatsApp within 2&ndash;3 hours, 5&nbsp;AM to 9&nbsp;PM</a>
+    <a class="util-tel" href="tel:+9779818499308">Need help? <b class="num">981-8499308</b></a>
+    <a class="pill" href="/nepali" lang="ne">नेपालीमा</a>
+  </div>
+</div>
 
 <header class="site-head">
   <div class="wrap head-bar">
-    <a class="head-tel num" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>981-8499308</a>
-    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
-    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
     <details class="menu">
-      <summary>Menu</summary>
+      <summary><span class="bars" aria-hidden="true"></span>Menu</summary>
       <nav aria-label="Menu">
         <ul>
           <li><a href="/services">Services</a></li>
@@ -222,9 +225,16 @@
           <li><a href="/contact">Contact</a></li>
           <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
         </ul>
-        <a class="btn btn--green" href="/contact">Request a quote</a>
+        <a class="btn" href="/contact">Request a quote</a>
       </nav>
     </details>
+    <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#173D2D"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#C5F24C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+    <p class="head-area"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pin"/></svg>Kathmandu, Lalitpur and Bhaktapur</p>
+    <div class="acts">
+      <a class="act" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg>Call</a>
+      <a class="act" href="https://wa.me/9779818499308?text=Hi%20Kavach%2C%20I%27d%20like%20a%20quote."><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#chat"/></svg>WhatsApp</a>
+      <a class="btn" href="/contact">Request a quote</a>
+    </div>
   </div>
 </header>
 
@@ -232,17 +242,41 @@
   <div class="wrap">
     <nav class="site-nav" aria-label="Main">
       <ul>
-        <li><a href="/services">Services</a></li>
-        <li><a href="/services#pests">Find your pest</a></li>
+        <li class="has-sub"><a href="/services">Services</a><button class="sub-open" type="button" aria-expanded="false" aria-label="Show services"></button>
+          <ul class="sub">
+            <li><a href="/restaurant-pest-control">Restaurants</a></li>
+            <li><a href="/hotel-pest-control">Hotels</a></li>
+            <li><a href="/warehouse-pest-control">Warehouses</a></li>
+            <li><a href="/home-pest-control">Homes</a></li>
+            <li><a href="/services#one-off">One-off treatments</a></li>
+            <li><a href="/services">All services</a></li>
+          </ul></li>
+        <li class="has-sub"><a href="/services#pests">Find your pest</a><button class="sub-open" type="button" aria-expanded="false" aria-label="Show pests"></button>
+          <ul class="sub sub--two">
+            <li><a href="/cockroach-control">Cockroach control</a></li>
+            <li><a href="/bed-bug-treatment">Bed-bug treatment</a></li>
+            <li><a href="/rodent-control">Rats and mice</a></li>
+            <li><a href="/termite-control">Termites</a></li>
+            <li><a href="/mosquito-control">Mosquitoes</a></li>
+            <li><a href="/ant-control">Ants</a></li>
+            <li><a href="/fly-control">Flies</a></li>
+            <li><a href="/lizard-control">House lizards</a></li>
+            <li><a href="/pigeon-control">Pigeons and birds</a></li>
+            <li><a href="/snake-removal">Snakes</a></li>
+            <li><a href="/spider-control">Spiders</a></li>
+            <li><a href="/centipede-and-scorpion-control">Centipedes, scorpions</a></li>
+            <li><a href="/wasp-and-hornet-control">Wasps and hornets</a></li>
+            <li><a href="/tick-and-flea-control">Ticks and fleas</a></li>
+            <li><a href="/silverfish-control">Silverfish</a></li>
+            <li><a href="/grain-insect-control">Grain insects</a></li>
+          </ul></li>
         <li><a href="/pricing">Pricing</a></li>
         <li><a href="/about">About</a></li>
         <li><a href="/resources">Guides</a></li>
         <li><a href="/blog" aria-current="page">Blog</a></li>
         <li><a href="/contact">Contact</a></li>
-        <li><a href="/nepali" lang="ne">नेपालीमा</a></li>
       </ul>
     </nav>
-    <a class="btn btn--green" href="/contact">Request a quote</a>
   </div>
 </div>
 
@@ -251,7 +285,7 @@
   <section class="first">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Blog</span></nav>
-      <div class="prose">
+      <div class="hero-text">
         <h1>Pest control blog</h1>
         <p class="lead">Simple answers to the questions people ask us most. Each guide tells you what you can do yourself, and when it is time to call for help.</p>
       </div>
@@ -262,32 +296,33 @@
     <div class="wrap">
       <h2>All posts</h2>
       <ul class="posts">
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#cockroach"/></svg></div><div><h3><a href="/how-to-get-rid-of-cockroaches-in-kitchen">How to get rid of cockroaches in your kitchen</a></h3><p>Simple steps to get rid of cockroaches in a kitchen in Kathmandu: where they hide, why sprays fail, how gel bait works and when to call for help.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#bed-bug"/></svg></div><div><h3><a href="/signs-of-bed-bugs">Signs of bed bugs, and how to check your bed</a></h3><p>How to tell if you have bed bugs: what the bites look like, how they differ from mosquito bites, and how to check a bed in five minutes.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#termite"/></svg></div><div><h3><a href="/termite-treatment-before-construction">Termite treatment before you build a house</a></h3><p>Why the best time to stop termites is before the floor is poured. What pre-construction soil treatment is, when to book it and what to ask.</p></div></li>
-        <li><img src="/assets/img/photo-warehouse-960.webp" srcset="/assets/img/photo-warehouse-480.webp 480w, /assets/img/photo-warehouse-960.webp 960w, /assets/img/photo-warehouse-1440.webp 1440w" sizes="7rem" width="1440" height="1080" alt="" loading="lazy" decoding="async"><div><h3><a href="/pest-control-cost-in-kathmandu">How much does pest control cost in Kathmandu?</a></h3><p>What decides the price of pest control in Kathmandu, why a fair company inspects before it quotes, and what a written quote should show.</p></div></li>
-        <li><img src="/assets/img/photo-home-960.webp" srcset="/assets/img/photo-home-480.webp 480w, /assets/img/photo-home-960.webp 960w, /assets/img/photo-home-1440.webp 1440w" sizes="7rem" width="1440" height="1080" alt="" loading="lazy" decoding="async"><div><h3><a href="/is-pest-control-safe-for-kids-and-pets">Is pest control safe for babies, kids and pets?</a></h3><p>How to keep babies, children and pets safe during and after pest control: what to ask first, how long to stay out and what to clean.</p></div></li>
-        <li><div class="thumb"><svg class="glyph" aria-hidden="true"><use href="/assets/img/icons-v1.svg#clock"/></svg></div><div><h3><a href="/how-often-should-you-do-pest-control">How often should you do pest control?</a></h3><p>How often homes, restaurants, hotels and warehouses in Kathmandu need pest control, and the signs that you need a visit sooner.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#mosquito"/></svg></div><div><h3><a href="/stop-mosquitoes-and-dengue-at-home">How to stop mosquitoes and dengue at home</a></h3><p>A simple weekly check to stop mosquitoes breeding around your home in Nepal, how dengue mosquitoes behave and when to call for fogging.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#rat"/></svg></div><div><h3><a href="/how-to-get-rid-of-rats-in-house">How to get rid of rats and mice in your house</a></h3><p>Signs of rats and mice, where they get in, how to use traps safely and why closing gaps matters more than poison. For homes in Kathmandu.</p></div></li>
-        <li><div class="thumb"><svg class="glyph" aria-hidden="true"><use href="/assets/img/icons-v1.svg#clip"/></svg></div><div><h3><a href="/before-and-after-pest-control">What to do before and after pest control</a></h3><p>A simple checklist to get your home ready for pest control, and what to clean, what not to clean and what to expect after the visit.</p></div></li>
-        <li><img src="/assets/img/photo-team-960.webp" srcset="/assets/img/photo-team-480.webp 480w, /assets/img/photo-team-960.webp 960w, /assets/img/photo-team-1050.webp 1050w" sizes="7rem" width="1050" height="1400" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-choose-a-pest-control-company">How to choose a pest control company in Kathmandu</a></h3><p>Ten simple questions to ask a pest control company in Kathmandu before you hire them, and the warning signs to look out for.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#ant"/></svg></div><div><h3><a href="/how-to-get-rid-of-ants-in-kitchen">How to get rid of ants in your kitchen</a></h3><p>Why ants keep coming back after you spray, how to find where they come in, and how bait gets rid of the whole nest. For homes in Kathmandu.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#lizard"/></svg></div><div><h3><a href="/how-to-get-rid-of-house-lizards">How to get rid of house lizards</a></h3><p>Why house lizards come into your home, how to get one out tonight and how to keep them away for good, without poison. Simple steps for homes in Nepal.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#fly"/></svg></div><div><h3><a href="/how-to-get-rid-of-flies-at-home">How to get rid of flies at home</a></h3><p>How to tell house flies, fruit flies and drain flies apart, find where they breed and stop them. A simple tape test for drains, and fixes that last.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#weevil"/></svg></div><div><h3><a href="/keep-rice-and-flour-free-of-insects">How to keep rice and flour free of insects</a></h3><p>Small beetles in your rice or flour? What they are, whether you can still eat it, how to save a small amount and how to store grain so they do not come back.</p></div></li>
-        <li><div class="thumb"><svg class="glyph" aria-hidden="true"><use href="/assets/img/icons-v1.svg#book"/></svg></div><div><h3><a href="/home-remedies-for-pests">Home remedies for pests: what works and what does not</a></h3><p>An honest look at common home remedies for cockroaches, ants, rats, lizards, mosquitoes and snakes in Nepal. Which help, which do nothing and which are risky.</p></div></li>
-        <li><div class="thumb"><svg class="glyph" aria-hidden="true"><use href="/assets/img/icons-v1.svg#home"/></svg></div><div><h3><a href="/pest-control-before-moving-into-a-new-home">Pest control before you move into a new home</a></h3><p>What to check for pests before you rent or move into a flat or house in Kathmandu, and why an empty home is the easiest time to treat it.</p></div></li>
-        <li><img src="/assets/img/photo-kitchen-960.webp" srcset="/assets/img/photo-kitchen-480.webp 480w, /assets/img/photo-kitchen-960.webp 960w, /assets/img/photo-kitchen-1440.webp 1440w" sizes="7rem" width="1440" height="1080" alt="" loading="lazy" decoding="async"><div><h3><a href="/restaurant-kitchen-pest-checklist">Restaurant kitchen pest checklist</a></h3><p>A simple daily, weekly and monthly pest checklist for restaurant, cafe and bakery kitchens in Kathmandu, and what a pest control company should do on each visit.</p></div></li>
-        <li><img src="/assets/img/photo-hotel-960.webp" srcset="/assets/img/photo-hotel-480.webp 480w, /assets/img/photo-hotel-960.webp 960w, /assets/img/photo-hotel-1440.webp 1440w" sizes="7rem" width="1440" height="1080" alt="" loading="lazy" decoding="async"><div><h3><a href="/hotel-guest-complains-of-bed-bugs">What to do when a hotel guest finds bed bugs</a></h3><p>A step by step plan for hotel and guesthouse managers in Nepal when a guest reports bed bugs: how to help the guest, close the room and stop the spread.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#snake"/></svg></div><div><h3><a href="/how-to-keep-snakes-away-from-home">How to keep snakes away from your home</a></h3><p>Why snakes come near houses in Nepal, how to make your home harder to enter, what to do if you see one, and first aid steps if someone is bitten.</p></div></li>
-        <li><div class="thumb"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#pigeon"/></svg></div><div><h3><a href="/how-to-stop-pigeons-on-balcony">How to stop pigeons on your balcony</a></h3><p>Why pigeons keep coming back to your balcony, net or spikes and which to choose, what to do if there are eggs, and how to clean droppings safely.</p></div></li>
+        <li><img src="/assets/img/pic-cockroach-960.webp" srcset="/assets/img/pic-cockroach-480.webp 480w, /assets/img/pic-cockroach-960.webp 960w, /assets/img/pic-cockroach-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-get-rid-of-cockroaches-in-kitchen">How to get rid of cockroaches in your kitchen</a></h3><p>Simple steps to get rid of cockroaches in a kitchen in Kathmandu: where they hide, why sprays fail, how gel bait works and when to call for help.</p></div></li>
+        <li><img src="/assets/img/pic-bed-bug-960.webp" srcset="/assets/img/pic-bed-bug-480.webp 480w, /assets/img/pic-bed-bug-960.webp 960w, /assets/img/pic-bed-bug-1200.webp 1200w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1200" height="800" alt="" loading="lazy" decoding="async"><div><h3><a href="/signs-of-bed-bugs">Signs of bed bugs, and how to check your bed</a></h3><p>How to tell if you have bed bugs: what the bites look like, how they differ from mosquito bites, and how to check a bed in five minutes.</p></div></li>
+        <li><img src="/assets/img/pic-termite-960.webp" srcset="/assets/img/pic-termite-480.webp 480w, /assets/img/pic-termite-960.webp 960w, /assets/img/pic-termite-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/termite-treatment-before-construction">Termite treatment before you build a house</a></h3><p>Why the best time to stop termites is before the floor is poured. What pre-construction soil treatment is, when to book it and what to ask.</p></div></li>
+        <li><img src="/assets/img/pic-valley-960.webp" srcset="/assets/img/pic-valley-480.webp 480w, /assets/img/pic-valley-960.webp 960w, /assets/img/pic-valley-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="810" alt="" loading="lazy" decoding="async"><div><h3><a href="/pest-control-cost-in-kathmandu">How much does pest control cost in Kathmandu?</a></h3><p>What decides the price of pest control in Kathmandu, why a fair company inspects before it quotes, and what a written quote should show.</p></div></li>
+        <li><img src="/assets/img/pic-lounge-960.webp" srcset="/assets/img/pic-lounge-480.webp 480w, /assets/img/pic-lounge-960.webp 960w, /assets/img/pic-lounge-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/is-pest-control-safe-for-kids-and-pets">Is pest control safe for babies, kids and pets?</a></h3><p>How to keep babies, children and pets safe during and after pest control: what to ask first, how long to stay out and what to clean.</p></div></li>
+        <li><img src="/assets/img/pic-bedroom-960.webp" srcset="/assets/img/pic-bedroom-480.webp 480w, /assets/img/pic-bedroom-960.webp 960w, /assets/img/pic-bedroom-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-often-should-you-do-pest-control">How often should you do pest control?</a></h3><p>How often homes, restaurants, hotels and warehouses in Kathmandu need pest control, and the signs that you need a visit sooner.</p></div></li>
+        <li><img src="/assets/img/pic-mosquito-960.webp" srcset="/assets/img/pic-mosquito-480.webp 480w, /assets/img/pic-mosquito-960.webp 960w, /assets/img/pic-mosquito-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/stop-mosquitoes-and-dengue-at-home">How to stop mosquitoes and dengue at home</a></h3><p>A simple weekly check to stop mosquitoes breeding around your home in Nepal, how dengue mosquitoes behave and when to call for fogging.</p></div></li>
+        <li><img src="/assets/img/pic-rat-960.webp" srcset="/assets/img/pic-rat-480.webp 480w, /assets/img/pic-rat-960.webp 960w, /assets/img/pic-rat-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-get-rid-of-rats-in-house">How to get rid of rats and mice in your house</a></h3><p>Signs of rats and mice, where they get in, how to use traps safely and why closing gaps matters more than poison. For homes in Kathmandu.</p></div></li>
+        <li><img src="/assets/img/pic-home-960.webp" srcset="/assets/img/pic-home-480.webp 480w, /assets/img/pic-home-960.webp 960w, /assets/img/pic-home-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/before-and-after-pest-control">What to do before and after pest control</a></h3><p>A simple checklist to get your home ready for pest control, and what to clean, what not to clean and what to expect after the visit.</p></div></li>
+        <li><img src="/assets/img/pic-work-960.webp" srcset="/assets/img/pic-work-480.webp 480w, /assets/img/pic-work-960.webp 960w, /assets/img/pic-work-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="810" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-choose-a-pest-control-company">How to choose a pest control company in Kathmandu</a></h3><p>Ten simple questions to ask a pest control company in Kathmandu before you hire them, and the warning signs to look out for.</p></div></li>
+        <li><img src="/assets/img/pic-ant-960.webp" srcset="/assets/img/pic-ant-480.webp 480w, /assets/img/pic-ant-960.webp 960w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="960" height="640" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-get-rid-of-ants-in-kitchen">How to get rid of ants in your kitchen</a></h3><p>Why ants keep coming back after you spray, how to find where they come in, and how bait gets rid of the whole nest. For homes in Kathmandu.</p></div></li>
+        <li><img src="/assets/img/pic-lizard-960.webp" srcset="/assets/img/pic-lizard-480.webp 480w, /assets/img/pic-lizard-960.webp 960w, /assets/img/pic-lizard-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-get-rid-of-house-lizards">How to get rid of house lizards</a></h3><p>Why house lizards come into your home, how to get one out tonight and how to keep them away for good, without poison. Simple steps for homes in Nepal.</p></div></li>
+        <li><img src="/assets/img/pic-fly-960.webp" srcset="/assets/img/pic-fly-480.webp 480w, /assets/img/pic-fly-960.webp 960w, /assets/img/pic-fly-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-get-rid-of-flies-at-home">How to get rid of flies at home</a></h3><p>How to tell house flies, fruit flies and drain flies apart, find where they breed and stop them. A simple tape test for drains, and fixes that last.</p></div></li>
+        <li><img src="/assets/img/pic-grain-960.webp" srcset="/assets/img/pic-grain-480.webp 480w, /assets/img/pic-grain-960.webp 960w, /assets/img/pic-grain-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/keep-rice-and-flour-free-of-insects">How to keep rice and flour free of insects</a></h3><p>Small beetles in your rice or flour? What they are, whether you can still eat it, how to save a small amount and how to store grain so they do not come back.</p></div></li>
+        <li><img src="/assets/img/pic-roach-wall-960.webp" srcset="/assets/img/pic-roach-wall-480.webp 480w, /assets/img/pic-roach-wall-960.webp 960w, /assets/img/pic-roach-wall-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/home-remedies-for-pests">Home remedies for pests: what works and what does not</a></h3><p>An honest look at common home remedies for cockroaches, ants, rats, lizards, mosquitoes and snakes in Nepal. Which help, which do nothing and which are risky.</p></div></li>
+        <li><img src="/assets/img/pic-home-960.webp" srcset="/assets/img/pic-home-480.webp 480w, /assets/img/pic-home-960.webp 960w, /assets/img/pic-home-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/pest-control-before-moving-into-a-new-home">Pest control before you move into a new home</a></h3><p>What to check for pests before you rent or move into a flat or house in Kathmandu, and why an empty home is the easiest time to treat it.</p></div></li>
+        <li><img src="/assets/img/pic-kitchen2-960.webp" srcset="/assets/img/pic-kitchen2-480.webp 480w, /assets/img/pic-kitchen2-960.webp 960w, /assets/img/pic-kitchen2-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/restaurant-kitchen-pest-checklist">Restaurant kitchen pest checklist</a></h3><p>A simple daily, weekly and monthly pest checklist for restaurant, cafe and bakery kitchens in Kathmandu, and what a pest control company should do on each visit.</p></div></li>
+        <li><img src="/assets/img/pic-hotel-960.webp" srcset="/assets/img/pic-hotel-480.webp 480w, /assets/img/pic-hotel-960.webp 960w, /assets/img/pic-hotel-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/hotel-guest-complains-of-bed-bugs">What to do when a hotel guest finds bed bugs</a></h3><p>A step by step plan for hotel and guesthouse managers in Nepal when a guest reports bed bugs: how to help the guest, close the room and stop the spread.</p></div></li>
+        <li><img src="/assets/img/pic-snake-960.webp" srcset="/assets/img/pic-snake-480.webp 480w, /assets/img/pic-snake-960.webp 960w, /assets/img/pic-snake-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-keep-snakes-away-from-home">How to keep snakes away from your home</a></h3><p>Why snakes come near houses in Nepal, how to make your home harder to enter, what to do if you see one, and first aid steps if someone is bitten.</p></div></li>
+        <li><img src="/assets/img/pic-pigeon-960.webp" srcset="/assets/img/pic-pigeon-480.webp 480w, /assets/img/pic-pigeon-960.webp 960w, /assets/img/pic-pigeon-1440.webp 1440w" sizes="(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw" width="1440" height="960" alt="" loading="lazy" decoding="async"><div><h3><a href="/how-to-stop-pigeons-on-balcony">How to stop pigeons on your balcony</a></h3><p>Why pigeons keep coming back to your balcony, net or spikes and which to choose, what to do if there are eggs, and how to clean droppings safely.</p></div></li>
       </ul>
       <p class="after">Looking for something for your business? Read our <a href="/resources">guides for restaurant, hotel and warehouse managers</a>.</p>
     </div>
   </section>
 
   <section class="section cta">
+    <div class="bugs" aria-hidden="true"><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#ant"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#cockroach"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#spider"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#fly"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#bed-bug"/></svg><svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#mosquito"/></svg></div>
     <div class="wrap">
       <div class="prose">
       <h2>Have a pest problem now?</h2>
@@ -306,7 +341,7 @@
   <div class="wrap">
     <div class="foot-grid">
     <div class="foot-brand">
-      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#C5F24C"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#173D2D" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
+      <a class="logo" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2.5 4.5 7v9.2C4.5 23.3 9.4 28.6 16 30.5c6.6-1.9 11.5-7.2 11.5-14.3V7L16 2.5Z" fill="#173D2D"/><path d="m11 16.2 3.3 3.3L21.5 12" fill="none" stroke="#C5F24C" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Kavach</a>
       <p><b>Kavach Pest Management</b></p>
       <p lang="ne">कवच पेस्ट म्यानेजमेन्ट</p>
       <p>Kathmandu, Lalitpur and Bhaktapur. We come to you.</p>

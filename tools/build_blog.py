@@ -29,75 +29,64 @@ def post_date(post):
 
 OG_IMAGE = DOMAIN + "/assets/img/og-kavach-record.jpg"
 
-# Picture for each post: a symbol from assets/img/icons-v1.svg, or "photo:<name>".
-# A new post without a line here gets the shield.
+# Photo for each post: assets/img/pic-<name>-<width>.webp. Sources are in tools/PHOTO-CREDITS.md.
+# A new post without a line here gets the technician photo.
 ART = {
     "how-to-get-rid-of-cockroaches-in-kitchen": "cockroach",
     "signs-of-bed-bugs": "bed-bug",
     "termite-treatment-before-construction": "termite",
-    "pest-control-cost-in-kathmandu": "photo:warehouse",
-    "is-pest-control-safe-for-kids-and-pets": "photo:home",
-    "how-often-should-you-do-pest-control": "clock",
+    "pest-control-cost-in-kathmandu": "valley",
+    "is-pest-control-safe-for-kids-and-pets": "lounge",
+    "how-often-should-you-do-pest-control": "bedroom",
     "stop-mosquitoes-and-dengue-at-home": "mosquito",
     "how-to-get-rid-of-rats-in-house": "rat",
-    "before-and-after-pest-control": "clip",
-    "how-to-choose-a-pest-control-company": "photo:team",
+    "before-and-after-pest-control": "home",
+    "how-to-choose-a-pest-control-company": "work",
     "how-to-get-rid-of-ants-in-kitchen": "ant",
     "how-to-get-rid-of-house-lizards": "lizard",
     "how-to-get-rid-of-flies-at-home": "fly",
-    "keep-rice-and-flour-free-of-insects": "weevil",
-    "home-remedies-for-pests": "book",
+    "keep-rice-and-flour-free-of-insects": "grain",
+    "home-remedies-for-pests": "roach-wall",
     "pest-control-before-moving-into-a-new-home": "home",
-    "restaurant-kitchen-pest-checklist": "photo:kitchen",
-    "hotel-guest-complains-of-bed-bugs": "photo:hotel",
+    "restaurant-kitchen-pest-checklist": "kitchen2",
+    "hotel-guest-complains-of-bed-bugs": "hotel",
     "how-to-keep-snakes-away-from-home": "snake",
     "how-to-stop-pigeons-on-balcony": "pigeon",
 }
 PHOTOS = {  # name: (width, height, alt text)
-    "kitchen": (1440, 1080, "Technician applying cockroach gel bait under a steel counter in a restaurant kitchen"),
-    "hotel": (1440, 1080, "Technician checking the seam of a hotel mattress with a torch"),
-    "warehouse": (1440, 1080, "Technician writing notes beside a numbered rodent bait station in a warehouse"),
-    "home": (1440, 1080, "Technician treating the gap under kitchen cabinets in a home"),
-    "team": (1050, 1400, "Two technicians checking a restaurant kitchen with a torch and a tablet"),
-    "night": (1440, 810, ""),
+    "cockroach": (1440, 960, "German cockroach standing on spilled sugar"),
+    "bed-bug": (1200, 800, "Close view of a bed bug on skin"),
+    "termite": (1440, 960, "Pale termite on damp soil"),
+    "valley": (1440, 810, "Hill with houses in the Kathmandu Valley, with snow-covered mountains behind"),
+    "lounge": (1440, 960, "Technician in protective clothing working in a living room"),
+    "bedroom": (1440, 960, "Technician in protective clothing checking around a bed"),
+    "mosquito": (1440, 960, "Striped mosquito on skin"),
+    "rat": (1440, 960, "Rat inside a wire cage trap"),
+    "work": (1440, 810, "Technician in protective clothing kneeling on a floor beside a hand sprayer"),
+    "ant": (960, 640, "Black ants on dry soil"),
+    "lizard": (1440, 960, "House lizard resting on a ledge"),
+    "fly": (1440, 960, "House fly on a flat surface"),
+    "grain": (1440, 960, "Sacks of grain stacked in a storage shed"),
+    "roach-wall": (1440, 960, "Cockroach climbing a wall"),
+    "home": (1440, 960, "Bright fitted kitchen in a home"),
+    "kitchen2": (1440, 960, "Clean, empty restaurant kitchen with steel counters"),
+    "hotel": (1440, 960, "Hotel room with a made bed and a bedside table"),
+    "snake": (1440, 960, "Cobra on dry grass with its hood raised"),
+    "pigeon": (1440, 960, "Three pigeons on a window ledge"),
 }
 
 
 def photo(name, sizes, first=False, alt=True):
     w, h, text = PHOTOS[name]
-    srcset = ", ".join(f"/assets/img/photo-{name}-{x}.webp {x}w" for x in (480, 960, w))
+    widths = [x for x in (480, 960) if x < w] + [w]
+    srcset = ", ".join(f"/assets/img/pic-{name}-{x}.webp {x}w" for x in widths)
     load = ' fetchpriority="high"' if first else ' loading="lazy" decoding="async"'
-    return (f'<img src="/assets/img/photo-{name}-960.webp" srcset="{srcset}" sizes="{sizes}" '
+    return (f'<img src="/assets/img/pic-{name}-960.webp" srcset="{srcset}" sizes="{sizes}" '
             f'width="{w}" height="{h}" alt="{text if alt else ""}"{load}>')
 
 
-GLYPHS = {"clock", "clip", "book", "home", "shield"}  # simple signs, drawn smaller than the pests
-
-
-def symbol(name):
-    kind = "glyph" if name in GLYPHS else "bug"
-    return f'<svg class="{kind}" aria-hidden="true"><use href="/assets/img/icons-v1.svg#{name}"/></svg>'
-
-
 def art(post):
-    return ART.get(post["slug"], "shield")
-
-
-def hero_picture(post):
-    kind = art(post)
-    if kind.startswith("photo:"):
-        return (f'<figure class="pic">{photo(kind[6:], "(min-width: 62rem) 50vw, 100vw", first=True)}'
-                "<figcaption>Illustrative image</figcaption></figure>")
-    if kind in GLYPHS:
-        return ""
-    return f'<figure class="art" aria-hidden="true">{symbol(kind)}</figure>'
-
-
-def card_picture(post):
-    kind = art(post)
-    if kind.startswith("photo:"):
-        return photo(kind[6:], "7rem", alt=False)
-    return f'<div class="thumb">{symbol(kind)}</div>'
+    return ART.get(post["slug"], "work")
 
 
 def anchor(heading):
@@ -114,6 +103,11 @@ website = next(n for n in site_graph if n.get("@type") == "WebSite")
 # The blog is the current section on every blog page, not Guides.
 header = header.replace(' aria-current="page"', "")
 header = header.replace('<a href="/blog">Blog</a>', '<a href="/blog" aria-current="page">Blog</a>')
+
+
+BUGS = '<div class="bugs" aria-hidden="true">' + "".join(
+    f'<svg class="bug" aria-hidden="true"><use href="/assets/img/icons-v1.svg#{n}"/></svg>'
+    for n in ("ant", "cockroach", "spider", "fly", "bed-bug", "mosquito")) + "</div>"
 
 
 def esc_attr(text):
@@ -203,13 +197,10 @@ def post_page(post, others):
   <section class="first">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog">Blog</a> <span aria-hidden="true">/</span> <span aria-current="page">{post['short']}</span></nav>
-      <div class="{'hero' if hero_picture(post) else 'prose'}">
-        <div>
-          <h1>{post['h1']}</h1>
-          <p class="lead">{post['lead']}</p>
-          <p class="small byline">By Kavach Pest Management. Published <time datetime="{post_date(post)}">{nice_date(post_date(post))}</time>.</p>
-        </div>
-        {hero_picture(post)}
+      <div class="hero-text">
+        <h1>{post['h1']}</h1>
+        <p class="lead">{post['lead']}</p>
+        <p class="small byline">By Kavach Pest Management. Published <time datetime="{post_date(post)}">{nice_date(post_date(post))}</time>.</p>
       </div>
     </div>
   </section>
@@ -219,17 +210,23 @@ def post_page(post, others):
         f'        <section id="{anchor(h2)}">\n          <h2>{h2}</h2>\n' + "\n".join("  " + line for b in blocks for line in block_html(b).split("\n")) + "\n        </section>"
         for h2, blocks in post["sections"])
     out.append(f"""
-  <div class="section">
-    <div class="wrap post">
+  <div class="wrap with-side">
+    <div class="side-stack">
+      <aside class="side" aria-label="Request a quote">
+        <p class="side-h">Need help with pests?</p>
+        <a class="btn" href="{post['quote']}">Request a quote</a>
+        <a class="side-tel" href="tel:+9779818499308"><svg class="i" aria-hidden="true"><use href="/assets/img/icons-v1.svg#phone"/></svg><span>Call <span class="num">981-8499308</span></span></a>
+      </aside>
       <nav class="toc" aria-label="On this page">
         <p class="foot-h">On this page</p>
         <ul>
 {toc}
         </ul>
       </nav>
-      <div class="post-body">
+    </div>
+    <div class="main-col post-body">
+        <figure class="pic">{photo(art(post), "(min-width: 78rem) 50rem, (min-width: 62rem) 65vw, 100vw", first=True)}</figure>
 {parts}
-      </div>
     </div>
   </div>
 """)
@@ -249,6 +246,7 @@ def post_page(post, others):
     more = "\n".join(f'        <li><a href="/{o["slug"]}">{o["h1"]}</a></li>' for o in others)
     out.append(f"""
   <section class="section cta">
+    {BUGS}
     <div class="wrap split">
       <div class="prose">
         <h2>Need help with pests?</h2>
@@ -290,7 +288,7 @@ def hub_page():
         "blogPost": [{"@id": f"{DOMAIN}/{p['slug']}#page"} for p in POSTS],
     }, crumbs_ld([("Home", DOMAIN + "/"), ("Blog", url)])]
     items = "\n".join(
-        f'        <li>{card_picture(p)}<div><h3><a href="/{p["slug"]}">{p["h1"]}</a></h3><p>{plain(p["description"])}</p></div></li>' for p in POSTS)
+        f'        <li>{photo(art(p), "(min-width: 62rem) 24rem, (min-width: 40rem) 50vw, 100vw", alt=False)}<div><h3><a href="/{p["slug"]}">{p["h1"]}</a></h3><p>{plain(p["description"])}</p></div></li>' for p in POSTS)
     return (head(title, description, url, graph) + header + f"""
 
 <main id="main">
@@ -298,7 +296,7 @@ def hub_page():
   <section class="first">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Blog</span></nav>
-      <div class="prose">
+      <div class="hero-text">
         <h1>Pest control blog</h1>
         <p class="lead">Simple answers to the questions people ask us most. Each guide tells you what you can do yourself, and when it is time to call for help.</p>
       </div>
@@ -316,6 +314,7 @@ def hub_page():
   </section>
 
   <section class="section cta">
+    {BUGS}
     <div class="wrap">
       <div class="prose">
       <h2>Have a pest problem now?</h2>

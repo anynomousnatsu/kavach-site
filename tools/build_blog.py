@@ -88,13 +88,15 @@ def hero_picture(post):
     if kind.startswith("photo:"):
         return (f'<figure class="pic">{photo(kind[6:], "(min-width: 62rem) 50vw, 100vw", first=True)}'
                 "<figcaption>Illustrative image</figcaption></figure>")
+    if kind in GLYPHS:
+        return ""
     return f'<figure class="art" aria-hidden="true">{symbol(kind)}</figure>'
 
 
 def card_picture(post):
     kind = art(post)
     if kind.startswith("photo:"):
-        return photo(kind[6:], "(min-width: 62rem) 25vw, (min-width: 40rem) 50vw, 100vw", alt=False)
+        return photo(kind[6:], "7rem", alt=False)
     return f'<div class="thumb">{symbol(kind)}</div>'
 
 
@@ -201,7 +203,7 @@ def post_page(post, others):
   <section class="first">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/blog">Blog</a> <span aria-hidden="true">/</span> <span aria-current="page">{post['short']}</span></nav>
-      <div class="hero hero--post">
+      <div class="{'hero' if hero_picture(post) else 'prose'}">
         <div>
           <h1>{post['h1']}</h1>
           <p class="lead">{post['lead']}</p>
@@ -235,7 +237,7 @@ def post_page(post, others):
         f"        <details{' open' if j == 0 else ''}>\n          <summary>{q}</summary>\n          <p>{a}</p>\n        </details>"
         for j, (q, a) in enumerate(post["faq"]))
     out.append(f"""
-  <section class="section faqs surface">
+  <section class="section faqs">
     <div class="wrap split">
       <h2>Common questions</h2>
       <div class="faq">
@@ -247,7 +249,6 @@ def post_page(post, others):
     more = "\n".join(f'        <li><a href="/{o["slug"]}">{o["h1"]}</a></li>' for o in others)
     out.append(f"""
   <section class="section cta">
-    {photo("night", "100vw", alt=False)}
     <div class="wrap split">
       <div class="prose">
         <h2>Need help with pests?</h2>
@@ -289,7 +290,7 @@ def hub_page():
         "blogPost": [{"@id": f"{DOMAIN}/{p['slug']}#page"} for p in POSTS],
     }, crumbs_ld([("Home", DOMAIN + "/"), ("Blog", url)])]
     items = "\n".join(
-        f'        <li>{card_picture(p)}<h3><a href="/{p["slug"]}">{p["h1"]}</a></h3><p>{plain(p["description"])}</p></li>' for p in POSTS)
+        f'        <li>{card_picture(p)}<div><h3><a href="/{p["slug"]}">{p["h1"]}</a></h3><p>{plain(p["description"])}</p></div></li>' for p in POSTS)
     return (head(title, description, url, graph) + header + f"""
 
 <main id="main">
@@ -307,7 +308,7 @@ def hub_page():
   <section class="section">
     <div class="wrap">
       <h2>All posts</h2>
-      <ul class="sites">
+      <ul class="posts">
 {items}
       </ul>
       <p class="after">Looking for something for your business? Read our <a href="/resources">guides for restaurant, hotel and warehouse managers</a>.</p>
@@ -315,7 +316,6 @@ def hub_page():
   </section>
 
   <section class="section cta">
-    {photo("night", "100vw", alt=False)}
     <div class="wrap">
       <div class="prose">
       <h2>Have a pest problem now?</h2>

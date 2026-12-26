@@ -47,48 +47,50 @@ extensionless URLs, `.html` → 307 redirects, the designed 404 page, and every 
 ## Design system
 
 The layout uses the patterns common on large US pest-control sites: notice bar, dark header,
-photo hero, pest grid, numbered cards, photo closing band and a four-column footer. The words,
+photo opening, pest list, numbered steps and a four-column footer. Sections are separated by space,
+headings and thin rules, not by cards. The words,
 colours, logo, icons and photos are Kavach's own. One stylesheet for all 55 pages:
 edit `assets/css/design.css`, then run `python tools/build_css.py` to write the served
 `design.min.css`. Commit both; there is no build step on the hosting platform.
 
 | Token | Value | Use |
 |---|---|---|
-| `--ink` | `#15291F` | text and headings |
-| `--ink-soft` | `#46594D` | captions and hints |
-| `--page` / `--surface` | `#FFFFFF` / `#F4F6EC` | page and alternating bands |
-| `--sand` / `--sage` | `#E3E9D7` / `#BDCDB9` | fact strip / second panel and quiet button |
-| `--line` / `--field` | `#D5DECF` / `#6F8475` | light rules / input borders |
-| `--brand` | `#173D2D` | header, footer, table heads, drawing tiles |
-| `--deep` | `#0A2017` | dark sections and step cards |
-| `--action` | `#C5F24C` | main button, notice bar, icon discs, drawings on dark tiles |
-| `--green` | `#1F6B47` | the Request a quote button in the menu row |
+| `--ink` / `--ink-soft` | `#1C2420` / `#505C55` | text / captions and hints |
+| `--page` / `--surface` | `#FFFFFF` / `#F3F5F0` | page / the closing request |
+| `--sand` | `#E8ECE3` | picture placeholder, record headings, floor plans |
+| `--line` / `--field` | `#D3D9D1` / `#74827A` | thin rules / input borders |
+| `--brand` | `#173D2D` | headings, header, photo openings, footer |
+| `--deep` | `#112E22` | notice bar |
+| `--action` | `#C5F24C` | the main button and the logo, nothing else |
+| `--green` | `#1F6B47` | menu-row button, ticks and step numbers |
 | `--link` | `#1C5A3E` | links |
 
-**Type.** Archivo (variable, 400–800) for Latin text. Nepali pages use Noto Sans Devanagari; English
+**Type.** Mukta (400, 600, 700) for Latin text. Nepali pages use Noto Sans Devanagari; English
 pages load only a small subset of it for their fixed Nepali labels. After changing those
 labels, run `python tools/subset_nepali_labels.py` (free Fonts API), then
 `python tools/build_css.py`. Fonts are self-hosted with hashed filenames, and the SIL Open
 Font Licence files are in `assets/fonts/`.
 
-**House rules.** Sentence-case headings. One filled button per section, always the same
+**House rules.** Sentence-case headings, left-aligned. Photos have square corners; only buttons and
+fields are slightly rounded (4px). A box means a form, the service record or a danger warning. No icons
+in circles. One filled button per section, always the same
 action ("Request a quote"). Phone number visible in the header. On phones, a bar with Call
 and Request a quote appears once the buttons at the top have scrolled away. Large
 photos carry an "Illustrative image" label until they are replaced by real ones.
 
 **Parts:** `.promo` (notice bar) · `.site-head` / `.nav-bar` · `.first` (opening section), with
-`.hero-card` (home), `.bleed` (restaurant, hotel, warehouse) or text beside a picture · `.trust`
-and `.facts` (short facts) · `.sites` (photo cards) · `.pests` (drawn pest cards) · `.tiles`
-(text beside a picture) · `.panels` / `.panel` · `.points--do` / `.points--no` · `.keeps` (icon
-cards on dark) · `.steps` (numbered cards, real sequences only) · `.checks` · `.plan` and
-`.record` (drawings) · `.faq` · `.table--stack` (rows become blocks on phones; needs
-`data-label`) · `.form` · `.cta` (closing photo band) · `.call-bar`.
+`.bleed` (home, restaurant, hotel, warehouse: words on green, photo to the edge) or words beside a
+picture · `.trust` and `.facts` (short facts) · `.sites` (photos with words under them) · `.posts`
+(blog list) · `.pests` (pest list) · `.tiles` (words beside a photo) · `.panels` / `.panel` (two
+columns) · `.points--do` / `.points--no` · `.keeps` · `.steps` (real sequences only) · `.checks` ·
+`.plan` and `.record` (drawings) · `.faq` · `.table--stack` (rows become blocks on phones; needs
+`data-label`) · `.form` · `.cta` (closing request) · `.call-bar`.
 
 ## Images
 
-`photo-*.webp` and `hero-kitchen-*.webp` are smaller copies of the generated photos described in
+`photo-*.webp` files are smaller copies of the generated photos described in
 [IMAGE-PROMPTS.md](IMAGE-PROMPTS.md). They do not show client jobs: large photos have a
-visible "Illustrative image" label, and the footer line covers small cards and dark backgrounds.
+visible "Illustrative image" label, and the footer line covers the small ones.
 Replace them with real photos once a
 client has agreed.
 

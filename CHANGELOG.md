@@ -10,7 +10,8 @@
 
 ### Changed
 
-- Every page has a new look: notice bar, dark header with the phone number, larger opening section, numbered step cards, clearer panels for what to do and what to avoid, and a footer with every pest page.
+- Every page has a new look: notice bar, dark header with the phone number, larger opening section, numbered steps, clear lists for what to do and what to avoid, and a footer with every pest page.
+- Text is set in Mukta. Sections are separated by space and thin lines instead of coloured boxes, photos have square corners, and the lime colour is kept for the main button.
 - Photos are back. Large ones are labelled "Illustrative image", and the footer says no photo shows a client job.
 - `tools/build_blog.py` builds blog pages in the new design.
 
